@@ -257,5 +257,7253 @@
   "arena": "Constellation Field",
   "city": "Suger Land, Texas",
   "date": "2027-03-31T08:33:00Z"
+},
+  {
+  "id": "pcl_2027040101",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-01T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027040202",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "St. Paul Saints",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-02T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027040203",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-02T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027040204",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-02T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027040205",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-02T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027040301",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-03T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027040302",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "St. Paul Saints",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-03T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027040303",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-03T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027040304",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-03T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027040305",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-03T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027040301",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-03T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027040302",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-03T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027040303",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "St. Paul Saints",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-03T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027040404",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-04T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027040405",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-04T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027040401",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-04T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027040402",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-04T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027040403",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "St. Paul Saints",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-04T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027040404",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-04T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027040405",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-04T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027040601",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "St. Paul Saints",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-06T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027040702",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-07T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027040703",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-07T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027040704",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-07T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027040705",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-07T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027040701",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-07T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027040702",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "St. Paul Saints",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-07T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027040803",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-08T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027040804",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-08T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027040805",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-08T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027040801",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-08T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027040802",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "St. Paul Saints",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-08T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027040903",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027040904",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027040905",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-09T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027041001",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "St. Paul Saints",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-10T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027041002",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-10T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027041003",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-10T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027041004",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-10T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027041005",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-10T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027041101",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "St. Paul Saints",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-11T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027041102",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027041103",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027041104",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027041105",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-11T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027041101",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "St. Paul Saints",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-11T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027041102",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-11T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027041103",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-11T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027041104",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-11T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027041105",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-11T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027041301",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-13T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027041302",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Salt Lake Bees",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-13T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027041403",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-14T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027041404",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-14T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027041405",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Round Rock Express",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-14T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027041401",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Salt Lake Bees",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-14T16:05:00Z"
+},
+
+{
+  "id": "pcl_2027041402",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Round Rock Express",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-14T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027041503",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-15T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027041504",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-15T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027041505",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-15T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027041501",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Salt Lake Bees",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-15T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027041602",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-16T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027041603",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-16T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027041604",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Round Rock Express",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-16T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027041605",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-16T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027041701",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Salt Lake Bees",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-17T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027041702",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-17T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027041703",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-17T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027041704",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Round Rock Express",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-17T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027041705",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-17T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027041701",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Salt Lake Bees",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-17T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027041702",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-17T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027041703",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-17T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027041804",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Round Rock Express",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-18T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027041805",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-18T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027041801",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-18T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027041802",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Salt Lake Bees",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-18T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027041803",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-18T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027041804",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Round Rock Express",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-18T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027041805",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-18T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027042001",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-20T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027042102",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-21T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042103",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-21T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042104",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sacramento River Cats",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-21T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042105",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-21T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027042101",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-21T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027042102",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sacramento River Cats",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-21T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027042203",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-22T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027042204",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-22T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042205",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-22T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027042201",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-22T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027042202",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-22T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027042303",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-23T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042304",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sacramento River Cats",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-23T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042305",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-23T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027042401",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-24T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027042402",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-24T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042403",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-24T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042404",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sacramento River Cats",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-24T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042405",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-24T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027042501",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-25T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027042502",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-25T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042503",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-25T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042504",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sacramento River Cats",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-25T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027042505",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-25T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027042501",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sacramento River Cats",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-04-25T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027042502",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-04-25T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027042503",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-04-25T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027042504",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-04-25T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027042505",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-04-25T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027042701",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-27T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027042702",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-27T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027042803",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-28T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027042804",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-28T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027042805",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Round Rock Express",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-28T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027042801",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-28T16:05:00Z"
+},
+
+{
+  "id": "pcl_2027042802",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-28T16:05:00Z"
+},
+
+{
+  "id": "pcl_2027042903",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-29T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027042904",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-29T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027042905",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Round Rock Express",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-29T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027042901",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-04-29T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027042902",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-04-29T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027042903",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-04-29T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027043004",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-04-30T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027043005",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Round Rock Express",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-04-30T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027050101",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-01T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027050102",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-01T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027050103",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-01T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027050104",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-01T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027050105",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Round Rock Express",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-01T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027050101",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027050102",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027050103",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027050204",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-02T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027050205",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Round Rock Express",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-02T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027050201",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Round Rock Express",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-02T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027050202",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-02T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027050203",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-02T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027050204",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Salt Lake Bees",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-02T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027050205",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-02T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027050401",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-04T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027050402",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-04T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027050503",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-05T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027050504",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-05T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027050505",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Salt Lake Bees",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-05T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027050501",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-05T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027050502",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-05T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027050603",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-06T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027050604",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Salt Lake Bees",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-06T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027050605",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-06T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027050601",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-06T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027050602",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-06T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027050703",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-07T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027050704",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-07T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027050705",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Salt Lake Bees",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-07T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027050801",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-08T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027050802",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-08T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027050803",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-08T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027050804",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-08T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027050805",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Salt Lake Bees",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-08T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027050801",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-08T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027050902",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-09T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027050903",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027050904",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027050905",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Salt Lake Bees",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-09T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027050901",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-09T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027050902",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-09T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027050903",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-09T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027050904",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Salt Lake Bees",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-09T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027051005",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-10T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027051101",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Iowa Cubs",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-11T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027051102",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Round Rock Express",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-11T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027051203",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-12T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027051204",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Gwinnett Stripers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-12T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051205",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-12T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027051206",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-12T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027051201",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Iowa Cubs",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-12T16:05:00Z"
+},
+
+{
+  "id": "pcl_2027051202",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Round Rock Express",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-12T16:05:00Z"
+},
+
+{
+  "id": "pcl_2027051203",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-12T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027051204",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-12T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027051305",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Gwinnett Stripers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-13T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051306",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-13T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027051301",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Iowa Cubs",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-13T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027051402",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Round Rock Express",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-14T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027051403",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Gwinnett Stripers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-14T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051404",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-14T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051405",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-14T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027051406",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-14T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027051501",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Iowa Cubs",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-15T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027051502",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Round Rock Express",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-15T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027051503",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Gwinnett Stripers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-15T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051504",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-15T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051505",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-15T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027051506",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-15T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027051501",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Iowa Cubs",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-15T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027051502",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Round Rock Express",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-15T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027051603",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Gwinnett Stripers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-16T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051604",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-16T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051605",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-16T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027051606",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-16T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027051601",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-16T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027051602",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Iowa Cubs",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-16T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027051603",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-16T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027051604",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Round Rock Express",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-16T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027051605",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-16T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027051606",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Gwinnett Stripers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-16T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027051801",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-18T18:35:00Z"
+},
+
+{
+  "id": "pcl_2027051802",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-18T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027051803",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sacramento River Cats",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-18T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027051904",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Salt Lake Bees",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-19T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027051905",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-19T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027051901",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-19T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027051902",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sacramento River Cats",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-19T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027052003",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Salt Lake Bees",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-20T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052004",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-20T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027052005",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-20T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027052001",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-20T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027052002",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-20T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027052003",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sacramento River Cats",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-20T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027052104",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Salt Lake Bees",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-21T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052105",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-21T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027052201",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sacramento River Cats",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-22T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027052202",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-22T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027052203",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Salt Lake Bees",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-22T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052204",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-22T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027052205",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-22T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027052201",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-22T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027052302",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sacramento River Cats",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-23T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027052303",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Salt Lake Bees",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-23T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052304",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-23T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027052305",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-23T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027052301",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sacramento River Cats",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-05-23T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027052302",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-05-23T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027052303",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Salt Lake Bees",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-05-23T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027052304",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-05-23T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027052305",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-05-23T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027052601",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-26T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027052602",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-26T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052603",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-26T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052604",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-26T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027052605",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-26T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027052601",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-26T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027052702",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-27T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027052703",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-27T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052704",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-27T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027052705",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-27T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027052801",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-28T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027052802",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-28T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052803",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-28T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052804",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-28T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027052805",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-28T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027052901",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-29T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027052902",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-29T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052903",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-29T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027052904",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-29T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027052905",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-29T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027053001",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-30T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027053002",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-30T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027053003",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-30T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027053004",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-30T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027053005",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-30T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027053001",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-05-30T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027053002",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-05-30T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027053003",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-05-30T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027053004",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-05-30T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027053105",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-05-31T00:05:00Z"
+},
+{
+  "id": "pcl_2027060101",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-01T18:35:00Z"
+},
+
+{
+  "id": "pcl_2027060102",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Salt Lake Bees",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-01T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027060203",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Sacramento River Cats",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-02T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027060204",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-02T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027060205",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-02T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027060201",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Salt Lake Bees",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-02T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027060302",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Sacramento River Cats",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-03T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027060303",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-03T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027060304",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-03T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027060305",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-03T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027060301",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Salt Lake Bees",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-03T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027060402",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Sacramento River Cats",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-04T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027060403",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-04T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027060404",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-04T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027060405",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-04T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027060501",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Salt Lake Bees",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-05T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027060502",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Sacramento River Cats",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-05T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027060503",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-05T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027060504",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-05T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027060505",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-05T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027060501",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Salt Lake Bees",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-05T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027060602",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Sacramento River Cats",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-06T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027060603",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-06T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027060604",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-06T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027060605",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-06T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027060601",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Salt Lake Bees",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-06T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027060602",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-06T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027060603",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-06T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027060604",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-06T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027060605",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Sacramento River Cats",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-06T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027060801",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Round Rock Express",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-08T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027060802",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sacramento River Cats",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-08T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027060903",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027060904",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027060905",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-09T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027060901",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sacramento River Cats",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-09T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027061002",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-10T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061003",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-10T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061004",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Round Rock Express",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-10T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027061005",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-10T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027061001",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sacramento River Cats",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-10T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027061102",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061103",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061104",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-11T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027061105",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Round Rock Express",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-11T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027061201",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sacramento River Cats",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-12T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027061202",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-12T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061203",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-12T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061204",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-12T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027061205",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Round Rock Express",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-12T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027061201",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sacramento River Cats",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-12T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027061302",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-13T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061303",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-13T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061304",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Round Rock Express",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-13T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027061305",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-13T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027061301",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sacramento River Cats",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-13T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027061302",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-13T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027061303",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Reno Aces",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-13T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027061304",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Round Rock Express",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-13T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027061405",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-14T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027061501",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Salt Lake Bees",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-15T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027061502",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-15T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027061603",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-16T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061604",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-16T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027061605",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-06-16T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027061601",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Salt Lake Bees",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-16T16:05:00Z"
+},
+
+{
+  "id": "pcl_2027061602",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-16T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027061603",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-16T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027061704",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-17T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027061705",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-06-17T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027061701",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-17T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027061802",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Salt Lake Bees",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-18T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027061803",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-18T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061804",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-18T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027061805",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-06-18T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027061901",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-19T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027061902",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Salt Lake Bees",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-19T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027061903",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-19T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027061904",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-19T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027061905",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-06-19T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027062001",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-20T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027062002",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Salt Lake Bees",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-20T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027062003",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-20T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062004",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-20T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027062005",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-06-20T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027062001",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-06-20T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027062002",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-06-20T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027062003",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-20T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027062004",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Salt Lake Bees",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-20T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027062105",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-21T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027062201",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Round Rock Express",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-22T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027062302",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-23T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062303",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-23T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062304",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-23T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027062305",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-23T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027062301",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Round Rock Express",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-23T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027062402",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-24T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062403",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-24T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062404",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-24T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027062405",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-24T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027062401",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Round Rock Express",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-24T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027062502",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-25T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062503",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-25T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062504",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-25T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027062505",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-25T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027062601",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Round Rock Express",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-26T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027062602",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-26T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062603",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-26T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062604",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-26T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027062605",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-26T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027062601",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Round Rock Express",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-26T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027062702",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-27T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062703",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-27T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027062704",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-27T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027062705",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-27T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027062701",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-27T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027062702",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-06-27T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027062703",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Reno Aces",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-06-27T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027062704",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Round Rock Express",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-06-27T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027062805",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-06-28T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027063001",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Omaha Storm Chasers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-06-30T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027063002",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-06-30T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027063003",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-30T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027063004",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-06-30T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027063005",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-06-30T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027063001",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-06-30T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027063002",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-06-30T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027070103",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Omaha Storm Chasers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-01T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027070104",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-01T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070105",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-01T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027070201",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Omaha Storm Chasers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-02T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027070202",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-02T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070203",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-02T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027070204",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-02T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027070205",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-02T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027070301",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Omaha Storm Chasers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-03T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027070302",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-03T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070303",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-03T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027070304",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-03T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027070305",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-03T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027070401",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Omaha Storm Chasers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-04T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027070402",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-04T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070403",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-04T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027070404",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-04T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027070405",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-04T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027070401",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Omaha Storm Chasers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-04T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027070502",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-05T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027070503",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-05T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070504",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-05T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027070505",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-05T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027070601",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Reno Aces",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-06T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027070602",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-06T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027070703",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sacramento River Cats",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-07T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070704",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-07T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070705",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-07T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027070701",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sacramento River Cats",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-07T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027070702",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Reno Aces",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-07T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027070703",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-07T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027070804",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-08T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070805",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-08T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027070801",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Reno Aces",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-08T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027070802",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-08T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027070903",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sacramento River Cats",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070904",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027070905",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-09T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027071001",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-10T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027071002",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Reno Aces",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-10T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027071003",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sacramento River Cats",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-10T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027071004",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-10T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027071005",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-10T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027071001",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Reno Aces",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027071102",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-11T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027071103",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sacramento River Cats",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027071104",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027071105",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-11T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027071101",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027071102",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Reno Aces",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027071103",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Sacramento River Cats",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-11T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027071104",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-11T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027071105",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-11T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027071701",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-17T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027071702",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-17T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027071703",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-17T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027071704",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-17T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027071705",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-17T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027071801",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-18T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027071802",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-18T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027071803",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-18T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027071804",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-18T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027071805",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-18T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027071801",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-18T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027071802",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-18T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027071903",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Round Rock Express",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-19T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027071904",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-19T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027071905",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-19T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027072001",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-20T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027072002",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-20T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027072103",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-21T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072104",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-21T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072105",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-21T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027072101",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-21T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027072102",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-21T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027072103",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-21T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027072204",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-22T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072205",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-22T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072201",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-22T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027072202",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-22T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027072303",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-23T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072304",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-23T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072305",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-23T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027072401",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-24T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027072402",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-24T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027072403",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-24T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072404",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-24T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072405",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-24T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027072401",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-24T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027072502",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-25T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027072503",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-25T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072504",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-25T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072505",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-25T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027072501",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Reno Aces",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-07-25T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027072502",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-07-25T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027072503",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-07-25T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027072504",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-07-25T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027072605",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-07-26T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027072701",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-27T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027072802",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-28T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027072803",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-28T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072804",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-28T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027072805",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Nashville Sounds",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-28T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027072901",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-29T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027072902",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-29T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027072903",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-29T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027072904",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-29T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027072905",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Nashville Sounds",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-29T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027073001",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-30T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027073002",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-30T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027073003",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-30T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027073004",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-30T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027073005",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Nashville Sounds",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-30T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027073101",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-07-31T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027073102",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-07-31T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027073103",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-07-31T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027073104",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-07-31T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027073105",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Nashville Sounds",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-07-31T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027080101",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-08-01T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027080102",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-01T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080103",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-01T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027080104",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-08-01T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027080105",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Nashville Sounds",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-01T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027080101",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-01T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027080102",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sacramento River Cats",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-01T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027080103",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-08-01T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027080204",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Nashville Sounds",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-02T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027080205",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Salt Lake Bees",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-08-02T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027080301",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-03T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027080302",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-03T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027080403",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-04T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080404",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Reno Aces",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-04T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080405",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-04T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027080401",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Reno Aces",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-04T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027080402",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-04T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027080403",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-04T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027080504",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-05T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080505",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-05T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027080501",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-05T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027080502",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-05T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027080503",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-05T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027080604",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Reno Aces",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-06T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080605",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-06T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027080701",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-07T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027080702",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-07T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027080703",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-07T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080704",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Reno Aces",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-07T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080705",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-07T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027080701",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027080802",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-08T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027080803",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-08T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080804",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Reno Aces",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-08T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027080805",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-08T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027080801",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Reno Aces",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-08T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027080802",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-08T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027080803",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-08T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027080804",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-08T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027080805",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-08T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027081001",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-10T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027081002",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-10T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027081103",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081104",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-08-11T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027081105",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-11T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027081101",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-11T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027081202",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-12T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081203",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-08-12T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027081204",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-12T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027081205",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-12T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027081201",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-12T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027081302",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-13T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081303",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-08-13T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027081304",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-13T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027081305",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-13T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027081401",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-14T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027081402",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-14T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081403",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-08-14T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027081404",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-14T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027081405",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-14T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027081501",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-15T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027081502",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-15T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081503",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-15T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027081504",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-08-15T01:35:00Z"
+},
+
+{
+  "id": "pcl_2027081505",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-15T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027081501",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-15T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027081502",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-15T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027081503",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Sacramento River Cats",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-08-15T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027081504",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-15T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027081605",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Salt Lake Bees",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-16T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027081701",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-17T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027081802",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Reno Aces",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-08-18T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027081803",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Round Rock Express",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-18T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081804",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-18T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081805",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-18T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027081801",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-18T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027081902",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Reno Aces",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-08-19T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027081903",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Round Rock Express",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-19T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081904",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-19T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027081905",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-19T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027081901",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-19T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027082002",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Reno Aces",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-08-20T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027082003",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Round Rock Express",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-20T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082004",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-20T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082005",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-20T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027082101",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-21T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027082102",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Reno Aces",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-08-21T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027082103",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Round Rock Express",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-21T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082104",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-21T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082105",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-21T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027082101",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-21T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027082202",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Reno Aces",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-08-22T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027082203",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Round Rock Express",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-22T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082204",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-22T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082205",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-22T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027082201",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-08-22T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027082202",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-08-22T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027082203",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-08-22T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027082204",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Round Rock Express",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-08-22T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027082205",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Reno Aces",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-08-22T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027082401",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-24T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027082502",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Reno Aces",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-25T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082503",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sacramento River Cats",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-25T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082504",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-25T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082501",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-25T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027082602",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Reno Aces",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-26T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082603",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sacramento River Cats",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-26T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082604",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-26T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082601",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-26T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027082702",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Reno Aces",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-27T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082703",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sacramento River Cats",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-27T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082704",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-27T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082801",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-28T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027082802",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Reno Aces",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-28T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082803",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sacramento River Cats",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-28T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082804",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-28T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082901",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-29T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027082902",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Reno Aces",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-29T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027082903",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-29T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027082904",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sacramento River Cats",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-29T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027082901",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-08-29T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027082902",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Reno Aces",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-08-29T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027082903",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-08-29T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027083004",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Sacramento River Cats",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-08-30T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027090101",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-01T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027090102",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-01T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090103",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-01T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090104",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Round Rock Express",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-01T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027090105",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-01T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027090101",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-01T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027090202",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-02T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027090203",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-02T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090204",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Round Rock Express",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-02T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027090205",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-02T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027090301",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-03T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027090302",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-03T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090303",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-03T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090304",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Round Rock Express",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-03T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027090305",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-03T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027090401",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-04T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027090402",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-04T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090403",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-04T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090404",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Round Rock Express",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-04T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027090405",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-04T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027090501",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-05T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027090502",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-05T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090503",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-05T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090504",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Round Rock Express",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-05T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027090505",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-05T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027090501",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-05T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027090502",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-05T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027090503",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-05T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027090504",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Round Rock Express",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-05T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027090505",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-05T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027090701",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-09-07T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027090702",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-09-07T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027090803",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-08T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090804",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-09-08T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027090805",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-09-08T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027090801",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-09-08T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027090802",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-09-08T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027090903",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-09T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027090904",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-09-09T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027090905",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-09-09T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027090901",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-09-09T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027090902",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-09-09T23:45:00Z"
+},
+
+{
+  "id": "pcl_2027091003",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-10T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091004",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-09-10T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027091005",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-09-10T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027091101",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-09-11T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091102",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-09-11T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091103",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-11T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091104",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-09-11T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027091105",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-09-11T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027091101",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-09-11T23:05:00Z"
+},
+
+{
+  "id": "pcl_2027091202",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-09-12T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091203",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-12T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091204",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-09-12T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027091205",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-09-12T02:05:00Z"
+},
+
+{
+  "id": "pcl_2027091201",
+  "league": "PCL",
+  "team": "Round Rock Express",
+  "opponent": "Sugar Land Space Cowboys",
+  "arena": "Dell Diamond",
+  "city": "Round Rock, Texas",
+  "date": "2027-09-12T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027091202",
+  "league": "PCL",
+  "team": "Las Vegas Aviators",
+  "opponent": "Reno Aces",
+  "arena": "Las Vegas Ballpark",
+  "city": "Las Vegas, Nevada",
+  "date": "2027-09-12T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027091203",
+  "league": "PCL",
+  "team": "Salt Lake Bees",
+  "opponent": "Sacramento River Cats",
+  "arena": "Ballpark at America First Square",
+  "city": "South Jordan, Utah",
+  "date": "2027-09-12T20:05:00Z"
+},
+
+{
+  "id": "pcl_2027091204",
+  "league": "PCL",
+  "team": "Tacoma Rainiers",
+  "opponent": "Albuquerque Isotopes",
+  "arena": "Cheney Stadium",
+  "city": "Tacoma, Washington",
+  "date": "2027-09-12T20:35:00Z"
+},
+
+{
+  "id": "pcl_2027091205",
+  "league": "PCL",
+  "team": "Oklahoma City Comets",
+  "opponent": "El Paso Chihuahuas",
+  "arena": "Chickasaw Bricktown Ballpark",
+  "city": "Oklahoma City, Oklahoma",
+  "date": "2027-09-12T23:35:00Z"
+},
+
+{
+  "id": "pcl_2027091501",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-15T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091502",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-09-15T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091503",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Salt Lake Bees",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-15T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091504",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-15T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027091505",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-15T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027091501",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Salt Lake Bees",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-15T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027091602",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-09-16T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091603",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-16T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091604",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-16T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027091605",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-16T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027091601",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-09-16T17:05:00Z"
+},
+
+{
+  "id": "pcl_2027091702",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-17T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091703",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Salt Lake Bees",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-17T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091704",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-17T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027091705",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-17T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027091801",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-18T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091802",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-09-18T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091803",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Salt Lake Bees",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-18T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091804",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-18T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027091805",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-18T01:45:00Z"
+},
+
+{
+  "id": "pcl_2027091901",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-19T00:05:00Z"
+},
+
+{
+  "id": "pcl_2027091902",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-09-19T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091903",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Salt Lake Bees",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-19T00:35:00Z"
+},
+
+{
+  "id": "pcl_2027091904",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-19T01:05:00Z"
+},
+
+{
+  "id": "pcl_2027091905",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-19T01:37:00Z"
+},
+
+{
+  "id": "pcl_2027091901",
+  "league": "PCL",
+  "team": "El Paso Chihuahuas",
+  "opponent": "Salt Lake Bees",
+  "arena": "Southwest University Park",
+  "city": "El Paso, Texas",
+  "date": "2027-09-19T18:05:00Z"
+},
+
+{
+  "id": "pcl_2027091902",
+  "league": "PCL",
+  "team": "Sugar Land Space Cowboys",
+  "opponent": "Oklahoma City Comets",
+  "arena": "Constellation Field",
+  "city": "Suger Land, Texas",
+  "date": "2027-09-19T19:05:00Z"
+},
+
+{
+  "id": "pcl_2027091903",
+  "league": "PCL",
+  "team": "Albuquerque Isotopes",
+  "opponent": "Round Rock Express",
+  "arena": "Rio Grande Credit Union Field at Isotopes Park",
+  "city": "Albuquerque, New Mexico",
+  "date": "2027-09-19T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027091904",
+  "league": "PCL",
+  "team": "Sacramento River Cats",
+  "opponent": "Las Vegas Aviators",
+  "arena": "Sutter Health Park",
+  "city": "West Sacramento, California",
+  "date": "2027-09-19T19:35:00Z"
+},
+
+{
+  "id": "pcl_2027091905",
+  "league": "PCL",
+  "team": "Reno Aces",
+  "opponent": "Tacoma Rainiers",
+  "arena": "Greater Nevada Field",
+  "city": "Reno, Nevada",
+  "date": "2027-09-19T20:05:00Z"
 }
 ]
