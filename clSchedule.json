@@ -1497,5 +1497,6420 @@
   "arena": "Bank of the James Stadium",
   "city": "Lynchburg, Virginia",
   "date": "2027-04-30T07:33:00Z"
+},
+  {
+  "id": "cl_2027050101",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-05-01T21:30:00Z"
+},
+
+{
+  "id": "cl_2027050102",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Hickory Crawdads",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-01T22:05:00Z"
+},
+
+{
+  "id": "cl_2027050103",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-01T22:30:00Z"
+},
+
+{
+  "id": "cl_2027050104",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050105",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050106",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Columbia Fireflies",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050201",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-05-02T16:30:00Z"
+},
+
+{
+  "id": "cl_2027050202",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-02T18:00:00Z"
+},
+
+{
+  "id": "cl_2027050203",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-02T18:05:00Z"
+},
+
+{
+  "id": "cl_2027050204",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Hickory Crawdads",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-02T18:05:00Z"
+},
+
+{
+  "id": "cl_2027050205",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-02T18:05:00Z"
+},
+
+{
+  "id": "cl_2027050206",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Columbia Fireflies",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-02T22:35:00Z"
+},
+
+{
+  "id": "cl_2027050401",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-04T22:00:00Z"
+},
+
+{
+  "id": "cl_2027050402",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-04T22:00:00Z"
+},
+
+{
+  "id": "cl_2027050403",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-04T22:30:00Z"
+},
+
+{
+  "id": "cl_2027050404",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-04T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050405",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-04T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050406",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-04T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050501",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-05T15:00:00Z"
+},
+
+{
+  "id": "cl_2027050502",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-05T22:00:00Z"
+},
+
+{
+  "id": "cl_2027050503",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-05T22:05:00Z"
+},
+
+{
+  "id": "cl_2027050504",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-05T22:30:00Z"
+},
+
+{
+  "id": "cl_2027050505",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-05T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050506",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-05T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050601",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-06T15:00:00Z"
+},
+
+{
+  "id": "cl_2027050602",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-06T15:05:00Z"
+},
+
+{
+  "id": "cl_2027050603",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-06T22:30:00Z"
+},
+
+{
+  "id": "cl_2027050604",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-06T23:00:00Z"
+},
+
+{
+  "id": "cl_2027050605",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-06T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050606",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-06T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050701",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-07T22:30:00Z"
+},
+
+{
+  "id": "cl_2027050702",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-07T23:00:00Z"
+},
+
+{
+  "id": "cl_2027050703",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-07T23:00:00Z"
+},
+
+{
+  "id": "cl_2027050704",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-07T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050705",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-07T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050706",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-07T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050801",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-08T18:05:00Z"
+},
+
+{
+  "id": "cl_2027050802",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-08T22:05:00Z"
+},
+
+{
+  "id": "cl_2027050803",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-08T22:30:00Z"
+},
+
+{
+  "id": "cl_2027050804",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-08T23:00:00Z"
+},
+
+{
+  "id": "cl_2027050805",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-08T23:00:00Z"
+},
+
+{
+  "id": "cl_2027050806",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-08T23:05:00Z"
+},
+
+{
+  "id": "cl_2027050901",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-09T17:30:00Z"
+},
+
+{
+  "id": "cl_2027050902",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-09T17:30:00Z"
+},
+
+{
+  "id": "cl_2027050903",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-09T18:00:00Z"
+},
+
+{
+  "id": "cl_2027050904",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-09T18:05:00Z"
+},
+
+{
+  "id": "cl_2027050905",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-09T21:05:00Z"
+},
+
+{
+  "id": "cl_2027050906",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-09T21:05:00Z"
+},
+
+{
+  "id": "cl_2027051101",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-11T22:00:00Z"
+},
+
+{
+  "id": "cl_2027051102",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-11T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051103",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-11T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051104",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Hill City Howlers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-11T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051105",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-11T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051106",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-11T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051201",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-12T15:00:00Z"
+},
+
+{
+  "id": "cl_2027051202",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-12T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051203",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-12T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051204",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Hill City Howlers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051205",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051206",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051301",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-13T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051302",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-13T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051303",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Hill City Howlers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-13T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051304",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-13T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051305",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-13T23:00:00Z"
+},
+
+{
+  "id": "cl_2027051306",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-13T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051401",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-14T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051402",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-14T23:00:00Z"
+},
+
+{
+  "id": "cl_2027051403",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-14T23:00:00Z"
+},
+
+{
+  "id": "cl_2027051404",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Hill City Howlers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051405",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051406",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051501",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Hill City Howlers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-15T22:05:00Z"
+},
+
+{
+  "id": "cl_2027051502",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-15T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051503",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-15T23:00:00Z"
+},
+
+{
+  "id": "cl_2027051504",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-15T23:00:00Z"
+},
+
+{
+  "id": "cl_2027051505",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-15T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051506",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-15T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051601",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-16T18:00:00Z"
+},
+
+{
+  "id": "cl_2027051602",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-16T18:00:00Z"
+},
+
+{
+  "id": "cl_2027051603",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-16T18:00:00Z"
+},
+
+{
+  "id": "cl_2027051604",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Hill City Howlers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-16T18:05:00Z"
+},
+
+{
+  "id": "cl_2027051605",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-16T18:05:00Z"
+},
+
+{
+  "id": "cl_2027051606",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-16T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051801",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-05-18T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051802",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-18T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051803",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Wilson Warbirds",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-18T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051804",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-18T23:00:00Z"
+},
+
+{
+  "id": "cl_2027051805",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-18T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051806",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-18T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051901",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-05-19T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051902",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-19T22:30:00Z"
+},
+
+{
+  "id": "cl_2027051903",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Wilson Warbirds",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-19T22:35:00Z"
+},
+
+{
+  "id": "cl_2027051904",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-19T23:00:00Z"
+},
+
+{
+  "id": "cl_2027051905",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-19T23:05:00Z"
+},
+
+{
+  "id": "cl_2027051906",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-19T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052001",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-05-20T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052002",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-20T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052003",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-20T23:00:00Z"
+},
+
+{
+  "id": "cl_2027052004",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Wilson Warbirds",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-20T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052005",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-20T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052006",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-20T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052101",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-05-21T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052102",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-21T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052103",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-21T23:00:00Z"
+},
+
+{
+  "id": "cl_2027052104",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Wilson Warbirds",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-21T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052105",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-21T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052106",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-21T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052201",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-05-22T21:30:00Z"
+},
+
+{
+  "id": "cl_2027052202",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-22T22:05:00Z"
+},
+
+{
+  "id": "cl_2027052203",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-22T22:05:00Z"
+},
+
+{
+  "id": "cl_2027052204",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-22T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052205",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-22T23:00:00Z"
+},
+
+{
+  "id": "cl_2027052206",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Wilson Warbirds",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-22T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052301",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-05-23T16:30:00Z"
+},
+
+{
+  "id": "cl_2027052302",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-05-23T17:30:00Z"
+},
+
+{
+  "id": "cl_2027052303",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-05-23T17:30:00Z"
+},
+
+{
+  "id": "cl_2027052304",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-23T21:05:00Z"
+},
+
+{
+  "id": "cl_2027052305",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-05-23T21:05:00Z"
+},
+
+{
+  "id": "cl_2027052306",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Wilson Warbirds",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-05-23T22:35:00Z"
+},
+
+{
+  "id": "cl_2027052501",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-25T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052502",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-25T22:35:00Z"
+},
+
+{
+  "id": "cl_2027052503",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-25T22:35:00Z"
+},
+
+{
+  "id": "cl_2027052504",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-25T23:00:00Z"
+},
+
+{
+  "id": "cl_2027052505",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052506",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052601",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-26T22:05:00Z"
+},
+
+{
+  "id": "cl_2027052602",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-26T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052603",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-26T22:35:00Z"
+},
+
+{
+  "id": "cl_2027052604",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-26T22:35:00Z"
+},
+
+{
+  "id": "cl_2027052605",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-26T23:00:00Z"
+},
+
+{
+  "id": "cl_2027052606",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-26T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052701",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-27T15:05:00Z"
+},
+
+{
+  "id": "cl_2027052702",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-27T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052703",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-27T22:35:00Z"
+},
+
+{
+  "id": "cl_2027052704",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-27T22:35:00Z"
+},
+
+{
+  "id": "cl_2027052705",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-27T23:00:00Z"
+},
+
+{
+  "id": "cl_2027052706",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052801",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-28T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052802",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-28T23:00:00Z"
+},
+
+{
+  "id": "cl_2027052803",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052804",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052805",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052806",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052901",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-29T22:05:00Z"
+},
+
+{
+  "id": "cl_2027052902",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-29T22:05:00Z"
+},
+
+{
+  "id": "cl_2027052903",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-29T22:30:00Z"
+},
+
+{
+  "id": "cl_2027052904",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-29T23:00:00Z"
+},
+
+{
+  "id": "cl_2027052905",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-29T23:05:00Z"
+},
+
+{
+  "id": "cl_2027052906",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-29T23:05:00Z"
+},
+
+{
+  "id": "cl_2027053001",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-05-30T18:05:00Z"
+},
+
+{
+  "id": "cl_2027053002",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-05-30T18:05:00Z"
+},
+
+{
+  "id": "cl_2027053003",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-05-30T21:05:00Z"
+},
+
+{
+  "id": "cl_2027053004",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-30T21:35:00Z"
+},
+
+{
+  "id": "cl_2027053005",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-05-30T22:00:00Z"
+},
+
+{
+  "id": "cl_2027053006",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-05-30T22:30:00Z"
+},
+
+{
+  "id": "cl_2027053101",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-05-31T20:05:00Z"
+},
+
+{
+  "id": "cl_2027053102",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-05-31T22:05:00Z"
+},
+  {
+  "id": "cl_2027060101",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hickory Crawdads",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-01T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060102",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-01T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060103",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-01T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060104",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-01T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060201",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hickory Crawdads",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-02T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060202",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-02T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060203",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-02T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060204",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-02T22:35:00Z"
+},
+
+{
+  "id": "cl_2027060205",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-02T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060206",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-02T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060301",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hickory Crawdads",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060302",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060303",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060304",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-03T22:35:00Z"
+},
+
+{
+  "id": "cl_2027060305",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-03T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060306",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-03T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060401",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hickory Crawdads",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-04T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060402",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-04T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060403",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-04T23:00:00Z"
+},
+
+{
+  "id": "cl_2027060404",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060405",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060406",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060501",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-05T21:30:00Z"
+},
+
+{
+  "id": "cl_2027060502",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-05T22:05:00Z"
+},
+
+{
+  "id": "cl_2027060503",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hickory Crawdads",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-05T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060504",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-05T22:35:00Z"
+},
+
+{
+  "id": "cl_2027060505",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-05T23:00:00Z"
+},
+
+{
+  "id": "cl_2027060506",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-05T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060601",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-06T16:30:00Z"
+},
+
+{
+  "id": "cl_2027060602",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hickory Crawdads",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-06T17:30:00Z"
+},
+
+{
+  "id": "cl_2027060603",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-06T18:05:00Z"
+},
+
+{
+  "id": "cl_2027060604",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-06T18:05:00Z"
+},
+
+{
+  "id": "cl_2027060605",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-06T21:00:00Z"
+},
+
+{
+  "id": "cl_2027060606",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-06T21:05:00Z"
+},
+
+{
+  "id": "cl_2027060801",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-08T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060802",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Augusta GreenJackets",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-06-08T23:00:00Z"
+},
+
+{
+  "id": "cl_2027060803",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-08T23:00:00Z"
+},
+
+{
+  "id": "cl_2027060804",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-08T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060805",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-08T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060806",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-08T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060901",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Augusta GreenJackets",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-06-09T16:07:00Z"
+},
+
+{
+  "id": "cl_2027060902",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-09T22:30:00Z"
+},
+
+{
+  "id": "cl_2027060903",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-09T23:00:00Z"
+},
+
+{
+  "id": "cl_2027060904",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-09T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060905",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-09T23:05:00Z"
+},
+
+{
+  "id": "cl_2027060906",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-09T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061001",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-10T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061002",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Augusta GreenJackets",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-06-10T23:00:00Z"
+},
+
+{
+  "id": "cl_2027061003",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-10T23:00:00Z"
+},
+
+{
+  "id": "cl_2027061004",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061005",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061006",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061101",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-11T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061102",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Augusta GreenJackets",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-06-11T23:00:00Z"
+},
+
+{
+  "id": "cl_2027061103",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-11T23:00:00Z"
+},
+
+{
+  "id": "cl_2027061104",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-11T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061105",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-11T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061106",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-11T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061201",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-12T21:30:00Z"
+},
+
+{
+  "id": "cl_2027061202",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-12T22:05:00Z"
+},
+
+{
+  "id": "cl_2027061203",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Augusta GreenJackets",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-06-12T23:00:00Z"
+},
+
+{
+  "id": "cl_2027061204",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-12T23:00:00Z"
+},
+
+{
+  "id": "cl_2027061205",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-12T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061206",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-12T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061301",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-13T16:30:00Z"
+},
+
+{
+  "id": "cl_2027061302",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-13T17:30:00Z"
+},
+
+{
+  "id": "cl_2027061303",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Augusta GreenJackets",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-06-13T18:00:00Z"
+},
+
+{
+  "id": "cl_2027061304",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-13T18:05:00Z"
+},
+
+{
+  "id": "cl_2027061305",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-13T21:05:00Z"
+},
+
+{
+  "id": "cl_2027061306",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-13T22:35:00Z"
+},
+
+{
+  "id": "cl_2027061501",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hill City Howlers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-15T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061502",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-15T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061503",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-15T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061504",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-15T22:35:00Z"
+},
+
+{
+  "id": "cl_2027061505",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-15T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061506",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Columbia Fireflies",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-15T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061601",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-16T16:00:00Z"
+},
+
+{
+  "id": "cl_2027061602",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hill City Howlers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-16T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061603",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-16T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061604",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-16T22:35:00Z"
+},
+
+{
+  "id": "cl_2027061605",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-16T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061606",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Columbia Fireflies",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-16T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061701",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-17T17:00:00Z"
+},
+
+{
+  "id": "cl_2027061702",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hill City Howlers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-17T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061703",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-17T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061704",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-17T22:35:00Z"
+},
+
+{
+  "id": "cl_2027061705",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-17T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061706",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Columbia Fireflies",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-17T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061801",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hill City Howlers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-18T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061802",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-18T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061803",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-18T23:00:00Z"
+},
+
+{
+  "id": "cl_2027061804",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061805",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061806",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Columbia Fireflies",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "cl_2027061901",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Columbia Fireflies",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-19T22:05:00Z"
+},
+
+{
+  "id": "cl_2027061902",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hill City Howlers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-19T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061903",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-19T22:30:00Z"
+},
+
+{
+  "id": "cl_2027061904",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-19T22:35:00Z"
+},
+
+{
+  "id": "cl_2027061905",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-19T23:00:00Z"
+},
+
+{
+  "id": "cl_2027061906",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-19T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062001",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-20T17:30:00Z"
+},
+
+{
+  "id": "cl_2027062002",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-20T18:05:00Z"
+},
+
+{
+  "id": "cl_2027062003",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-06-20T18:05:00Z"
+},
+
+{
+  "id": "cl_2027062004",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hill City Howlers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-20T20:00:00Z"
+},
+
+{
+  "id": "cl_2027062005",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-20T21:00:00Z"
+},
+
+{
+  "id": "cl_2027062006",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Columbia Fireflies",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-20T21:05:00Z"
+},
+
+{
+  "id": "cl_2027062201",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hickory Crawdads",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-22T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062202",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-22T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062203",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-22T23:00:00Z"
+},
+
+{
+  "id": "cl_2027062204",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-22T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062205",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-22T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062206",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-22T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062301",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hickory Crawdads",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-23T16:00:00Z"
+},
+
+{
+  "id": "cl_2027062302",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-23T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062303",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-23T23:00:00Z"
+},
+
+{
+  "id": "cl_2027062304",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-23T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062305",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-23T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062306",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-23T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062401",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hickory Crawdads",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-24T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062402",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-24T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062403",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-24T23:00:00Z"
+},
+
+{
+  "id": "cl_2027062404",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-24T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062405",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-24T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062406",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-24T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062501",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hickory Crawdads",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-25T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062502",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-25T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062503",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-25T23:00:00Z"
+},
+
+{
+  "id": "cl_2027062504",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062505",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062506",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062601",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-26T21:30:00Z"
+},
+
+{
+  "id": "cl_2027062602",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-26T22:05:00Z"
+},
+
+{
+  "id": "cl_2027062603",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hickory Crawdads",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-26T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062604",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-26T23:00:00Z"
+},
+
+{
+  "id": "cl_2027062605",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062606",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "cl_2027062701",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-06-27T16:30:00Z"
+},
+
+{
+  "id": "cl_2027062702",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-27T17:30:00Z"
+},
+
+{
+  "id": "cl_2027062703",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Wilson Warbirds",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-06-27T21:05:00Z"
+},
+
+{
+  "id": "cl_2027062704",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-06-27T21:05:00Z"
+},
+
+{
+  "id": "cl_2027062705",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Hickory Crawdads",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-06-27T22:00:00Z"
+},
+
+{
+  "id": "cl_2027062706",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-06-27T22:35:00Z"
+},
+
+{
+  "id": "cl_2027062901",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Wilson Warbirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-29T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062902",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-29T22:30:00Z"
+},
+
+{
+  "id": "cl_2027062903",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Salem RidgeYaks",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-29T22:35:00Z"
+},
+
+{
+  "id": "cl_2027062904",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-29T23:00:00Z"
+},
+
+{
+  "id": "cl_2027062905",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-06-29T23:00:00Z"
+},
+
+{
+  "id": "cl_2027062906",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-29T23:05:00Z"
+},
+
+{
+  "id": "cl_2027063001",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Wilson Warbirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-06-30T22:30:00Z"
+},
+
+{
+  "id": "cl_2027063002",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-06-30T22:30:00Z"
+},
+
+{
+  "id": "cl_2027063003",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Salem RidgeYaks",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-06-30T22:35:00Z"
+},
+
+{
+  "id": "cl_2027063004",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-06-30T23:00:00Z"
+},
+
+{
+  "id": "cl_2027063005",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-06-30T23:00:00Z"
+},
+
+{
+  "id": "cl_2027063006",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-06-30T23:05:00Z"
+},
+  {
+  "id": "cl_2027070101",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Wilson Warbirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-01T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070102",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-01T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070103",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Salem RidgeYaks",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-01T22:35:00Z"
+},
+
+{
+  "id": "cl_2027070104",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-01T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070105",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-01T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070106",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-01T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070201",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Wilson Warbirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-02T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070202",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-02T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070203",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-02T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070204",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-02T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070205",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Salem RidgeYaks",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-02T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070206",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-02T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070301",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Wilson Warbirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070302",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Salem RidgeYaks",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "cl_2027070303",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "cl_2027070304",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-03T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070305",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-03T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070306",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-03T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070401",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Wilson Warbirds",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-04T21:00:00Z"
+},
+
+{
+  "id": "cl_2027070402",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Hill City Howlers",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-04T21:00:00Z"
+},
+
+{
+  "id": "cl_2027070403",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-04T22:00:00Z"
+},
+
+{
+  "id": "cl_2027070404",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-04T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070405",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Salem RidgeYaks",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-04T22:35:00Z"
+},
+
+{
+  "id": "cl_2027070406",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-04T22:35:00Z"
+},
+
+{
+  "id": "cl_2027070601",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-06T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070602",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-06T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070603",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-06T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070604",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-06T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070605",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Columbia Fireflies",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-06T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070606",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-06T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070701",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-07T16:05:00Z"
+},
+
+{
+  "id": "cl_2027070702",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-07T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070703",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-07T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070704",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-07T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070705",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Columbia Fireflies",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-07T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070706",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-07T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070801",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-08T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070802",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-08T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070803",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070804",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070805",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Columbia Fireflies",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070806",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070901",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-09T22:30:00Z"
+},
+
+{
+  "id": "cl_2027070902",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-09T23:00:00Z"
+},
+
+{
+  "id": "cl_2027070903",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070904",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070905",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Columbia Fireflies",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "cl_2027070906",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071001",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-10T22:05:00Z"
+},
+
+{
+  "id": "cl_2027071002",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-10T22:30:00Z"
+},
+
+{
+  "id": "cl_2027071003",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-10T23:00:00Z"
+},
+
+{
+  "id": "cl_2027071004",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071005",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Columbia Fireflies",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071006",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071101",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-11T17:30:00Z"
+},
+
+{
+  "id": "cl_2027071102",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-11T18:00:00Z"
+},
+
+{
+  "id": "cl_2027071103",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "cl_2027071104",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "cl_2027071105",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-11T21:05:00Z"
+},
+
+{
+  "id": "cl_2027071106",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Columbia Fireflies",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-11T22:35:00Z"
+},
+
+{
+  "id": "cl_2027071601",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-16T22:30:00Z"
+},
+
+{
+  "id": "cl_2027071602",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-16T22:30:00Z"
+},
+
+{
+  "id": "cl_2027071603",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hickory Crawdads",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071604",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071605",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071606",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071701",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-17T21:30:00Z"
+},
+
+{
+  "id": "cl_2027071702",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-07-17T22:05:00Z"
+},
+
+{
+  "id": "cl_2027071703",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-17T22:30:00Z"
+},
+
+{
+  "id": "cl_2027071704",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hickory Crawdads",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-17T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071705",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-17T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071706",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-17T23:05:00Z"
+},
+
+{
+  "id": "cl_2027071801",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-18T16:30:00Z"
+},
+
+{
+  "id": "cl_2027071802",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hickory Crawdads",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-18T18:05:00Z"
+},
+
+{
+  "id": "cl_2027071803",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-18T20:00:00Z"
+},
+
+{
+  "id": "cl_2027071804",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-18T21:05:00Z"
+},
+
+{
+  "id": "cl_2027071805",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-07-18T21:05:00Z"
+},
+
+{
+  "id": "cl_2027071806",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-18T22:35:00Z"
+},
+
+{
+  "id": "cl_2027072001",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-20T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072002",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-20T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072003",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-20T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072004",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-20T22:35:00Z"
+},
+
+{
+  "id": "cl_2027072005",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-20T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072006",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-20T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072101",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-21T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072102",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-21T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072103",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-21T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072104",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-21T22:35:00Z"
+},
+
+{
+  "id": "cl_2027072105",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-21T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072106",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-21T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072201",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-22T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072202",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-22T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072203",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-22T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072204",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-22T22:35:00Z"
+},
+
+{
+  "id": "cl_2027072205",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-22T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072206",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-22T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072301",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-23T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072302",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-23T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072303",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-23T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072304",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-23T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072305",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-23T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072306",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-23T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072401",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-24T21:00:00Z"
+},
+
+{
+  "id": "cl_2027072402",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-24T21:30:00Z"
+},
+
+{
+  "id": "cl_2027072403",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-24T22:05:00Z"
+},
+
+{
+  "id": "cl_2027072404",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-24T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072405",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-24T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072406",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-24T23:00:00Z"
+},
+
+{
+  "id": "cl_2027072501",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-07-25T16:30:00Z"
+},
+
+{
+  "id": "cl_2027072502",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-07-25T17:30:00Z"
+},
+
+{
+  "id": "cl_2027072503",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-07-25T18:00:00Z"
+},
+
+{
+  "id": "cl_2027072504",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-07-25T20:00:00Z"
+},
+
+{
+  "id": "cl_2027072505",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-07-25T21:00:00Z"
+},
+
+{
+  "id": "cl_2027072506",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-07-25T21:05:00Z"
+},
+
+{
+  "id": "cl_2027072701",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-27T22:05:00Z"
+},
+
+{
+  "id": "cl_2027072702",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hill City Howlers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-27T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072703",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072704",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Hickory Crawdads",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072705",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072706",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072801",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-28T15:05:00Z"
+},
+
+{
+  "id": "cl_2027072802",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hill City Howlers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-28T17:00:00Z"
+},
+
+{
+  "id": "cl_2027072803",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072804",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Hickory Crawdads",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072805",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072806",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-07-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072901",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hill City Howlers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-29T22:30:00Z"
+},
+
+{
+  "id": "cl_2027072902",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072903",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Hickory Crawdads",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072904",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072905",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "cl_2027072906",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "cl_2027073001",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hill City Howlers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-30T22:30:00Z"
+},
+
+{
+  "id": "cl_2027073002",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "cl_2027073003",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Hickory Crawdads",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "cl_2027073004",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "cl_2027073005",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "cl_2027073006",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "cl_2027073101",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-07-31T22:05:00Z"
+},
+
+{
+  "id": "cl_2027073102",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-07-31T22:05:00Z"
+},
+
+{
+  "id": "cl_2027073103",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hill City Howlers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-07-31T22:30:00Z"
+},
+
+{
+  "id": "cl_2027073104",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Hickory Crawdads",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-07-31T23:05:00Z"
+},
+
+{
+  "id": "cl_2027073105",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-07-31T23:05:00Z"
+},
+
+{
+  "id": "cl_2027073106",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-07-31T23:05:00Z"
+},
+  {
+  "id": "cl_2027080101",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Hill City Howlers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-01T17:30:00Z"
+},
+
+{
+  "id": "cl_2027080102",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-01T18:05:00Z"
+},
+
+{
+  "id": "cl_2027080103",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-01T21:05:00Z"
+},
+
+{
+  "id": "cl_2027080104",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-01T21:05:00Z"
+},
+
+{
+  "id": "cl_2027080105",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-01T21:05:00Z"
+},
+
+{
+  "id": "cl_2027080106",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Hickory Crawdads",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-01T22:35:00Z"
+},
+
+{
+  "id": "cl_2027080301",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080302",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080303",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080304",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Charleston RiverDogs",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-03T22:35:00Z"
+},
+
+{
+  "id": "cl_2027080305",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-03T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080306",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-03T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080401",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-04T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080402",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-04T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080403",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-04T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080404",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Charleston RiverDogs",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-04T22:35:00Z"
+},
+
+{
+  "id": "cl_2027080405",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-04T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080406",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-04T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080501",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-05T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080502",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-05T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080503",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-05T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080504",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Charleston RiverDogs",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-05T22:35:00Z"
+},
+
+{
+  "id": "cl_2027080505",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-05T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080506",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-05T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080601",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-06T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080602",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-06T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080603",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080604",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080605",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080606",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Charleston RiverDogs",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-06T23:05:00Z"
+},
+
+{
+  "id": "cl_2027080701",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-07T21:30:00Z"
+},
+
+{
+  "id": "cl_2027080702",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Charleston RiverDogs",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-07T22:05:00Z"
+},
+
+{
+  "id": "cl_2027080703",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-07T22:30:00Z"
+},
+
+{
+  "id": "cl_2027080704",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-07T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080705",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-07T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080706",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-07T23:00:00Z"
+},
+
+{
+  "id": "cl_2027080801",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-08T16:30:00Z"
+},
+
+{
+  "id": "cl_2027080802",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-08T17:30:00Z"
+},
+
+{
+  "id": "cl_2027080803",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Columbia Fireflies",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-08T18:00:00Z"
+},
+
+{
+  "id": "cl_2027080804",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-08T20:00:00Z"
+},
+
+{
+  "id": "cl_2027080805",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-08T21:00:00Z"
+},
+
+{
+  "id": "cl_2027080806",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Charleston RiverDogs",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-08T21:05:00Z"
+},
+
+{
+  "id": "cl_2027081001",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-10T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081002",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081003",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Hickory Crawdads",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081004",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081005",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081006",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081101",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-11T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081102",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081103",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Hickory Crawdads",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081104",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081105",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081106",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081201",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-12T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081202",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081203",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Hickory Crawdads",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081204",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081205",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081206",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081301",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-13T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081302",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081303",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Hickory Crawdads",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081304",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081305",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081306",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081401",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Hickory Crawdads",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-14T22:05:00Z"
+},
+
+{
+  "id": "cl_2027081402",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-14T22:05:00Z"
+},
+
+{
+  "id": "cl_2027081403",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-14T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081404",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-14T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081405",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-14T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081406",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-14T23:05:00Z"
+},
+
+{
+  "id": "cl_2027081501",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-15T17:30:00Z"
+},
+
+{
+  "id": "cl_2027081502",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-15T18:05:00Z"
+},
+
+{
+  "id": "cl_2027081503",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Hickory Crawdads",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-15T21:05:00Z"
+},
+
+{
+  "id": "cl_2027081504",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-15T21:05:00Z"
+},
+
+{
+  "id": "cl_2027081505",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-15T21:05:00Z"
+},
+
+{
+  "id": "cl_2027081506",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-15T22:35:00Z"
+},
+
+{
+  "id": "cl_2027081701",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-17T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081702",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-17T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081703",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-17T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081704",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-17T22:35:00Z"
+},
+
+{
+  "id": "cl_2027081705",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-17T23:00:00Z"
+},
+
+{
+  "id": "cl_2027081706",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-17T23:00:00Z"
+},
+
+{
+  "id": "cl_2027081801",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-18T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081802",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-18T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081803",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-18T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081804",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-18T22:35:00Z"
+},
+
+{
+  "id": "cl_2027081805",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-18T23:00:00Z"
+},
+
+{
+  "id": "cl_2027081806",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-18T23:00:00Z"
+},
+
+{
+  "id": "cl_2027081901",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-19T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081902",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-19T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081903",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-19T22:30:00Z"
+},
+
+{
+  "id": "cl_2027081904",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-19T22:35:00Z"
+},
+
+{
+  "id": "cl_2027081905",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-19T23:00:00Z"
+},
+
+{
+  "id": "cl_2027081906",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-19T23:00:00Z"
+},
+
+{
+  "id": "cl_2027082001",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-20T22:30:00Z"
+},
+
+{
+  "id": "cl_2027082002",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-20T22:30:00Z"
+},
+
+{
+  "id": "cl_2027082003",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "cl_2027082004",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "cl_2027082005",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "cl_2027082006",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-20T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082101",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-21T21:30:00Z"
+},
+
+{
+  "id": "cl_2027082102",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-21T22:05:00Z"
+},
+
+{
+  "id": "cl_2027082103",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-21T22:30:00Z"
+},
+
+{
+  "id": "cl_2027082104",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-21T23:00:00Z"
+},
+
+{
+  "id": "cl_2027082105",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-21T23:00:00Z"
+},
+
+{
+  "id": "cl_2027082106",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-21T23:00:00Z"
+},
+
+{
+  "id": "cl_2027082201",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-22T16:30:00Z"
+},
+
+{
+  "id": "cl_2027082202",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Charleston RiverDogs",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-22T17:30:00Z"
+},
+
+{
+  "id": "cl_2027082203",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-22T18:00:00Z"
+},
+
+{
+  "id": "cl_2027082204",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-22T20:00:00Z"
+},
+
+{
+  "id": "cl_2027082205",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Wilson Warbirds",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-22T21:00:00Z"
+},
+
+{
+  "id": "cl_2027082206",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Columbia Fireflies",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-22T21:05:00Z"
+},
+
+{
+  "id": "cl_2027082401",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-24T22:30:00Z"
+},
+
+{
+  "id": "cl_2027082402",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082403",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082404",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082405",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082406",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082501",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-25T17:00:00Z"
+},
+
+{
+  "id": "cl_2027082502",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082503",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082504",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082505",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082506",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082601",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-26T22:30:00Z"
+},
+
+{
+  "id": "cl_2027082602",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082603",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082604",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082605",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082606",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082701",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-27T22:30:00Z"
+},
+
+{
+  "id": "cl_2027082702",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082703",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082704",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082705",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082706",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082801",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-28T22:05:00Z"
+},
+
+{
+  "id": "cl_2027082802",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-28T22:05:00Z"
+},
+
+{
+  "id": "cl_2027082803",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-28T22:30:00Z"
+},
+
+{
+  "id": "cl_2027082804",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082805",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082806",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "cl_2027082901",
+  "league": "CL",
+  "team": "Fredericksburg Nationals",
+  "opponent": "Salem RidgeYaks",
+  "arena": "Virginia Credit Union Stadium",
+  "city": "Fredericksburg, Virginia",
+  "date": "2027-08-29T17:30:00Z"
+},
+
+{
+  "id": "cl_2027082902",
+  "league": "CL",
+  "team": "Wilson Warbirds",
+  "opponent": "Hill City Howlers",
+  "arena": "Wilson Stadium",
+  "city": "Wilson, North Carolina",
+  "date": "2027-08-29T18:05:00Z"
+},
+
+{
+  "id": "cl_2027082903",
+  "league": "CL",
+  "team": "Delmarva Shorebirds",
+  "opponent": "Fayetteville Woodpeckers",
+  "arena": "Arthur W. Perdue Stadium",
+  "city": "Salisbury, Maryland",
+  "date": "2027-08-29T18:05:00Z"
+},
+
+{
+  "id": "cl_2027082904",
+  "league": "CL",
+  "team": "Charleston RiverDogs",
+  "opponent": "Augusta GreenJackets",
+  "arena": "Joseph P. Riley Jr. Park",
+  "city": "Charleston, South Carolina",
+  "date": "2027-08-29T21:05:00Z"
+},
+
+{
+  "id": "cl_2027082905",
+  "league": "CL",
+  "team": "Myrtle Beach Pelicans",
+  "opponent": "Kannapolis Cannon Ballers",
+  "arena": "Pelicans Ballpark",
+  "city": "Myrtle Beach, South Carolina",
+  "date": "2027-08-29T21:05:00Z"
+},
+
+{
+  "id": "cl_2027082906",
+  "league": "CL",
+  "team": "Columbia Fireflies",
+  "opponent": "Hickory Crawdads",
+  "arena": "Segra Park",
+  "city": "Columbia, South Carolina",
+  "date": "2027-08-29T21:05:00Z"
+},
+
+{
+  "id": "cl_2027083101",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-08-31T22:30:00Z"
+},
+
+{
+  "id": "cl_2027083102",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-08-31T22:30:00Z"
+},
+
+{
+  "id": "cl_2027083103",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-08-31T22:30:00Z"
+},
+
+{
+  "id": "cl_2027083104",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-08-31T22:35:00Z"
+},
+
+{
+  "id": "cl_2027083105",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-08-31T23:00:00Z"
+},
+
+{
+  "id": "cl_2027083106",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-08-31T23:00:00Z"
+},
+  {
+  "id": "cl_2027090101",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090102",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090103",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090104",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-09-01T22:35:00Z"
+},
+
+{
+  "id": "cl_2027090105",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-09-01T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090106",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-09-01T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090201",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090202",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090203",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090204",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-09-02T22:35:00Z"
+},
+
+{
+  "id": "cl_2027090205",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-09-02T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090206",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-09-02T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090301",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-09-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090302",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-09-03T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090303",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090304",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090305",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090306",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-09-03T23:05:00Z"
+},
+
+{
+  "id": "cl_2027090401",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-09-04T21:30:00Z"
+},
+
+{
+  "id": "cl_2027090402",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-09-04T22:05:00Z"
+},
+
+{
+  "id": "cl_2027090403",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-09-04T22:30:00Z"
+},
+
+{
+  "id": "cl_2027090404",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-09-04T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090405",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-09-04T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090406",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-09-04T23:00:00Z"
+},
+
+{
+  "id": "cl_2027090501",
+  "league": "CL",
+  "team": "Hill City Howlers",
+  "opponent": "Delmarva Shorebirds",
+  "arena": "Bank of the James Stadium",
+  "city": "Lynchburg, Virginia",
+  "date": "2027-09-05T16:30:00Z"
+},
+
+{
+  "id": "cl_2027090502",
+  "league": "CL",
+  "team": "Kannapolis Cannon Ballers",
+  "opponent": "Columbia Fireflies",
+  "arena": "Atrium Health Ballpark",
+  "city": "Kannapolis, North Carolina",
+  "date": "2027-09-05T17:30:00Z"
+},
+
+{
+  "id": "cl_2027090503",
+  "league": "CL",
+  "team": "Salem RidgeYaks",
+  "opponent": "Wilson Warbirds",
+  "arena": "Salem Memorial Ballpark",
+  "city": "Salem, Virginia",
+  "date": "2027-09-05T18:00:00Z"
+},
+
+{
+  "id": "cl_2027090504",
+  "league": "CL",
+  "team": "Hickory Crawdads",
+  "opponent": "Charleston RiverDogs",
+  "arena": "L. P. Frans Stadium",
+  "city": "Hickory, North Carolina",
+  "date": "2027-09-05T18:00:00Z"
+},
+
+{
+  "id": "cl_2027090505",
+  "league": "CL",
+  "team": "Fayetteville Woodpeckers",
+  "opponent": "Fredericksburg Nationals",
+  "arena": "Segra Stadium",
+  "city": "Fayetteville, North Carolina",
+  "date": "2027-09-05T18:00:00Z"
+},
+
+{
+  "id": "cl_2027090506",
+  "league": "CL",
+  "team": "Augusta GreenJackets",
+  "opponent": "Myrtle Beach Pelicans",
+  "arena": "SRP Park",
+  "city": "North Augusta, South Carolina",
+  "date": "2027-09-05T22:05:00Z"
 }
 ]
