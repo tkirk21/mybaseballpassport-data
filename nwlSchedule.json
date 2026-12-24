@@ -2336,7 +2336,7 @@
   "date": "2027-07-01T02:05:00Z"
 },
 
-https://statsapi.mlb.com/api/v1/schedule?sportId=13&startDate=2027-07-01&endDate=2027-07-31
+
 {
   "id": "nwl_2027070201",
   "league": "NWL",
@@ -3086,7 +3086,7 @@ https://statsapi.mlb.com/api/v1/schedule?sportId=13&startDate=2027-07-01&endDate
   "date": "2027-08-01T02:05:00Z"
 },
 
-https://statsapi.mlb.com/api/v1/schedule?sportId=13&startDate=2027-08-01&endDate=2027-08-31
+
 {
   "id": "nwl_2027080101",
   "league": "NWL",
