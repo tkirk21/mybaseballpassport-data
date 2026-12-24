@@ -1497,5 +1497,6425 @@
   "arena": "HomeTrust Park",
   "city": "Asheville, North Carolina",
   "date": "2027-04-30T04:03:00Z"
+},
+  {
+  "id": "sal_2027050101",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-01T19:05:00Z"
+},
+
+{
+  "id": "sal_2027050102",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Frederick Keys",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-05-01T20:05:00Z"
+},
+
+{
+  "id": "sal_2027050103",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-01T21:05:00Z"
+},
+
+{
+  "id": "sal_2027050104",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Greenville Drive",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-01T22:05:00Z"
+},
+
+{
+  "id": "sal_2027050105",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-01T22:30:00Z"
+},
+
+{
+  "id": "sal_2027050106",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-01T22:45:00Z"
+},
+
+{
+  "id": "sal_2027050201",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-02T17:00:00Z"
+},
+
+{
+  "id": "sal_2027050202",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-02T17:05:00Z"
+},
+
+{
+  "id": "sal_2027050203",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Frederick Keys",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-05-02T17:05:00Z"
+},
+
+{
+  "id": "sal_2027050204",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Greenville Drive",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-02T17:05:00Z"
+},
+
+{
+  "id": "sal_2027050205",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-02T18:00:00Z"
+},
+
+{
+  "id": "sal_2027050206",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-02T18:05:00Z"
+},
+
+{
+  "id": "sal_2027050401",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-04T22:00:00Z"
+},
+
+{
+  "id": "sal_2027050402",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-04T22:00:00Z"
+},
+
+{
+  "id": "sal_2027050403",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-04T22:00:00Z"
+},
+
+{
+  "id": "sal_2027050404",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Rome Emperors",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-04T22:05:00Z"
+},
+
+{
+  "id": "sal_2027050405",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-04T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050406",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-04T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050501",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-05T15:00:00Z"
+},
+
+{
+  "id": "sal_2027050502",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-05T15:00:00Z"
+},
+
+{
+  "id": "sal_2027050503",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-05T15:00:00Z"
+},
+
+{
+  "id": "sal_2027050504",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Rome Emperors",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-05T15:05:00Z"
+},
+
+{
+  "id": "sal_2027050505",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-05T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050506",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-05T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050601",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-06T22:30:00Z"
+},
+
+{
+  "id": "sal_2027050602",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Rome Emperors",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-06T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050603",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-06T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050604",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-06T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050605",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-06T22:40:00Z"
+},
+
+{
+  "id": "sal_2027050606",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-06T23:00:00Z"
+},
+
+{
+  "id": "sal_2027050701",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-07T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050702",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-07T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050703",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-07T22:40:00Z"
+},
+
+{
+  "id": "sal_2027050704",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-07T23:00:00Z"
+},
+
+{
+  "id": "sal_2027050705",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-07T23:00:00Z"
+},
+
+{
+  "id": "sal_2027050706",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Rome Emperors",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-07T23:05:00Z"
+},
+
+{
+  "id": "sal_2027050801",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-08T18:00:00Z"
+},
+
+{
+  "id": "sal_2027050802",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Rome Emperors",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-08T21:05:00Z"
+},
+
+{
+  "id": "sal_2027050803",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-08T22:00:00Z"
+},
+
+{
+  "id": "sal_2027050804",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-08T22:05:00Z"
+},
+
+{
+  "id": "sal_2027050805",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-08T22:30:00Z"
+},
+
+{
+  "id": "sal_2027050806",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-08T22:35:00Z"
+},
+
+{
+  "id": "sal_2027050901",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "sal_2027050902",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-09T17:05:00Z"
+},
+
+{
+  "id": "sal_2027050903",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-09T18:00:00Z"
+},
+
+{
+  "id": "sal_2027050904",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-09T18:00:00Z"
+},
+
+{
+  "id": "sal_2027050905",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Rome Emperors",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-09T18:05:00Z"
+},
+
+{
+  "id": "sal_2027050906",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-09T18:05:00Z"
+},
+
+{
+  "id": "sal_2027051101",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-11T22:00:00Z"
+},
+
+{
+  "id": "sal_2027051102",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-05-11T22:05:00Z"
+},
+
+{
+  "id": "sal_2027051103",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-11T22:30:00Z"
+},
+
+{
+  "id": "sal_2027051104",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-11T22:35:00Z"
+},
+
+{
+  "id": "sal_2027051105",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-11T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051106",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-11T23:05:00Z"
+},
+
+{
+  "id": "sal_2027051201",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-12T15:00:00Z"
+},
+
+{
+  "id": "sal_2027051202",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-05-12T15:05:00Z"
+},
+
+{
+  "id": "sal_2027051203",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-12T16:07:00Z"
+},
+
+{
+  "id": "sal_2027051204",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-12T22:30:00Z"
+},
+
+{
+  "id": "sal_2027051205",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "sal_2027051206",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-12T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051301",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-13T22:30:00Z"
+},
+
+{
+  "id": "sal_2027051302",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-13T22:35:00Z"
+},
+
+{
+  "id": "sal_2027051303",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-05-13T22:35:00Z"
+},
+
+{
+  "id": "sal_2027051304",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-13T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051305",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-13T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051306",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-13T23:35:00Z"
+},
+
+{
+  "id": "sal_2027051401",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-14T22:30:00Z"
+},
+
+{
+  "id": "sal_2027051402",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-14T22:35:00Z"
+},
+
+{
+  "id": "sal_2027051403",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-05-14T22:35:00Z"
+},
+
+{
+  "id": "sal_2027051404",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-14T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051405",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-14T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051406",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-14T23:35:00Z"
+},
+
+{
+  "id": "sal_2027051501",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-15T19:05:00Z"
+},
+
+{
+  "id": "sal_2027051502",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-05-15T20:05:00Z"
+},
+
+{
+  "id": "sal_2027051503",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-15T21:05:00Z"
+},
+
+{
+  "id": "sal_2027051504",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-15T22:30:00Z"
+},
+
+{
+  "id": "sal_2027051505",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-15T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051506",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-15T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051601",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-16T17:00:00Z"
+},
+
+{
+  "id": "sal_2027051602",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-16T17:05:00Z"
+},
+
+{
+  "id": "sal_2027051603",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-05-16T17:05:00Z"
+},
+
+{
+  "id": "sal_2027051604",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-16T18:00:00Z"
+},
+
+{
+  "id": "sal_2027051605",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-16T18:05:00Z"
+},
+
+{
+  "id": "sal_2027051606",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-16T19:05:00Z"
+},
+
+{
+  "id": "sal_2027051801",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-18T22:05:00Z"
+},
+
+{
+  "id": "sal_2027051802",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-18T22:30:00Z"
+},
+
+{
+  "id": "sal_2027051803",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-18T22:35:00Z"
+},
+
+{
+  "id": "sal_2027051804",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-18T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051805",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-18T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051806",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-18T23:00:00Z"
+},
+
+{
+  "id": "sal_2027051901",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-19T15:05:00Z"
+},
+
+{
+  "id": "sal_2027051902",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-19T22:30:00Z"
+},
+
+{
+  "id": "sal_2027051903",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-19T22:35:00Z"
+},
+
+{
+  "id": "sal_2027051904",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-19T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051905",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-19T22:45:00Z"
+},
+
+{
+  "id": "sal_2027051906",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-19T23:00:00Z"
+},
+
+{
+  "id": "sal_2027052001",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-20T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052002",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-20T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052003",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-20T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052004",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-20T22:45:00Z"
+},
+
+{
+  "id": "sal_2027052005",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-20T22:45:00Z"
+},
+
+{
+  "id": "sal_2027052006",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-20T23:00:00Z"
+},
+
+{
+  "id": "sal_2027052101",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-21T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052102",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-21T22:45:00Z"
+},
+
+{
+  "id": "sal_2027052103",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-21T22:45:00Z"
+},
+
+{
+  "id": "sal_2027052104",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-21T23:00:00Z"
+},
+
+{
+  "id": "sal_2027052105",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-21T23:00:00Z"
+},
+
+{
+  "id": "sal_2027052106",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-21T23:05:00Z"
+},
+
+{
+  "id": "sal_2027052201",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-22T21:05:00Z"
+},
+
+{
+  "id": "sal_2027052202",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-22T22:00:00Z"
+},
+
+{
+  "id": "sal_2027052203",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-22T22:05:00Z"
+},
+
+{
+  "id": "sal_2027052204",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-22T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052205",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-22T22:45:00Z"
+},
+
+{
+  "id": "sal_2027052206",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-22T22:45:00Z"
+},
+
+{
+  "id": "sal_2027052301",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-05-23T17:00:00Z"
+},
+
+{
+  "id": "sal_2027052302",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-05-23T17:00:00Z"
+},
+
+{
+  "id": "sal_2027052303",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-05-23T17:05:00Z"
+},
+
+{
+  "id": "sal_2027052304",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-23T18:00:00Z"
+},
+
+{
+  "id": "sal_2027052305",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-05-23T19:05:00Z"
+},
+
+{
+  "id": "sal_2027052306",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-05-23T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052501",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Frederick Keys",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-25T22:00:00Z"
+},
+
+{
+  "id": "sal_2027052502",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Asheville Tourists",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-25T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052503",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greenville Drive",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-25T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052504",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-25T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052505",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-25T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052506",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-25T23:35:00Z"
+},
+
+{
+  "id": "sal_2027052601",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Frederick Keys",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-26T15:00:00Z"
+},
+
+{
+  "id": "sal_2027052602",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Asheville Tourists",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-26T16:00:00Z"
+},
+
+{
+  "id": "sal_2027052603",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greenville Drive",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-26T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052604",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-26T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052605",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-26T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052606",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-26T23:35:00Z"
+},
+
+{
+  "id": "sal_2027052701",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Asheville Tourists",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-27T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052702",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greenville Drive",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-27T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052703",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-27T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052704",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-27T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052705",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Frederick Keys",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-27T22:40:00Z"
+},
+
+{
+  "id": "sal_2027052706",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-27T23:35:00Z"
+},
+
+{
+  "id": "sal_2027052801",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greenville Drive",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-28T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052802",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-28T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052803",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-28T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052804",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Frederick Keys",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-28T22:40:00Z"
+},
+
+{
+  "id": "sal_2027052805",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Asheville Tourists",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-28T23:00:00Z"
+},
+
+{
+  "id": "sal_2027052806",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-28T23:35:00Z"
+},
+
+{
+  "id": "sal_2027052901",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Frederick Keys",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-29T22:00:00Z"
+},
+
+{
+  "id": "sal_2027052902",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-29T22:05:00Z"
+},
+
+{
+  "id": "sal_2027052903",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Asheville Tourists",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-29T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052904",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greenville Drive",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-29T22:30:00Z"
+},
+
+{
+  "id": "sal_2027052905",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-29T22:35:00Z"
+},
+
+{
+  "id": "sal_2027052906",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-29T23:35:00Z"
+},
+
+{
+  "id": "sal_2027053001",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-05-30T17:05:00Z"
+},
+
+{
+  "id": "sal_2027053002",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-05-30T18:05:00Z"
+},
+
+{
+  "id": "sal_2027053003",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-05-30T21:05:00Z"
+},
+
+{
+  "id": "sal_2027053004",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Frederick Keys",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-05-30T22:00:00Z"
+},
+
+{
+  "id": "sal_2027053005",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Asheville Tourists",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-05-30T22:30:00Z"
+},
+
+{
+  "id": "sal_2027053006",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greenville Drive",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-30T22:30:00Z"
+},
+
+{
+  "id": "sal_2027053101",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-05-31T22:30:00Z"
+},
+
+{
+  "id": "sal_2027060101",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-01T22:00:00Z"
+},
+
+{
+  "id": "sal_2027060102",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-01T22:05:00Z"
+},
+
+{
+  "id": "sal_2027060103",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-01T22:35:00Z"
+},
+
+{
+  "id": "sal_2027060104",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-01T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060105",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-01T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060201",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-02T15:00:00Z"
+},
+
+{
+  "id": "sal_2027060202",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-02T15:05:00Z"
+},
+
+{
+  "id": "sal_2027060203",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-02T22:30:00Z"
+},
+
+{
+  "id": "sal_2027060204",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-02T22:35:00Z"
+},
+
+{
+  "id": "sal_2027060205",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-02T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060206",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-02T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060301",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-03T22:30:00Z"
+},
+
+{
+  "id": "sal_2027060302",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-03T22:35:00Z"
+},
+
+{
+  "id": "sal_2027060303",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-03T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060304",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-03T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060305",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-03T23:00:00Z"
+},
+
+{
+  "id": "sal_2027060306",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-03T23:05:00Z"
+},
+
+{
+  "id": "sal_2027060401",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-04T22:30:00Z"
+},
+
+{
+  "id": "sal_2027060402",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-04T22:35:00Z"
+},
+
+{
+  "id": "sal_2027060403",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-04T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060404",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-04T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060405",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-04T23:00:00Z"
+},
+
+{
+  "id": "sal_2027060406",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "sal_2027060501",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-05T22:00:00Z"
+},
+
+{
+  "id": "sal_2027060502",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-05T22:05:00Z"
+},
+
+{
+  "id": "sal_2027060503",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-05T22:30:00Z"
+},
+
+{
+  "id": "sal_2027060504",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-05T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060505",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-05T22:45:00Z"
+},
+
+{
+  "id": "sal_2027060506",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-05T23:05:00Z"
+},
+
+{
+  "id": "sal_2027060601",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-06T17:00:00Z"
+},
+
+{
+  "id": "sal_2027060602",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-06T17:00:00Z"
+},
+
+{
+  "id": "sal_2027060603",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "sal_2027060604",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "sal_2027060605",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-06T18:00:00Z"
+},
+
+{
+  "id": "sal_2027060606",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-06T19:05:00Z"
+},
+
+{
+  "id": "sal_2027060801",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Rome Emperors",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-08T22:30:00Z"
+},
+
+{
+  "id": "sal_2027060802",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-08T22:35:00Z"
+},
+
+{
+  "id": "sal_2027060803",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-08T22:35:00Z"
+},
+
+{
+  "id": "sal_2027060804",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-08T22:40:00Z"
+},
+
+{
+  "id": "sal_2027060805",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Asheville Tourists",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-08T23:00:00Z"
+},
+
+{
+  "id": "sal_2027060806",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-06-08T23:35:00Z"
+},
+
+{
+  "id": "sal_2027060901",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-09T16:00:00Z"
+},
+
+{
+  "id": "sal_2027060902",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-06-09T17:05:00Z"
+},
+
+{
+  "id": "sal_2027060903",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Rome Emperors",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-09T22:30:00Z"
+},
+
+{
+  "id": "sal_2027060904",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-09T22:35:00Z"
+},
+
+{
+  "id": "sal_2027060905",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-09T22:35:00Z"
+},
+
+{
+  "id": "sal_2027060906",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Asheville Tourists",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-09T23:00:00Z"
+},
+
+{
+  "id": "sal_2027061001",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Rome Emperors",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-10T22:30:00Z"
+},
+
+{
+  "id": "sal_2027061002",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-10T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061003",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-10T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061004",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-10T22:40:00Z"
+},
+
+{
+  "id": "sal_2027061005",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Asheville Tourists",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-10T23:00:00Z"
+},
+
+{
+  "id": "sal_2027061006",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-06-10T23:35:00Z"
+},
+
+{
+  "id": "sal_2027061101",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-11T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061102",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-11T22:40:00Z"
+},
+
+{
+  "id": "sal_2027061103",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Rome Emperors",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-11T23:00:00Z"
+},
+
+{
+  "id": "sal_2027061104",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Asheville Tourists",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-11T23:00:00Z"
+},
+
+{
+  "id": "sal_2027061105",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-11T23:05:00Z"
+},
+
+{
+  "id": "sal_2027061106",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-06-11T23:35:00Z"
+},
+
+{
+  "id": "sal_2027061201",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-12T21:05:00Z"
+},
+
+{
+  "id": "sal_2027061202",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-12T22:00:00Z"
+},
+
+{
+  "id": "sal_2027061203",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Asheville Tourists",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-12T22:00:00Z"
+},
+
+{
+  "id": "sal_2027061204",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Rome Emperors",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-12T22:30:00Z"
+},
+
+{
+  "id": "sal_2027061205",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-12T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061206",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-06-12T23:35:00Z"
+},
+
+{
+  "id": "sal_2027061301",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Asheville Tourists",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-13T17:00:00Z"
+},
+
+{
+  "id": "sal_2027061302",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-13T18:00:00Z"
+},
+
+{
+  "id": "sal_2027061303",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Rome Emperors",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-13T18:00:00Z"
+},
+
+{
+  "id": "sal_2027061304",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-13T18:05:00Z"
+},
+
+{
+  "id": "sal_2027061305",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-06-13T18:05:00Z"
+},
+
+{
+  "id": "sal_2027061306",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-13T21:05:00Z"
+},
+
+{
+  "id": "sal_2027061501",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-15T22:30:00Z"
+},
+
+{
+  "id": "sal_2027061502",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Frederick Keys",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-15T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061503",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-06-15T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061504",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-15T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061505",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-15T22:40:00Z"
+},
+
+{
+  "id": "sal_2027061506",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Rome Emperors",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-15T22:45:00Z"
+},
+
+{
+  "id": "sal_2027061601",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-16T16:00:00Z"
+},
+
+{
+  "id": "sal_2027061602",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-16T22:30:00Z"
+},
+
+{
+  "id": "sal_2027061603",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Frederick Keys",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-16T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061604",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-06-16T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061605",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-16T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061606",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Rome Emperors",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-16T22:45:00Z"
+},
+
+{
+  "id": "sal_2027061701",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-17T22:30:00Z"
+},
+
+{
+  "id": "sal_2027061702",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-06-17T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061703",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-17T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061704",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-17T22:40:00Z"
+},
+
+{
+  "id": "sal_2027061705",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Rome Emperors",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-17T22:45:00Z"
+},
+
+{
+  "id": "sal_2027061706",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Frederick Keys",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-17T23:05:00Z"
+},
+
+{
+  "id": "sal_2027061801",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-18T22:30:00Z"
+},
+
+{
+  "id": "sal_2027061802",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-06-18T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061803",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-18T22:35:00Z"
+},
+
+{
+  "id": "sal_2027061804",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-18T22:40:00Z"
+},
+
+{
+  "id": "sal_2027061805",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Rome Emperors",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-18T22:45:00Z"
+},
+
+{
+  "id": "sal_2027061806",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Frederick Keys",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "sal_2027061901",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-19T22:00:00Z"
+},
+
+{
+  "id": "sal_2027061902",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-06-19T22:05:00Z"
+},
+
+{
+  "id": "sal_2027061903",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-19T22:05:00Z"
+},
+
+{
+  "id": "sal_2027061904",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-19T22:30:00Z"
+},
+
+{
+  "id": "sal_2027061905",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Rome Emperors",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-19T22:45:00Z"
+},
+
+{
+  "id": "sal_2027061906",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Frederick Keys",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-19T23:05:00Z"
+},
+
+{
+  "id": "sal_2027062001",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Frederick Keys",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-20T17:05:00Z"
+},
+
+{
+  "id": "sal_2027062002",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-06-20T17:05:00Z"
+},
+
+{
+  "id": "sal_2027062003",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-06-20T17:05:00Z"
+},
+
+{
+  "id": "sal_2027062004",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-20T18:00:00Z"
+},
+
+{
+  "id": "sal_2027062005",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-20T18:00:00Z"
+},
+
+{
+  "id": "sal_2027062006",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Rome Emperors",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-20T19:05:00Z"
+},
+
+{
+  "id": "sal_2027062201",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-22T15:05:00Z"
+},
+
+{
+  "id": "sal_2027062202",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-22T22:30:00Z"
+},
+
+{
+  "id": "sal_2027062203",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-22T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062204",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-22T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062205",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Asheville Tourists",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-22T22:45:00Z"
+},
+
+{
+  "id": "sal_2027062206",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-22T23:00:00Z"
+},
+
+{
+  "id": "sal_2027062301",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-23T16:00:00Z"
+},
+
+{
+  "id": "sal_2027062302",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-23T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062303",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-23T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062304",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-23T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062305",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Asheville Tourists",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-23T22:45:00Z"
+},
+
+{
+  "id": "sal_2027062306",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-23T23:00:00Z"
+},
+
+{
+  "id": "sal_2027062401",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-24T22:30:00Z"
+},
+
+{
+  "id": "sal_2027062402",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-24T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062403",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-24T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062404",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Asheville Tourists",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-24T22:45:00Z"
+},
+
+{
+  "id": "sal_2027062405",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-24T23:00:00Z"
+},
+
+{
+  "id": "sal_2027062406",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-24T23:05:00Z"
+},
+
+{
+  "id": "sal_2027062501",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-25T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062502",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Asheville Tourists",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-25T22:45:00Z"
+},
+
+{
+  "id": "sal_2027062503",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-25T23:00:00Z"
+},
+
+{
+  "id": "sal_2027062504",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-25T23:00:00Z"
+},
+
+{
+  "id": "sal_2027062505",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-25T23:05:00Z"
+},
+
+{
+  "id": "sal_2027062506",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-25T23:05:00Z"
+},
+
+{
+  "id": "sal_2027062601",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-26T22:00:00Z"
+},
+
+{
+  "id": "sal_2027062602",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-26T22:30:00Z"
+},
+
+{
+  "id": "sal_2027062603",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-26T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062604",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Asheville Tourists",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-26T22:45:00Z"
+},
+
+{
+  "id": "sal_2027062605",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "sal_2027062606",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "sal_2027062701",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-06-27T16:00:00Z"
+},
+
+{
+  "id": "sal_2027062702",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-06-27T17:00:00Z"
+},
+
+{
+  "id": "sal_2027062703",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Asheville Tourists",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-06-27T17:00:00Z"
+},
+
+{
+  "id": "sal_2027062704",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-06-27T17:05:00Z"
+},
+
+{
+  "id": "sal_2027062705",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Greenville Drive",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-06-27T18:00:00Z"
+},
+
+{
+  "id": "sal_2027062706",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-27T21:05:00Z"
+},
+
+{
+  "id": "sal_2027062901",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-29T22:30:00Z"
+},
+
+{
+  "id": "sal_2027062902",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-06-29T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062903",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Rome Emperors",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-29T22:35:00Z"
+},
+
+{
+  "id": "sal_2027062904",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-29T22:40:00Z"
+},
+
+{
+  "id": "sal_2027062905",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Asheville Tourists",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-29T22:45:00Z"
+},
+
+{
+  "id": "sal_2027062906",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-06-29T23:35:00Z"
+},
+
+{
+  "id": "sal_2027063001",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-06-30T22:30:00Z"
+},
+
+{
+  "id": "sal_2027063002",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-06-30T22:35:00Z"
+},
+
+{
+  "id": "sal_2027063003",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Rome Emperors",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-06-30T22:35:00Z"
+},
+
+{
+  "id": "sal_2027063004",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-06-30T22:40:00Z"
+},
+
+{
+  "id": "sal_2027063005",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Asheville Tourists",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-06-30T22:45:00Z"
+},
+
+{
+  "id": "sal_2027063006",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-06-30T23:35:00Z"
+},
+
+{
+  "id": "sal_2027070101",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-01T22:30:00Z"
+},
+
+{
+  "id": "sal_2027070102",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-01T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070103",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Rome Emperors",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-01T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070104",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-01T22:40:00Z"
+},
+
+{
+  "id": "sal_2027070105",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Asheville Tourists",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-01T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070106",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-01T23:35:00Z"
+},
+
+{
+  "id": "sal_2027070201",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-02T22:30:00Z"
+},
+
+{
+  "id": "sal_2027070202",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-02T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070203",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Rome Emperors",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-02T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070204",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-02T22:40:00Z"
+},
+
+{
+  "id": "sal_2027070205",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Asheville Tourists",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-02T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070206",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-02T23:35:00Z"
+},
+
+{
+  "id": "sal_2027070301",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-03T22:00:00Z"
+},
+
+{
+  "id": "sal_2027070302",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-03T22:05:00Z"
+},
+
+{
+  "id": "sal_2027070303",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-03T22:30:00Z"
+},
+
+{
+  "id": "sal_2027070304",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Rome Emperors",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070305",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Asheville Tourists",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-03T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070306",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-03T23:35:00Z"
+},
+
+{
+  "id": "sal_2027070401",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-04T17:05:00Z"
+},
+
+{
+  "id": "sal_2027070402",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Rome Emperors",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-04T21:05:00Z"
+},
+
+{
+  "id": "sal_2027070403",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-04T22:00:00Z"
+},
+
+{
+  "id": "sal_2027070404",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Asheville Tourists",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-04T22:05:00Z"
+},
+
+{
+  "id": "sal_2027070405",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-04T22:30:00Z"
+},
+
+{
+  "id": "sal_2027070406",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-04T23:35:00Z"
+},
+
+{
+  "id": "sal_2027070601",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-06T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070602",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-06T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070603",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Winston-Salem Dash",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-06T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070604",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-06T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070605",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-06T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070606",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-06T23:35:00Z"
+},
+
+{
+  "id": "sal_2027070701",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-07T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070702",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-07T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070703",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Winston-Salem Dash",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-07T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070704",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-07T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070705",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-07T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070706",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-07T23:35:00Z"
+},
+
+{
+  "id": "sal_2027070801",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-08T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070802",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-08T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070803",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Winston-Salem Dash",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-08T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070804",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-08T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070805",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-08T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070806",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-08T23:35:00Z"
+},
+
+{
+  "id": "sal_2027070901",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-09T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070902",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Winston-Salem Dash",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-09T22:35:00Z"
+},
+
+{
+  "id": "sal_2027070903",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-09T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070904",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-09T22:45:00Z"
+},
+
+{
+  "id": "sal_2027070905",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "sal_2027070906",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-09T23:35:00Z"
+},
+
+{
+  "id": "sal_2027071001",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-10T21:05:00Z"
+},
+
+{
+  "id": "sal_2027071002",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-10T22:05:00Z"
+},
+
+{
+  "id": "sal_2027071003",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Winston-Salem Dash",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-10T22:05:00Z"
+},
+
+{
+  "id": "sal_2027071004",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-10T22:45:00Z"
+},
+
+{
+  "id": "sal_2027071005",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-10T22:45:00Z"
+},
+
+{
+  "id": "sal_2027071006",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-10T23:35:00Z"
+},
+
+{
+  "id": "sal_2027071101",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-11T17:00:00Z"
+},
+
+{
+  "id": "sal_2027071102",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-11T17:05:00Z"
+},
+
+{
+  "id": "sal_2027071103",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-11T17:05:00Z"
+},
+
+{
+  "id": "sal_2027071104",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Winston-Salem Dash",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-11T17:05:00Z"
+},
+
+{
+  "id": "sal_2027071105",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "sal_2027071106",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "sal_2027071601",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-16T22:35:00Z"
+},
+
+{
+  "id": "sal_2027071602",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-16T22:45:00Z"
+},
+
+{
+  "id": "sal_2027071603",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greenville Drive",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-16T23:00:00Z"
+},
+
+{
+  "id": "sal_2027071604",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-07-16T23:00:00Z"
+},
+
+{
+  "id": "sal_2027071605",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "sal_2027071606",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "sal_2027071701",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-17T21:05:00Z"
+},
+
+{
+  "id": "sal_2027071702",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greenville Drive",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-17T22:00:00Z"
+},
+
+{
+  "id": "sal_2027071703",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-17T22:05:00Z"
+},
+
+{
+  "id": "sal_2027071704",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-07-17T22:30:00Z"
+},
+
+{
+  "id": "sal_2027071705",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-17T22:45:00Z"
+},
+
+{
+  "id": "sal_2027071706",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-17T23:05:00Z"
+},
+
+{
+  "id": "sal_2027071801",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greenville Drive",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-18T17:00:00Z"
+},
+
+{
+  "id": "sal_2027071802",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Winston-Salem Dash",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-18T17:00:00Z"
+},
+
+{
+  "id": "sal_2027071803",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-18T17:05:00Z"
+},
+
+{
+  "id": "sal_2027071804",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-18T17:05:00Z"
+},
+
+{
+  "id": "sal_2027071805",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-07-18T18:00:00Z"
+},
+
+{
+  "id": "sal_2027071806",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-18T18:05:00Z"
+},
+
+{
+  "id": "sal_2027072001",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-20T22:00:00Z"
+},
+
+{
+  "id": "sal_2027072002",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-20T22:05:00Z"
+},
+
+{
+  "id": "sal_2027072003",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-20T22:30:00Z"
+},
+
+{
+  "id": "sal_2027072004",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-20T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072005",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Greenville Drive",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-20T22:40:00Z"
+},
+
+{
+  "id": "sal_2027072006",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-20T23:35:00Z"
+},
+
+{
+  "id": "sal_2027072101",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-21T15:00:00Z"
+},
+
+{
+  "id": "sal_2027072102",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-21T15:05:00Z"
+},
+
+{
+  "id": "sal_2027072103",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-21T22:30:00Z"
+},
+
+{
+  "id": "sal_2027072104",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-21T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072105",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Greenville Drive",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-21T22:40:00Z"
+},
+
+{
+  "id": "sal_2027072106",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-21T23:35:00Z"
+},
+
+{
+  "id": "sal_2027072201",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-22T22:30:00Z"
+},
+
+{
+  "id": "sal_2027072202",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-22T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072203",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Greenville Drive",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-22T22:40:00Z"
+},
+
+{
+  "id": "sal_2027072204",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-22T23:00:00Z"
+},
+
+{
+  "id": "sal_2027072205",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-22T23:05:00Z"
+},
+
+{
+  "id": "sal_2027072206",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-22T23:35:00Z"
+},
+
+{
+  "id": "sal_2027072301",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-23T22:30:00Z"
+},
+
+{
+  "id": "sal_2027072302",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-23T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072303",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Greenville Drive",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-23T22:40:00Z"
+},
+
+{
+  "id": "sal_2027072304",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-23T23:00:00Z"
+},
+
+{
+  "id": "sal_2027072305",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-23T23:05:00Z"
+},
+
+{
+  "id": "sal_2027072306",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-23T23:35:00Z"
+},
+
+{
+  "id": "sal_2027072401",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Greenville Drive",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-24T22:00:00Z"
+},
+
+{
+  "id": "sal_2027072402",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-24T22:00:00Z"
+},
+
+{
+  "id": "sal_2027072403",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-24T22:30:00Z"
+},
+
+{
+  "id": "sal_2027072404",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-24T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072405",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-24T23:05:00Z"
+},
+
+{
+  "id": "sal_2027072406",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-24T23:35:00Z"
+},
+
+{
+  "id": "sal_2027072501",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-07-25T17:00:00Z"
+},
+
+{
+  "id": "sal_2027072502",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-07-25T17:05:00Z"
+},
+
+{
+  "id": "sal_2027072503",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-07-25T18:00:00Z"
+},
+
+{
+  "id": "sal_2027072504",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Rome Emperors",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-07-25T18:05:00Z"
+},
+
+{
+  "id": "sal_2027072505",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Greenville Drive",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-07-25T20:00:00Z"
+},
+
+{
+  "id": "sal_2027072506",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-07-25T21:05:00Z"
+},
+
+{
+  "id": "sal_2027072701",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-27T22:05:00Z"
+},
+
+{
+  "id": "sal_2027072702",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-07-27T22:30:00Z"
+},
+
+{
+  "id": "sal_2027072703",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-27T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072704",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Frederick Keys",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-27T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072705",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-27T22:45:00Z"
+},
+
+{
+  "id": "sal_2027072706",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-27T22:45:00Z"
+},
+
+{
+  "id": "sal_2027072801",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-28T15:05:00Z"
+},
+
+{
+  "id": "sal_2027072802",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-07-28T16:00:00Z"
+},
+
+{
+  "id": "sal_2027072803",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-28T16:07:00Z"
+},
+
+{
+  "id": "sal_2027072804",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Frederick Keys",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-28T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072805",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-28T22:45:00Z"
+},
+
+{
+  "id": "sal_2027072806",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-28T22:45:00Z"
+},
+
+{
+  "id": "sal_2027072901",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-07-29T22:30:00Z"
+},
+
+{
+  "id": "sal_2027072902",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-29T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072903",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-29T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072904",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Frederick Keys",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-29T22:35:00Z"
+},
+
+{
+  "id": "sal_2027072905",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-29T22:45:00Z"
+},
+
+{
+  "id": "sal_2027072906",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-29T22:45:00Z"
+},
+
+{
+  "id": "sal_2027073001",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-30T22:35:00Z"
+},
+
+{
+  "id": "sal_2027073002",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Frederick Keys",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-30T22:35:00Z"
+},
+
+{
+  "id": "sal_2027073003",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-30T22:45:00Z"
+},
+
+{
+  "id": "sal_2027073004",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-30T22:45:00Z"
+},
+
+{
+  "id": "sal_2027073005",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-07-30T23:00:00Z"
+},
+
+{
+  "id": "sal_2027073006",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "sal_2027073101",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-07-31T21:05:00Z"
+},
+
+{
+  "id": "sal_2027073102",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-07-31T22:05:00Z"
+},
+
+{
+  "id": "sal_2027073103",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Frederick Keys",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-07-31T22:05:00Z"
+},
+
+{
+  "id": "sal_2027073104",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-07-31T22:30:00Z"
+},
+
+{
+  "id": "sal_2027073105",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-07-31T22:45:00Z"
+},
+
+{
+  "id": "sal_2027073106",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-07-31T22:45:00Z"
+},
+
+{
+  "id": "sal_2027080101",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-08-01T17:00:00Z"
+},
+
+{
+  "id": "sal_2027080102",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-01T17:05:00Z"
+},
+
+{
+  "id": "sal_2027080103",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Frederick Keys",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-01T17:05:00Z"
+},
+
+{
+  "id": "sal_2027080104",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-08-01T18:00:00Z"
+},
+
+{
+  "id": "sal_2027080105",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-01T18:05:00Z"
+},
+
+{
+  "id": "sal_2027080106",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-01T19:05:00Z"
+},
+
+{
+  "id": "sal_2027080301",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-03T22:30:00Z"
+},
+
+{
+  "id": "sal_2027080302",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Rome Emperors",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-03T22:35:00Z"
+},
+
+{
+  "id": "sal_2027080303",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-03T22:35:00Z"
+},
+
+{
+  "id": "sal_2027080304",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-03T22:40:00Z"
+},
+
+{
+  "id": "sal_2027080305",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-03T23:00:00Z"
+},
+
+{
+  "id": "sal_2027080306",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greenville Drive",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-03T23:35:00Z"
+},
+
+{
+  "id": "sal_2027080401",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-04T16:00:00Z"
+},
+
+{
+  "id": "sal_2027080402",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Rome Emperors",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-04T16:07:00Z"
+},
+
+{
+  "id": "sal_2027080403",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-04T22:30:00Z"
+},
+
+{
+  "id": "sal_2027080404",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-04T22:35:00Z"
+},
+
+{
+  "id": "sal_2027080405",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-04T23:00:00Z"
+},
+
+{
+  "id": "sal_2027080406",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greenville Drive",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-04T23:35:00Z"
+},
+
+{
+  "id": "sal_2027080501",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-05T22:30:00Z"
+},
+
+{
+  "id": "sal_2027080502",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-05T22:35:00Z"
+},
+
+{
+  "id": "sal_2027080503",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-05T22:40:00Z"
+},
+
+{
+  "id": "sal_2027080504",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-05T23:00:00Z"
+},
+
+{
+  "id": "sal_2027080505",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Rome Emperors",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-05T23:05:00Z"
+},
+
+{
+  "id": "sal_2027080506",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greenville Drive",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-05T23:35:00Z"
+},
+
+{
+  "id": "sal_2027080601",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-06T22:30:00Z"
+},
+
+{
+  "id": "sal_2027080602",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-06T22:35:00Z"
+},
+
+{
+  "id": "sal_2027080603",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-06T22:40:00Z"
+},
+
+{
+  "id": "sal_2027080604",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "sal_2027080605",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Rome Emperors",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-06T23:05:00Z"
+},
+
+{
+  "id": "sal_2027080606",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greenville Drive",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-06T23:35:00Z"
+},
+
+{
+  "id": "sal_2027080701",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greenville Drive",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-07T21:05:00Z"
+},
+
+{
+  "id": "sal_2027080702",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-07T22:00:00Z"
+},
+
+{
+  "id": "sal_2027080703",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-07T22:00:00Z"
+},
+
+{
+  "id": "sal_2027080704",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-07T22:30:00Z"
+},
+
+{
+  "id": "sal_2027080705",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-07T22:35:00Z"
+},
+
+{
+  "id": "sal_2027080706",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Rome Emperors",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "sal_2027080801",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-08T17:00:00Z"
+},
+
+{
+  "id": "sal_2027080802",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Rome Emperors",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-08T17:05:00Z"
+},
+
+{
+  "id": "sal_2027080803",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-08T18:00:00Z"
+},
+
+{
+  "id": "sal_2027080804",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Asheville Tourists",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-08T18:00:00Z"
+},
+
+{
+  "id": "sal_2027080805",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Greenville Drive",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-08T18:05:00Z"
+},
+
+{
+  "id": "sal_2027080806",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-08T21:05:00Z"
+},
+
+{
+  "id": "sal_2027081001",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-08-10T22:30:00Z"
+},
+
+{
+  "id": "sal_2027081002",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-10T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081003",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-10T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081004",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-10T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081005",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-10T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081006",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-08-10T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081101",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-08-11T22:30:00Z"
+},
+
+{
+  "id": "sal_2027081102",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081103",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081104",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081105",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-11T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081106",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-08-11T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081201",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-08-12T22:30:00Z"
+},
+
+{
+  "id": "sal_2027081202",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081203",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081204",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081205",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-12T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081206",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-08-12T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081301",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-13T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081302",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-13T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081303",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-13T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081304",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-08-13T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081305",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-08-13T23:00:00Z"
+},
+
+{
+  "id": "sal_2027081306",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "sal_2027081401",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-14T21:05:00Z"
+},
+
+{
+  "id": "sal_2027081402",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-14T22:05:00Z"
+},
+
+{
+  "id": "sal_2027081403",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-14T22:05:00Z"
+},
+
+{
+  "id": "sal_2027081404",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-08-14T22:30:00Z"
+},
+
+{
+  "id": "sal_2027081405",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-14T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081406",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-08-14T22:45:00Z"
+},
+
+{
+  "id": "sal_2027081501",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-08-15T17:00:00Z"
+},
+
+{
+  "id": "sal_2027081502",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Frederick Keys",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-15T17:05:00Z"
+},
+
+{
+  "id": "sal_2027081503",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-15T17:05:00Z"
+},
+
+{
+  "id": "sal_2027081504",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Winston-Salem Dash",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-08-15T18:00:00Z"
+},
+
+{
+  "id": "sal_2027081505",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-15T18:05:00Z"
+},
+
+{
+  "id": "sal_2027081506",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-15T19:05:00Z"
+},
+
+{
+  "id": "sal_2027081701",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Rome Emperors",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-17T22:30:00Z"
+},
+
+{
+  "id": "sal_2027081702",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-17T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081703",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-17T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081704",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-17T22:40:00Z"
+},
+
+{
+  "id": "sal_2027081705",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-17T23:00:00Z"
+},
+
+{
+  "id": "sal_2027081706",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Asheville Tourists",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-17T23:35:00Z"
+},
+
+{
+  "id": "sal_2027081801",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-18T16:07:00Z"
+},
+
+{
+  "id": "sal_2027081802",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Rome Emperors",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-18T22:30:00Z"
+},
+
+{
+  "id": "sal_2027081803",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-18T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081804",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-18T22:40:00Z"
+},
+
+{
+  "id": "sal_2027081805",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-18T23:00:00Z"
+},
+
+{
+  "id": "sal_2027081806",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Asheville Tourists",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-18T23:35:00Z"
+},
+
+{
+  "id": "sal_2027081901",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Rome Emperors",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-19T22:30:00Z"
+},
+
+{
+  "id": "sal_2027081902",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-19T22:35:00Z"
+},
+
+{
+  "id": "sal_2027081903",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-19T22:40:00Z"
+},
+
+{
+  "id": "sal_2027081904",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-19T23:00:00Z"
+},
+
+{
+  "id": "sal_2027081905",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-19T23:05:00Z"
+},
+
+{
+  "id": "sal_2027081906",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Asheville Tourists",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-19T23:35:00Z"
+},
+
+{
+  "id": "sal_2027082001",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Rome Emperors",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-20T22:30:00Z"
+},
+
+{
+  "id": "sal_2027082002",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-20T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082003",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-20T22:40:00Z"
+},
+
+{
+  "id": "sal_2027082004",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "sal_2027082005",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-20T23:05:00Z"
+},
+
+{
+  "id": "sal_2027082006",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Asheville Tourists",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-20T23:35:00Z"
+},
+
+{
+  "id": "sal_2027082101",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Asheville Tourists",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-21T21:05:00Z"
+},
+
+{
+  "id": "sal_2027082102",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-21T22:00:00Z"
+},
+
+{
+  "id": "sal_2027082103",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-21T22:00:00Z"
+},
+
+{
+  "id": "sal_2027082104",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Rome Emperors",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-21T22:30:00Z"
+},
+
+{
+  "id": "sal_2027082105",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-21T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082106",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-21T23:05:00Z"
+},
+
+{
+  "id": "sal_2027082201",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-22T17:00:00Z"
+},
+
+{
+  "id": "sal_2027082202",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-22T17:05:00Z"
+},
+
+{
+  "id": "sal_2027082203",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Rome Emperors",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-22T18:00:00Z"
+},
+
+{
+  "id": "sal_2027082204",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Asheville Tourists",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-22T18:05:00Z"
+},
+
+{
+  "id": "sal_2027082205",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-22T20:00:00Z"
+},
+
+{
+  "id": "sal_2027082206",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Greenville Drive",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-22T21:05:00Z"
+},
+
+{
+  "id": "sal_2027082401",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-24T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082402",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-24T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082403",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Rome Emperors",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-24T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082404",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-24T22:40:00Z"
+},
+
+{
+  "id": "sal_2027082405",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-24T22:45:00Z"
+},
+
+{
+  "id": "sal_2027082406",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-24T23:35:00Z"
+},
+
+{
+  "id": "sal_2027082501",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082502",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082503",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Rome Emperors",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082504",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-25T22:40:00Z"
+},
+
+{
+  "id": "sal_2027082505",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-25T22:45:00Z"
+},
+
+{
+  "id": "sal_2027082506",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-25T23:35:00Z"
+},
+
+{
+  "id": "sal_2027082601",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-26T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082602",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-26T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082603",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Rome Emperors",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-26T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082604",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-26T22:40:00Z"
+},
+
+{
+  "id": "sal_2027082605",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-26T22:45:00Z"
+},
+
+{
+  "id": "sal_2027082606",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-26T23:35:00Z"
+},
+
+{
+  "id": "sal_2027082701",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-27T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082702",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Rome Emperors",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-27T22:35:00Z"
+},
+
+{
+  "id": "sal_2027082703",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-27T22:40:00Z"
+},
+
+{
+  "id": "sal_2027082704",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-27T22:45:00Z"
+},
+
+{
+  "id": "sal_2027082705",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "sal_2027082706",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-27T23:35:00Z"
+},
+
+{
+  "id": "sal_2027082801",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-28T21:05:00Z"
+},
+
+{
+  "id": "sal_2027082802",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-28T21:05:00Z"
+},
+
+{
+  "id": "sal_2027082803",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-28T22:00:00Z"
+},
+
+{
+  "id": "sal_2027082804",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-28T22:05:00Z"
+},
+
+{
+  "id": "sal_2027082805",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Rome Emperors",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-28T22:05:00Z"
+},
+
+{
+  "id": "sal_2027082806",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-28T22:45:00Z"
+},
+
+{
+  "id": "sal_2027082901",
+  "league": "SAL",
+  "team": "Wilmington Blue Rocks",
+  "opponent": "Greensboro Grasshoppers",
+  "arena": "Daniel S. Frawley Stadium",
+  "city": "Wilmington, Delaware",
+  "date": "2027-08-29T17:05:00Z"
+},
+
+{
+  "id": "sal_2027082902",
+  "league": "SAL",
+  "team": "Asheville Tourists",
+  "opponent": "Rome Emperors",
+  "arena": "HomeTrust Park",
+  "city": "Asheville, North Carolina",
+  "date": "2027-08-29T17:05:00Z"
+},
+
+{
+  "id": "sal_2027082903",
+  "league": "SAL",
+  "team": "Hudson Valley Renegades",
+  "opponent": "Frederick Keys",
+  "arena": "Heritage Financial Park",
+  "city": "Wappingers Falls, New York",
+  "date": "2027-08-29T18:05:00Z"
+},
+
+{
+  "id": "sal_2027082904",
+  "league": "SAL",
+  "team": "Bowling Green Hot Rods",
+  "opponent": "Hub City Spartanburgers",
+  "arena": "Bowling Green Ballpark",
+  "city": "Bowling Green, Kentucky",
+  "date": "2027-08-29T18:05:00Z"
+},
+
+{
+  "id": "sal_2027082905",
+  "league": "SAL",
+  "team": "Greenville Drive",
+  "opponent": "Winston-Salem Dash",
+  "arena": "Fluor Field at the West End",
+  "city": "Greenville, South Carolina",
+  "date": "2027-08-29T19:05:00Z"
+},
+
+{
+  "id": "sal_2027082906",
+  "league": "SAL",
+  "team": "Brooklyn Cyclones",
+  "opponent": "Jersey Shore BlueClaws",
+  "arena": "Maimonides Park",
+  "city": "Brooklyn, New York",
+  "date": "2027-08-29T22:00:00Z"
+},
+
+{
+  "id": "sal_2027083101",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-08-31T22:05:00Z"
+},
+
+{
+  "id": "sal_2027083102",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-08-31T22:30:00Z"
+},
+
+{
+  "id": "sal_2027083103",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-08-31T22:30:00Z"
+},
+
+{
+  "id": "sal_2027083104",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-08-31T22:35:00Z"
+},
+
+{
+  "id": "sal_2027083105",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greenville Drive",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-08-31T22:45:00Z"
+},
+
+{
+  "id": "sal_2027083106",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-08-31T23:00:00Z"
+},
+
+
+{
+  "id": "sal_2027090101",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-09-01T15:05:00Z"
+},
+
+{
+  "id": "sal_2027090102",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-09-01T16:07:00Z"
+},
+
+{
+  "id": "sal_2027090103",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "sal_2027090104",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "sal_2027090105",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greenville Drive",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-09-01T22:45:00Z"
+},
+
+{
+  "id": "sal_2027090106",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-09-01T23:00:00Z"
+},
+
+{
+  "id": "sal_2027090201",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "sal_2027090202",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "sal_2027090203",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-09-02T22:35:00Z"
+},
+
+{
+  "id": "sal_2027090204",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greenville Drive",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-09-02T22:45:00Z"
+},
+
+{
+  "id": "sal_2027090205",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-09-02T23:00:00Z"
+},
+
+{
+  "id": "sal_2027090206",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-09-02T23:05:00Z"
+},
+
+{
+  "id": "sal_2027090301",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-09-03T22:30:00Z"
+},
+
+{
+  "id": "sal_2027090302",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-09-03T22:35:00Z"
+},
+
+{
+  "id": "sal_2027090303",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greenville Drive",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-09-03T22:45:00Z"
+},
+
+{
+  "id": "sal_2027090304",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "sal_2027090305",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "sal_2027090306",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-09-03T23:05:00Z"
+},
+
+{
+  "id": "sal_2027090401",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-09-04T22:00:00Z"
+},
+
+{
+  "id": "sal_2027090402",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-09-04T22:30:00Z"
+},
+
+{
+  "id": "sal_2027090403",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-09-04T22:30:00Z"
+},
+
+{
+  "id": "sal_2027090404",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-09-04T22:35:00Z"
+},
+
+{
+  "id": "sal_2027090405",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greenville Drive",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-09-04T22:45:00Z"
+},
+
+{
+  "id": "sal_2027090406",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-09-04T23:05:00Z"
+},
+
+{
+  "id": "sal_2027090501",
+  "league": "SAL",
+  "team": "Rome Emperors",
+  "opponent": "Greenville Drive",
+  "arena": "AdventHealth Stadium",
+  "city": "Rome, Georgia",
+  "date": "2027-09-05T17:00:00Z"
+},
+
+{
+  "id": "sal_2027090502",
+  "league": "SAL",
+  "team": "Frederick Keys",
+  "opponent": "Brooklyn Cyclones",
+  "arena": "Nymeo Field At Harry Grove Stadium",
+  "city": "Frederick, Maryland",
+  "date": "2027-09-05T17:00:00Z"
+},
+
+{
+  "id": "sal_2027090503",
+  "league": "SAL",
+  "team": "Jersey Shore BlueClaws",
+  "opponent": "Hudson Valley Renegades",
+  "arena": "ShoreTown Ballpark",
+  "city": "Lakewood, New Jersey",
+  "date": "2027-09-05T17:05:00Z"
+},
+
+{
+  "id": "sal_2027090504",
+  "league": "SAL",
+  "team": "Winston-Salem Dash",
+  "opponent": "Wilmington Blue Rocks",
+  "arena": "Truist Stadium",
+  "city": "Winston-Salem, North Carolina",
+  "date": "2027-09-05T18:00:00Z"
+},
+
+{
+  "id": "sal_2027090505",
+  "league": "SAL",
+  "team": "Hub City Spartanburgers",
+  "opponent": "Asheville Tourists",
+  "arena": "Fifth Third Park",
+  "city": "Spartanburg, South Carolina",
+  "date": "2027-09-05T21:05:00Z"
+},
+
+{
+  "id": "sal_2027090506",
+  "league": "SAL",
+  "team": "Greensboro Grasshoppers",
+  "opponent": "Bowling Green Hot Rods",
+  "arena": "First National Bank Field",
+  "city": "Greensboro, North Carolina",
+  "date": "2027-09-05T22:30:00Z"
 }
 ]
