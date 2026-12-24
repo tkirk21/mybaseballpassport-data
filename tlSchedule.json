@@ -1247,5 +1247,4498 @@
   "arena": "Dickey–Stephens Park",
   "city": "Little Rock, Arkansas",
   "date": "2027-05-01T00:08:00Z"
+},
+  {
+  "id": "tl_2027050101",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-01T21:05:00Z"
+},
+
+{
+  "id": "tl_2027050102",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "San Antonio Missions",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-01T23:35:00Z"
+},
+
+{
+  "id": "tl_2027050203",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-05-02T00:00:00Z"
+},
+
+{
+  "id": "tl_2027050204",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-02T00:05:00Z"
+},
+
+{
+  "id": "tl_2027050201",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-05-02T18:00:00Z"
+},
+
+{
+  "id": "tl_2027050202",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-02T18:05:00Z"
+},
+
+{
+  "id": "tl_2027050203",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-02T19:05:00Z"
+},
+
+{
+  "id": "tl_2027050204",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "San Antonio Missions",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-02T19:05:00Z"
+},
+
+{
+  "id": "tl_2027050401",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-04T16:00:00Z"
+},
+
+{
+  "id": "tl_2027050402",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Arkansas Travelers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-04T16:05:00Z"
+},
+
+{
+  "id": "tl_2027050403",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-04T16:05:00Z"
+},
+
+{
+  "id": "tl_2027050404",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-04T23:05:00Z"
+},
+
+{
+  "id": "tl_2027050501",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-05T16:07:00Z"
+},
+
+{
+  "id": "tl_2027050502",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-05T23:30:00Z"
+},
+
+{
+  "id": "tl_2027050503",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Arkansas Travelers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-05T23:35:00Z"
+},
+
+{
+  "id": "tl_2027050504",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-05T23:35:00Z"
+},
+
+{
+  "id": "tl_2027050601",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-06T23:30:00Z"
+},
+
+{
+  "id": "tl_2027050602",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Arkansas Travelers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-06T23:35:00Z"
+},
+
+{
+  "id": "tl_2027050603",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-06T23:35:00Z"
+},
+
+{
+  "id": "tl_2027050704",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-07T00:05:00Z"
+},
+
+{
+  "id": "tl_2027050801",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-08T00:00:00Z"
+},
+
+{
+  "id": "tl_2027050802",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027050803",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Arkansas Travelers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027050804",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027050901",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-09T00:00:00Z"
+},
+
+{
+  "id": "tl_2027050902",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027050903",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Arkansas Travelers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027050904",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027050901",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-09T18:00:00Z"
+},
+
+{
+  "id": "tl_2027050902",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-09T18:05:00Z"
+},
+
+{
+  "id": "tl_2027050903",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-09T19:05:00Z"
+},
+
+{
+  "id": "tl_2027050904",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Arkansas Travelers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-09T21:05:00Z"
+},
+
+{
+  "id": "tl_2027051101",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-05-11T16:00:00Z"
+},
+
+{
+  "id": "tl_2027051102",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-11T16:05:00Z"
+},
+
+{
+  "id": "tl_2027051103",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-11T16:05:00Z"
+},
+
+{
+  "id": "tl_2027051104",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Tulsa Drillers",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-11T23:05:00Z"
+},
+
+{
+  "id": "tl_2027051201",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Tulsa Drillers",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-12T16:05:00Z"
+},
+
+{
+  "id": "tl_2027051202",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-05-12T23:30:00Z"
+},
+
+{
+  "id": "tl_2027051203",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-12T23:35:00Z"
+},
+
+{
+  "id": "tl_2027051304",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-13T00:05:00Z"
+},
+
+{
+  "id": "tl_2027051301",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Tulsa Drillers",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-13T23:35:00Z"
+},
+
+{
+  "id": "tl_2027051302",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-13T23:35:00Z"
+},
+
+{
+  "id": "tl_2027051403",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-05-14T00:00:00Z"
+},
+
+{
+  "id": "tl_2027051404",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-14T00:05:00Z"
+},
+
+{
+  "id": "tl_2027051501",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-05-15T00:00:00Z"
+},
+
+{
+  "id": "tl_2027051502",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Tulsa Drillers",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-15T00:05:00Z"
+},
+
+{
+  "id": "tl_2027051503",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-15T00:05:00Z"
+},
+
+{
+  "id": "tl_2027051504",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-15T00:05:00Z"
+},
+
+{
+  "id": "tl_2027051501",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-15T21:05:00Z"
+},
+
+{
+  "id": "tl_2027051502",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-15T23:05:00Z"
+},
+
+{
+  "id": "tl_2027051603",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-05-16T00:00:00Z"
+},
+
+{
+  "id": "tl_2027051604",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Tulsa Drillers",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-16T00:05:00Z"
+},
+
+{
+  "id": "tl_2027051601",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-16T18:05:00Z"
+},
+
+{
+  "id": "tl_2027051602",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-16T19:05:00Z"
+},
+
+{
+  "id": "tl_2027051603",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Tulsa Drillers",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-16T22:05:00Z"
+},
+
+{
+  "id": "tl_2027051604",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-05-16T23:00:00Z"
+},
+
+{
+  "id": "tl_2027051801",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Tulsa Drillers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-18T16:05:00Z"
+},
+
+{
+  "id": "tl_2027051802",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-18T16:05:00Z"
+},
+
+{
+  "id": "tl_2027051903",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-19T00:05:00Z"
+},
+
+{
+  "id": "tl_2027051904",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Midland RockHounds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-19T00:05:00Z"
+},
+
+{
+  "id": "tl_2027051901",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Tulsa Drillers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-19T23:35:00Z"
+},
+
+{
+  "id": "tl_2027052002",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-20T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052003",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-20T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052004",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Midland RockHounds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-20T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052001",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Tulsa Drillers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-20T18:35:00Z"
+},
+
+{
+  "id": "tl_2027052102",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052103",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052104",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Midland RockHounds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052201",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052202",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Tulsa Drillers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052203",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052204",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Midland RockHounds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052201",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-22T23:05:00Z"
+},
+
+{
+  "id": "tl_2027052302",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052303",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Tulsa Drillers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052304",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Midland RockHounds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052301",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-23T18:05:00Z"
+},
+
+{
+  "id": "tl_2027052302",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-05-23T19:05:00Z"
+},
+
+{
+  "id": "tl_2027052303",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Midland RockHounds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-05-23T19:05:00Z"
+},
+
+{
+  "id": "tl_2027052304",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Tulsa Drillers",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-05-23T23:05:00Z"
+},
+
+{
+  "id": "tl_2027052501",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-25T23:00:00Z"
+},
+
+{
+  "id": "tl_2027052502",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-25T23:35:00Z"
+},
+
+{
+  "id": "tl_2027052503",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-25T23:35:00Z"
+},
+
+{
+  "id": "tl_2027052604",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-26T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052601",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-26T17:05:00Z"
+},
+
+{
+  "id": "tl_2027052602",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-26T23:35:00Z"
+},
+
+{
+  "id": "tl_2027052603",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-26T23:35:00Z"
+},
+
+{
+  "id": "tl_2027052704",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-27T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052701",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-27T23:30:00Z"
+},
+
+{
+  "id": "tl_2027052702",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-27T23:35:00Z"
+},
+
+{
+  "id": "tl_2027052703",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-27T23:35:00Z"
+},
+
+{
+  "id": "tl_2027052804",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-28T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052901",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-29T00:00:00Z"
+},
+
+{
+  "id": "tl_2027052902",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-29T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052903",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-29T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052904",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-29T00:05:00Z"
+},
+
+{
+  "id": "tl_2027052901",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-29T23:35:00Z"
+},
+
+{
+  "id": "tl_2027053002",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-30T00:00:00Z"
+},
+
+{
+  "id": "tl_2027053003",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-30T00:05:00Z"
+},
+
+{
+  "id": "tl_2027053004",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-30T00:05:00Z"
+},
+
+{
+  "id": "tl_2027053001",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-05-30T18:05:00Z"
+},
+
+{
+  "id": "tl_2027053002",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-05-30T23:30:00Z"
+},
+
+{
+  "id": "tl_2027053003",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-05-30T23:35:00Z"
+},
+
+{
+  "id": "tl_2027053004",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-05-30T23:35:00Z"
+},
+
+
+{
+  "id": "tl_2027060101",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-01T16:05:00Z"
+},
+
+{
+  "id": "tl_2027060102",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "San Antonio Missions",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-01T23:30:00Z"
+},
+
+{
+  "id": "tl_2027060203",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Tulsa Drillers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-02T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060204",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Arkansas Travelers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-02T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060201",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "San Antonio Missions",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-02T23:30:00Z"
+},
+
+{
+  "id": "tl_2027060302",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-03T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060303",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Tulsa Drillers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-03T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060304",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Arkansas Travelers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-03T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060401",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "San Antonio Missions",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-04T00:00:00Z"
+},
+
+{
+  "id": "tl_2027060402",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060403",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Tulsa Drillers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060404",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Arkansas Travelers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060501",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "San Antonio Missions",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-05T00:00:00Z"
+},
+
+{
+  "id": "tl_2027060502",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060503",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Tulsa Drillers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060504",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Arkansas Travelers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060501",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Tulsa Drillers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-05T23:35:00Z"
+},
+
+{
+  "id": "tl_2027060602",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "San Antonio Missions",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-06T00:00:00Z"
+},
+
+{
+  "id": "tl_2027060603",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-06T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060604",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Arkansas Travelers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-06T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060601",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "San Antonio Missions",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-06T18:00:00Z"
+},
+
+{
+  "id": "tl_2027060602",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Tulsa Drillers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-06T19:05:00Z"
+},
+
+{
+  "id": "tl_2027060603",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Arkansas Travelers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-06T22:05:00Z"
+},
+
+{
+  "id": "tl_2027060604",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-06T23:05:00Z"
+},
+
+{
+  "id": "tl_2027060801",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-06-08T23:35:00Z"
+},
+
+{
+  "id": "tl_2027060902",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-09T00:00:00Z"
+},
+
+{
+  "id": "tl_2027060903",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Arkansas Travelers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060904",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027060901",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-09T17:05:00Z"
+},
+
+{
+  "id": "tl_2027060902",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-06-09T23:35:00Z"
+},
+
+{
+  "id": "tl_2027061003",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Arkansas Travelers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-10T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061004",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-10T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061001",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-06-10T23:35:00Z"
+},
+
+{
+  "id": "tl_2027061102",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-11T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061103",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Arkansas Travelers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-11T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061104",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-11T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061201",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-12T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061202",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-06-12T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061203",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Arkansas Travelers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-12T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061204",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-12T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061301",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-13T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061302",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-06-13T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061303",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Arkansas Travelers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-13T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061304",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-13T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061301",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-13T18:00:00Z"
+},
+
+{
+  "id": "tl_2027061302",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-06-13T22:05:00Z"
+},
+
+{
+  "id": "tl_2027061303",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-13T22:05:00Z"
+},
+
+{
+  "id": "tl_2027061304",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Arkansas Travelers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-13T23:05:00Z"
+},
+
+{
+  "id": "tl_2027061501",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-15T23:30:00Z"
+},
+
+{
+  "id": "tl_2027061502",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-06-15T23:35:00Z"
+},
+
+{
+  "id": "tl_2027061603",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-16T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061604",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-16T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061601",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-16T17:05:00Z"
+},
+
+{
+  "id": "tl_2027061602",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-06-16T23:35:00Z"
+},
+
+{
+  "id": "tl_2027061703",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-17T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061704",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-17T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061701",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-06-17T23:35:00Z"
+},
+
+{
+  "id": "tl_2027061802",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-18T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061803",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-18T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061804",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-18T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061901",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-19T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061902",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-19T00:00:00Z"
+},
+
+{
+  "id": "tl_2027061903",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-19T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061904",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-06-19T00:05:00Z"
+},
+
+{
+  "id": "tl_2027061901",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-06-19T23:05:00Z"
+},
+
+{
+  "id": "tl_2027062002",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-20T00:00:00Z"
+},
+
+{
+  "id": "tl_2027062003",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-20T00:00:00Z"
+},
+
+{
+  "id": "tl_2027062004",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-20T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062001",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-20T18:00:00Z"
+},
+
+{
+  "id": "tl_2027062002",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-20T18:00:00Z"
+},
+
+{
+  "id": "tl_2027062003",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-06-20T18:05:00Z"
+},
+
+{
+  "id": "tl_2027062004",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-20T23:05:00Z"
+},
+
+{
+  "id": "tl_2027062301",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062302",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062303",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062401",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-24T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062402",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-24T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062403",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-24T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062501",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-25T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062502",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-25T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062503",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-25T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062601",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-26T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062602",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-26T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062603",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-26T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062601",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "tl_2027062702",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-27T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062703",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-27T00:05:00Z"
+},
+
+{
+  "id": "tl_2027062701",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-06-27T19:05:00Z"
+},
+
+{
+  "id": "tl_2027062702",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-06-27T23:05:00Z"
+},
+
+{
+  "id": "tl_2027062703",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-06-27T23:05:00Z"
+},
+
+{
+  "id": "tl_2027062901",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-29T23:30:00Z"
+},
+
+{
+  "id": "tl_2027062902",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "San Antonio Missions",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-06-29T23:35:00Z"
+},
+
+{
+  "id": "tl_2027062903",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-06-29T23:35:00Z"
+},
+
+{
+  "id": "tl_2027063004",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-06-30T00:00:00Z"
+},
+
+{
+  "id": "tl_2027063005",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-06-30T00:05:00Z"
+},
+
+{
+  "id": "tl_2027063001",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-06-30T23:30:00Z"
+},
+
+{
+  "id": "tl_2027063002",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "San Antonio Missions",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-06-30T23:35:00Z"
+},
+
+{
+  "id": "tl_2027063003",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-06-30T23:35:00Z"
+},
+
+{
+  "id": "tl_2027070104",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-01T00:00:00Z"
+},
+
+{
+  "id": "tl_2027070105",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-01T00:05:00Z"
+},
+
+
+{
+  "id": "tl_2027070101",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "San Antonio Missions",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-01T23:35:00Z"
+},
+
+{
+  "id": "tl_2027070102",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-01T23:35:00Z"
+},
+
+{
+  "id": "tl_2027070203",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-02T00:00:00Z"
+},
+
+{
+  "id": "tl_2027070204",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-02T00:00:00Z"
+},
+
+{
+  "id": "tl_2027070205",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-02T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070301",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-03T00:00:00Z"
+},
+
+{
+  "id": "tl_2027070302",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-03T00:00:00Z"
+},
+
+{
+  "id": "tl_2027070303",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "San Antonio Missions",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-03T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070304",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-03T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070305",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-03T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070401",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-04T00:00:00Z"
+},
+
+{
+  "id": "tl_2027070402",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-04T00:00:00Z"
+},
+
+{
+  "id": "tl_2027070403",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "San Antonio Missions",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070404",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070405",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070401",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "San Antonio Missions",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-04T22:35:00Z"
+},
+
+{
+  "id": "tl_2027070402",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-04T23:30:00Z"
+},
+
+{
+  "id": "tl_2027070403",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-04T23:30:00Z"
+},
+
+{
+  "id": "tl_2027070404",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-04T23:35:00Z"
+},
+
+{
+  "id": "tl_2027070505",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070601",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-06T23:35:00Z"
+},
+
+{
+  "id": "tl_2027070702",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-07T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070703",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-07T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070701",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-07T23:35:00Z"
+},
+
+{
+  "id": "tl_2027070802",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070803",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070801",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-08T23:35:00Z"
+},
+
+{
+  "id": "tl_2027070902",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027070903",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071001",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-10T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071002",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-10T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071003",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-10T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071001",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "tl_2027071102",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-11T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071103",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-11T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071101",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "tl_2027071102",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-11T19:05:00Z"
+},
+
+{
+  "id": "tl_2027071103",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Midland RockHounds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-11T23:05:00Z"
+},
+
+{
+  "id": "tl_2027071701",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-17T00:00:00Z"
+},
+
+{
+  "id": "tl_2027071702",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-17T00:00:00Z"
+},
+
+{
+  "id": "tl_2027071703",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-17T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071704",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-07-17T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071705",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "San Antonio Missions",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-17T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071701",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-17T23:05:00Z"
+},
+
+{
+  "id": "tl_2027071802",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-18T00:00:00Z"
+},
+
+{
+  "id": "tl_2027071803",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-18T00:00:00Z"
+},
+
+{
+  "id": "tl_2027071804",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-07-18T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071805",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "San Antonio Missions",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-18T00:05:00Z"
+},
+
+{
+  "id": "tl_2027071801",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-18T17:05:00Z"
+},
+
+{
+  "id": "tl_2027071802",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-18T18:00:00Z"
+},
+
+{
+  "id": "tl_2027071803",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-18T18:05:00Z"
+},
+
+{
+  "id": "tl_2027071804",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "San Antonio Missions",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-18T22:05:00Z"
+},
+
+{
+  "id": "tl_2027071805",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-07-18T23:05:00Z"
+},
+
+{
+  "id": "tl_2027072001",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Tulsa Drillers",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-20T23:30:00Z"
+},
+
+{
+  "id": "tl_2027072002",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-20T23:35:00Z"
+},
+
+{
+  "id": "tl_2027072103",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072104",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072105",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072101",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Tulsa Drillers",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-21T23:30:00Z"
+},
+
+{
+  "id": "tl_2027072102",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-21T23:35:00Z"
+},
+
+{
+  "id": "tl_2027072203",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072204",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072205",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072201",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-22T23:35:00Z"
+},
+
+{
+  "id": "tl_2027072302",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Tulsa Drillers",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-23T00:00:00Z"
+},
+
+{
+  "id": "tl_2027072303",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072304",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072305",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-23T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072401",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Tulsa Drillers",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-24T00:00:00Z"
+},
+
+{
+  "id": "tl_2027072402",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-24T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072403",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-24T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072404",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-24T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072405",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-24T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072401",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-24T23:05:00Z"
+},
+
+{
+  "id": "tl_2027072402",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-24T23:05:00Z"
+},
+
+{
+  "id": "tl_2027072503",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Tulsa Drillers",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-25T00:00:00Z"
+},
+
+{
+  "id": "tl_2027072504",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-25T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072505",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-25T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072501",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Tulsa Drillers",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-07-25T18:00:00Z"
+},
+
+{
+  "id": "tl_2027072502",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-07-25T18:05:00Z"
+},
+
+{
+  "id": "tl_2027072503",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-07-25T19:05:00Z"
+},
+
+{
+  "id": "tl_2027072504",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-07-25T22:05:00Z"
+},
+
+{
+  "id": "tl_2027072505",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-07-25T23:05:00Z"
+},
+
+{
+  "id": "tl_2027072701",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-27T23:35:00Z"
+},
+
+{
+  "id": "tl_2027072802",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Arkansas Travelers",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-28T00:00:00Z"
+},
+
+{
+  "id": "tl_2027072803",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-07-28T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072801",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-28T23:35:00Z"
+},
+
+{
+  "id": "tl_2027072902",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Arkansas Travelers",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-29T00:00:00Z"
+},
+
+{
+  "id": "tl_2027072903",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-07-29T00:05:00Z"
+},
+
+{
+  "id": "tl_2027072901",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-29T23:35:00Z"
+},
+
+{
+  "id": "tl_2027073002",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Arkansas Travelers",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-30T00:00:00Z"
+},
+
+{
+  "id": "tl_2027073003",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-07-30T00:05:00Z"
+},
+
+{
+  "id": "tl_2027073101",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Arkansas Travelers",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-07-31T00:00:00Z"
+},
+
+{
+  "id": "tl_2027073102",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-07-31T00:05:00Z"
+},
+
+{
+  "id": "tl_2027073103",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-07-31T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080101",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Arkansas Travelers",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-01T00:00:00Z"
+},
+
+{
+  "id": "tl_2027080102",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-01T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080103",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-01T00:05:00Z"
+},
+
+
+{
+  "id": "tl_2027080101",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-01T22:05:00Z"
+},
+
+{
+  "id": "tl_2027080102",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-01T23:05:00Z"
+},
+
+{
+  "id": "tl_2027080203",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Arkansas Travelers",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-02T00:00:00Z"
+},
+
+{
+  "id": "tl_2027080301",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-03T23:30:00Z"
+},
+
+{
+  "id": "tl_2027080302",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-03T23:35:00Z"
+},
+
+{
+  "id": "tl_2027080403",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Tulsa Drillers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080404",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080405",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080401",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-04T23:30:00Z"
+},
+
+{
+  "id": "tl_2027080402",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-04T23:35:00Z"
+},
+
+{
+  "id": "tl_2027080503",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Tulsa Drillers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080504",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080505",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080501",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-05T23:35:00Z"
+},
+
+{
+  "id": "tl_2027080602",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-06T00:00:00Z"
+},
+
+{
+  "id": "tl_2027080603",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Tulsa Drillers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-06T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080604",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-06T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080605",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-06T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080701",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-07T00:00:00Z"
+},
+
+{
+  "id": "tl_2027080702",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Tulsa Drillers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-07T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080703",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-07T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080704",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-07T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080705",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-07T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080701",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "tl_2027080702",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "tl_2027080803",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-08T00:00:00Z"
+},
+
+{
+  "id": "tl_2027080804",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Tulsa Drillers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080805",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027080801",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-08T18:00:00Z"
+},
+
+{
+  "id": "tl_2027080802",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-08T18:05:00Z"
+},
+
+{
+  "id": "tl_2027080803",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-08T19:05:00Z"
+},
+
+{
+  "id": "tl_2027080804",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-08T22:05:00Z"
+},
+
+{
+  "id": "tl_2027080805",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Tulsa Drillers",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-08T23:05:00Z"
+},
+
+{
+  "id": "tl_2027081001",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-10T23:35:00Z"
+},
+
+{
+  "id": "tl_2027081102",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-11T00:00:00Z"
+},
+
+{
+  "id": "tl_2027081103",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-11T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081101",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-11T23:35:00Z"
+},
+
+{
+  "id": "tl_2027081202",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-12T00:00:00Z"
+},
+
+{
+  "id": "tl_2027081203",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-12T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081201",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-12T23:35:00Z"
+},
+
+{
+  "id": "tl_2027081302",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-13T00:00:00Z"
+},
+
+{
+  "id": "tl_2027081303",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-13T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081401",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-14T00:00:00Z"
+},
+
+{
+  "id": "tl_2027081402",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-14T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081403",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-14T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081501",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-15T00:00:00Z"
+},
+
+{
+  "id": "tl_2027081502",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-15T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081503",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-15T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081501",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-15T17:05:00Z"
+},
+
+{
+  "id": "tl_2027081502",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Midland RockHounds",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-15T22:05:00Z"
+},
+
+{
+  "id": "tl_2027081503",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "San Antonio Missions",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-15T23:05:00Z"
+},
+
+{
+  "id": "tl_2027081701",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-17T23:30:00Z"
+},
+
+{
+  "id": "tl_2027081702",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Tulsa Drillers",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-17T23:35:00Z"
+},
+
+{
+  "id": "tl_2027081703",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-17T23:35:00Z"
+},
+
+{
+  "id": "tl_2027081804",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-18T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081801",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-18T23:30:00Z"
+},
+
+{
+  "id": "tl_2027081802",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Tulsa Drillers",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-18T23:35:00Z"
+},
+
+{
+  "id": "tl_2027081803",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-18T23:35:00Z"
+},
+
+{
+  "id": "tl_2027081904",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-19T00:05:00Z"
+},
+
+{
+  "id": "tl_2027081901",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Tulsa Drillers",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-19T23:35:00Z"
+},
+
+{
+  "id": "tl_2027081902",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-19T23:35:00Z"
+},
+
+{
+  "id": "tl_2027082003",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-20T00:00:00Z"
+},
+
+{
+  "id": "tl_2027082004",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-20T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082101",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-21T00:00:00Z"
+},
+
+{
+  "id": "tl_2027082102",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082103",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Tulsa Drillers",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082104",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-21T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082101",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Tulsa Drillers",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-21T23:05:00Z"
+},
+
+{
+  "id": "tl_2027082202",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-22T00:00:00Z"
+},
+
+{
+  "id": "tl_2027082203",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082204",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-22T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082201",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-22T18:00:00Z"
+},
+
+{
+  "id": "tl_2027082202",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Tulsa Drillers",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-22T18:05:00Z"
+},
+
+{
+  "id": "tl_2027082203",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-22T22:05:00Z"
+},
+
+{
+  "id": "tl_2027082204",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Corpus Christi Hooks",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-08-22T23:05:00Z"
+},
+
+{
+  "id": "tl_2027082401",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-24T23:30:00Z"
+},
+
+{
+  "id": "tl_2027082402",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-24T23:35:00Z"
+},
+
+{
+  "id": "tl_2027082503",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-25T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082504",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-25T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082501",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-25T23:30:00Z"
+},
+
+{
+  "id": "tl_2027082502",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-25T23:35:00Z"
+},
+
+{
+  "id": "tl_2027082603",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-26T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082604",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-26T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082601",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-26T23:30:00Z"
+},
+
+{
+  "id": "tl_2027082602",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-26T23:35:00Z"
+},
+
+{
+  "id": "tl_2027082703",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-27T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082704",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-27T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082801",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-28T00:00:00Z"
+},
+
+{
+  "id": "tl_2027082802",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-28T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082803",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-28T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082804",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-28T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082801",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "tl_2027082902",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-29T00:00:00Z"
+},
+
+{
+  "id": "tl_2027082903",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-29T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082904",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-29T00:05:00Z"
+},
+
+{
+  "id": "tl_2027082901",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Ozarks Springbirds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-08-29T17:05:00Z"
+},
+
+{
+  "id": "tl_2027082902",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Arkansas Travelers",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-08-29T19:05:00Z"
+},
+
+{
+  "id": "tl_2027082903",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-08-29T22:05:00Z"
+},
+
+{
+  "id": "tl_2027082904",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Midland RockHounds",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-08-29T23:05:00Z"
+},
+
+{
+  "id": "tl_2027083101",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-08-31T23:30:00Z"
+},
+
+{
+  "id": "tl_2027083102",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-08-31T23:35:00Z"
+},
+
+{
+  "id": "tl_2027083103",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Tulsa Drillers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-08-31T23:35:00Z"
+},
+
+{
+  "id": "tl_2027090104",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-09-01T00:05:00Z"
+},
+
+
+{
+  "id": "tl_2027090101",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-09-01T17:05:00Z"
+},
+
+{
+  "id": "tl_2027090102",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-09-01T17:05:00Z"
+},
+
+{
+  "id": "tl_2027090103",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Tulsa Drillers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-09-01T23:35:00Z"
+},
+
+{
+  "id": "tl_2027090204",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-09-02T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090201",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-09-02T23:35:00Z"
+},
+
+{
+  "id": "tl_2027090202",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Tulsa Drillers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-09-02T23:35:00Z"
+},
+
+{
+  "id": "tl_2027090303",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-09-03T00:00:00Z"
+},
+
+{
+  "id": "tl_2027090304",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-09-03T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090401",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-09-04T00:00:00Z"
+},
+
+{
+  "id": "tl_2027090402",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-09-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090403",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-09-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090404",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Tulsa Drillers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-09-04T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090401",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-09-04T23:05:00Z"
+},
+
+{
+  "id": "tl_2027090502",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-09-05T00:00:00Z"
+},
+
+{
+  "id": "tl_2027090503",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-09-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090504",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Tulsa Drillers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-09-05T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090501",
+  "league": "TL",
+  "team": "Midland RockHounds",
+  "opponent": "Wichita Turbo Tubs",
+  "arena": "Momentum Bank Ballpark",
+  "city": "Midland, Texas",
+  "date": "2027-09-05T17:05:00Z"
+},
+
+{
+  "id": "tl_2027090502",
+  "league": "TL",
+  "team": "Amarillo Sod Poodles",
+  "opponent": "Tulsa Drillers",
+  "arena": "Hodgetown",
+  "city": "Amarillo, Texas",
+  "date": "2027-09-05T19:05:00Z"
+},
+
+{
+  "id": "tl_2027090503",
+  "league": "TL",
+  "team": "San Antonio Missions",
+  "opponent": "Northwest Arkansas Naturals",
+  "arena": "Nelson W. Wolff Municipal Stadium",
+  "city": "San Antonio, Texas",
+  "date": "2027-09-05T23:05:00Z"
+},
+
+{
+  "id": "tl_2027090504",
+  "league": "TL",
+  "team": "Arkansas Travelers",
+  "opponent": "Frisco RoughRiders",
+  "arena": "Dickey–Stephens Park",
+  "city": "Little Rock, Arkansas",
+  "date": "2027-09-05T23:35:00Z"
+},
+
+{
+  "id": "tl_2027090601",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Midland RockHounds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-09-06T23:30:00Z"
+},
+
+{
+  "id": "tl_2027090701",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-09-07T23:35:00Z"
+},
+
+{
+  "id": "tl_2027090802",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-09-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090803",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-09-08T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090801",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Midland RockHounds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-09-08T17:05:00Z"
+},
+
+{
+  "id": "tl_2027090802",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-09-08T23:35:00Z"
+},
+
+{
+  "id": "tl_2027090903",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-09-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090904",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-09-09T00:05:00Z"
+},
+
+{
+  "id": "tl_2027090901",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Midland RockHounds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-09-09T23:30:00Z"
+},
+
+{
+  "id": "tl_2027090902",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-09-09T23:35:00Z"
+},
+
+{
+  "id": "tl_2027091003",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-09-10T00:05:00Z"
+},
+
+{
+  "id": "tl_2027091004",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-09-10T00:05:00Z"
+},
+
+{
+  "id": "tl_2027091101",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Midland RockHounds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-09-11T00:00:00Z"
+},
+
+{
+  "id": "tl_2027091102",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-09-11T00:05:00Z"
+},
+
+{
+  "id": "tl_2027091103",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-09-11T00:05:00Z"
+},
+
+{
+  "id": "tl_2027091104",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-09-11T00:05:00Z"
+},
+
+{
+  "id": "tl_2027091101",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-09-11T23:05:00Z"
+},
+
+{
+  "id": "tl_2027091202",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Midland RockHounds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-09-12T00:00:00Z"
+},
+
+{
+  "id": "tl_2027091203",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-09-12T00:05:00Z"
+},
+
+{
+  "id": "tl_2027091204",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-09-12T00:05:00Z"
+},
+
+{
+  "id": "tl_2027091201",
+  "league": "TL",
+  "team": "Corpus Christi Hooks",
+  "opponent": "San Antonio Missions",
+  "arena": "Whataburger Field",
+  "city": "Corpus Christi, Texas",
+  "date": "2027-09-12T19:05:00Z"
+},
+
+{
+  "id": "tl_2027091202",
+  "league": "TL",
+  "team": "Northwest Arkansas Naturals",
+  "opponent": "Ozarks Springbirds",
+  "arena": "Arvest Ballpark",
+  "city": "Springdale, Arkansas",
+  "date": "2027-09-12T19:05:00Z"
+},
+
+{
+  "id": "tl_2027091203",
+  "league": "TL",
+  "team": "Frisco RoughRiders",
+  "opponent": "Amarillo Sod Poodles",
+  "arena": "Riders Field",
+  "city": "Frisco, Texas",
+  "date": "2027-09-12T19:05:00Z"
+},
+
+{
+  "id": "tl_2027091204",
+  "league": "TL",
+  "team": "Tulsa Drillers",
+  "opponent": "Midland RockHounds",
+  "arena": "ONEOK Field",
+  "city": "Tulsa, Oklahoma",
+  "date": "2027-09-12T23:00:00Z"
 }
 ]
