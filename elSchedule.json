@@ -1497,5 +1497,7441 @@
   "arena": "7 17 Credit Union Park",
   "city": "Akron, Ohio",
   "date": "2027-04-30T23:17:00Z"
+},
+  {
+  "id": "el_2027050101",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Altoona Curve",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-01T17:00:00Z"
+},
+
+{
+  "id": "el_2027050102",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Erie SeaWolves",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-01T22:00:00Z"
+},
+
+{
+  "id": "el_2027050103",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-05-01T22:05:00Z"
+},
+
+{
+  "id": "el_2027050104",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Hartford Yard Goats",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-01T22:35:00Z"
+},
+
+{
+  "id": "el_2027050105",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-01T22:45:00Z"
+},
+
+{
+  "id": "el_2027050106",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Chesapeake Baysox",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-01T22:45:00Z"
+},
+
+{
+  "id": "el_2027050201",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Altoona Curve",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-02T17:00:00Z"
+},
+
+{
+  "id": "el_2027050202",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Erie SeaWolves",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-02T17:00:00Z"
+},
+
+{
+  "id": "el_2027050203",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Hartford Yard Goats",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-02T17:05:00Z"
+},
+
+{
+  "id": "el_2027050204",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-05-02T17:05:00Z"
+},
+
+{
+  "id": "el_2027050205",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Chesapeake Baysox",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-02T18:15:00Z"
+},
+
+{
+  "id": "el_2027050206",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-02T21:00:00Z"
+},
+
+{
+  "id": "el_2027050401",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-04T15:00:00Z"
+},
+
+{
+  "id": "el_2027050402",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-04T22:00:00Z"
+},
+
+{
+  "id": "el_2027050403",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Altoona Curve",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-04T22:03:00Z"
+},
+
+{
+  "id": "el_2027050404",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Somerset Patriots",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-04T22:05:00Z"
+},
+
+{
+  "id": "el_2027050405",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-04T22:07:00Z"
+},
+
+{
+  "id": "el_2027050406",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-04T22:35:00Z"
+},
+
+{
+  "id": "el_2027050501",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Altoona Curve",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-05T15:00:00Z"
+},
+
+{
+  "id": "el_2027050502",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-05T22:00:00Z"
+},
+
+{
+  "id": "el_2027050503",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-05T22:05:00Z"
+},
+
+{
+  "id": "el_2027050504",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Somerset Patriots",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-05T22:05:00Z"
+},
+
+{
+  "id": "el_2027050505",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-05T22:07:00Z"
+},
+
+{
+  "id": "el_2027050506",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-05T22:30:00Z"
+},
+
+{
+  "id": "el_2027050601",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-06T15:00:00Z"
+},
+
+{
+  "id": "el_2027050602",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-06T22:00:00Z"
+},
+
+{
+  "id": "el_2027050603",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Altoona Curve",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-06T22:03:00Z"
+},
+
+{
+  "id": "el_2027050604",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Somerset Patriots",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-06T22:05:00Z"
+},
+
+{
+  "id": "el_2027050605",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-06T22:07:00Z"
+},
+
+{
+  "id": "el_2027050606",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-06T22:30:00Z"
+},
+
+{
+  "id": "el_2027050701",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-07T22:00:00Z"
+},
+
+{
+  "id": "el_2027050702",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Altoona Curve",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-07T22:03:00Z"
+},
+
+{
+  "id": "el_2027050703",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Somerset Patriots",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-07T22:05:00Z"
+},
+
+{
+  "id": "el_2027050704",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-07T22:07:00Z"
+},
+
+{
+  "id": "el_2027050705",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-07T23:00:00Z"
+},
+
+{
+  "id": "el_2027050706",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-07T23:05:00Z"
+},
+
+{
+  "id": "el_2027050801",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Altoona Curve",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-08T17:00:00Z"
+},
+
+{
+  "id": "el_2027050802",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-08T17:00:00Z"
+},
+
+{
+  "id": "el_2027050803",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-08T17:00:00Z"
+},
+
+{
+  "id": "el_2027050804",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Somerset Patriots",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-08T17:35:00Z"
+},
+
+{
+  "id": "el_2027050805",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-08T22:00:00Z"
+},
+
+{
+  "id": "el_2027050806",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-08T22:35:00Z"
+},
+
+{
+  "id": "el_2027050901",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Altoona Curve",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "el_2027050902",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "el_2027050903",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "el_2027050904",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "el_2027050905",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-09T17:05:00Z"
+},
+
+{
+  "id": "el_2027050906",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Somerset Patriots",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-09T17:35:00Z"
+},
+
+{
+  "id": "el_2027051101",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-11T22:00:00Z"
+},
+
+{
+  "id": "el_2027051102",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Portland Sea Dogs",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-11T22:05:00Z"
+},
+
+{
+  "id": "el_2027051103",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Somerset Patriots",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-11T22:35:00Z"
+},
+
+{
+  "id": "el_2027051104",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-11T22:45:00Z"
+},
+
+{
+  "id": "el_2027051105",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-11T22:45:00Z"
+},
+
+{
+  "id": "el_2027051106",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-11T23:10:00Z"
+},
+
+{
+  "id": "el_2027051201",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-12T15:00:00Z"
+},
+
+{
+  "id": "el_2027051202",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Portland Sea Dogs",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-12T15:05:00Z"
+},
+
+{
+  "id": "el_2027051203",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-12T16:00:00Z"
+},
+
+{
+  "id": "el_2027051204",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Somerset Patriots",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "el_2027051205",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-12T22:45:00Z"
+},
+
+{
+  "id": "el_2027051206",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-12T23:10:00Z"
+},
+
+{
+  "id": "el_2027051301",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-13T15:00:00Z"
+},
+
+{
+  "id": "el_2027051302",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-13T22:00:00Z"
+},
+
+{
+  "id": "el_2027051303",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Portland Sea Dogs",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-13T22:05:00Z"
+},
+
+{
+  "id": "el_2027051304",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Somerset Patriots",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-13T22:35:00Z"
+},
+
+{
+  "id": "el_2027051305",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-13T22:45:00Z"
+},
+
+{
+  "id": "el_2027051306",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-13T23:10:00Z"
+},
+
+{
+  "id": "el_2027051401",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-14T22:00:00Z"
+},
+
+{
+  "id": "el_2027051402",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Portland Sea Dogs",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-14T22:05:00Z"
+},
+
+{
+  "id": "el_2027051403",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-14T22:45:00Z"
+},
+
+{
+  "id": "el_2027051404",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-14T22:45:00Z"
+},
+
+{
+  "id": "el_2027051405",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-14T23:10:00Z"
+},
+
+{
+  "id": "el_2027051406",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Somerset Patriots",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-14T23:17:00Z"
+},
+
+{
+  "id": "el_2027051501",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Portland Sea Dogs",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-15T17:35:00Z"
+},
+
+{
+  "id": "el_2027051502",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-15T20:00:00Z"
+},
+
+{
+  "id": "el_2027051503",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-15T22:10:00Z"
+},
+
+{
+  "id": "el_2027051504",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Somerset Patriots",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-15T22:35:00Z"
+},
+
+{
+  "id": "el_2027051505",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-15T22:45:00Z"
+},
+
+{
+  "id": "el_2027051506",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-15T22:45:00Z"
+},
+
+{
+  "id": "el_2027051601",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-16T17:00:00Z"
+},
+
+{
+  "id": "el_2027051602",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Somerset Patriots",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-16T17:05:00Z"
+},
+
+{
+  "id": "el_2027051603",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-16T17:10:00Z"
+},
+
+{
+  "id": "el_2027051604",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Portland Sea Dogs",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-16T17:35:00Z"
+},
+
+{
+  "id": "el_2027051605",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-16T18:15:00Z"
+},
+
+{
+  "id": "el_2027051606",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-16T21:00:00Z"
+},
+
+{
+  "id": "el_2027051801",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Portland Sea Dogs",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-18T16:00:00Z"
+},
+
+{
+  "id": "el_2027051802",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-18T22:03:00Z"
+},
+
+{
+  "id": "el_2027051803",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-05-18T22:05:00Z"
+},
+
+{
+  "id": "el_2027051804",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Erie SeaWolves",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-18T22:07:00Z"
+},
+
+{
+  "id": "el_2027051805",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Altoona Curve",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-18T22:35:00Z"
+},
+
+{
+  "id": "el_2027051806",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-18T23:10:00Z"
+},
+
+{
+  "id": "el_2027051901",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-05-19T15:05:00Z"
+},
+
+{
+  "id": "el_2027051902",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Erie SeaWolves",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-19T16:00:00Z"
+},
+
+{
+  "id": "el_2027051903",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-19T22:03:00Z"
+},
+
+{
+  "id": "el_2027051904",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Altoona Curve",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-19T22:35:00Z"
+},
+
+{
+  "id": "el_2027051905",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Portland Sea Dogs",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-19T22:35:00Z"
+},
+
+{
+  "id": "el_2027051906",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-19T23:10:00Z"
+},
+
+{
+  "id": "el_2027052001",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-20T22:03:00Z"
+},
+
+{
+  "id": "el_2027052002",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Erie SeaWolves",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-20T22:07:00Z"
+},
+
+{
+  "id": "el_2027052003",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Altoona Curve",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-20T22:35:00Z"
+},
+
+{
+  "id": "el_2027052004",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Portland Sea Dogs",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-20T22:35:00Z"
+},
+
+{
+  "id": "el_2027052005",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-05-20T22:35:00Z"
+},
+
+{
+  "id": "el_2027052006",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-20T23:10:00Z"
+},
+
+{
+  "id": "el_2027052101",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-21T22:03:00Z"
+},
+
+{
+  "id": "el_2027052102",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-05-21T22:35:00Z"
+},
+
+{
+  "id": "el_2027052103",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Erie SeaWolves",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-21T23:00:00Z"
+},
+
+{
+  "id": "el_2027052104",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Altoona Curve",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-21T23:05:00Z"
+},
+
+{
+  "id": "el_2027052105",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-21T23:10:00Z"
+},
+
+{
+  "id": "el_2027052106",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Portland Sea Dogs",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-21T23:17:00Z"
+},
+
+{
+  "id": "el_2027052201",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-22T17:00:00Z"
+},
+
+{
+  "id": "el_2027052202",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-05-22T22:05:00Z"
+},
+
+{
+  "id": "el_2027052203",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Erie SeaWolves",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-22T22:07:00Z"
+},
+
+{
+  "id": "el_2027052204",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-22T22:10:00Z"
+},
+
+{
+  "id": "el_2027052205",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Altoona Curve",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-22T22:35:00Z"
+},
+
+{
+  "id": "el_2027052206",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Portland Sea Dogs",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-22T22:35:00Z"
+},
+
+{
+  "id": "el_2027052301",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Erie SeaWolves",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-05-23T17:00:00Z"
+},
+
+{
+  "id": "el_2027052302",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-05-23T17:00:00Z"
+},
+
+{
+  "id": "el_2027052303",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Altoona Curve",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-05-23T17:05:00Z"
+},
+
+{
+  "id": "el_2027052304",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Portland Sea Dogs",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-05-23T17:05:00Z"
+},
+
+{
+  "id": "el_2027052305",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-05-23T17:05:00Z"
+},
+
+{
+  "id": "el_2027052306",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-05-23T17:10:00Z"
+},
+
+{
+  "id": "el_2027052501",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-25T15:00:00Z"
+},
+
+{
+  "id": "el_2027052502",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-25T15:05:00Z"
+},
+
+{
+  "id": "el_2027052503",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-25T22:00:00Z"
+},
+
+{
+  "id": "el_2027052504",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-25T22:00:00Z"
+},
+
+{
+  "id": "el_2027052505",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-25T22:05:00Z"
+},
+
+{
+  "id": "el_2027052506",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Somerset Patriots",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-25T22:45:00Z"
+},
+
+{
+  "id": "el_2027052601",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-26T15:00:00Z"
+},
+
+{
+  "id": "el_2027052602",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-26T15:05:00Z"
+},
+
+{
+  "id": "el_2027052603",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-26T22:00:00Z"
+},
+
+{
+  "id": "el_2027052604",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-26T22:30:00Z"
+},
+
+{
+  "id": "el_2027052605",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-26T22:45:00Z"
+},
+
+{
+  "id": "el_2027052606",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Somerset Patriots",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-26T22:45:00Z"
+},
+
+{
+  "id": "el_2027052701",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-27T15:00:00Z"
+},
+
+{
+  "id": "el_2027052702",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-27T22:00:00Z"
+},
+
+{
+  "id": "el_2027052703",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-27T22:05:00Z"
+},
+
+{
+  "id": "el_2027052704",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-27T22:30:00Z"
+},
+
+{
+  "id": "el_2027052705",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-27T22:45:00Z"
+},
+
+{
+  "id": "el_2027052706",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Somerset Patriots",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-27T22:45:00Z"
+},
+
+{
+  "id": "el_2027052801",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-28T22:00:00Z"
+},
+
+{
+  "id": "el_2027052802",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-28T22:00:00Z"
+},
+
+{
+  "id": "el_2027052803",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-28T22:05:00Z"
+},
+
+{
+  "id": "el_2027052804",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-28T22:45:00Z"
+},
+
+{
+  "id": "el_2027052805",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Somerset Patriots",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-28T22:45:00Z"
+},
+
+{
+  "id": "el_2027052806",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-28T23:00:00Z"
+},
+
+{
+  "id": "el_2027052901",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-29T22:00:00Z"
+},
+
+{
+  "id": "el_2027052902",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-29T22:00:00Z"
+},
+
+{
+  "id": "el_2027052903",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-29T22:05:00Z"
+},
+
+{
+  "id": "el_2027052904",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-29T22:45:00Z"
+},
+
+{
+  "id": "el_2027052905",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Somerset Patriots",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-29T22:45:00Z"
+},
+
+{
+  "id": "el_2027052906",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-29T23:00:00Z"
+},
+
+{
+  "id": "el_2027053001",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-05-30T17:00:00Z"
+},
+
+{
+  "id": "el_2027053002",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-05-30T17:00:00Z"
+},
+
+{
+  "id": "el_2027053003",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Somerset Patriots",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-05-30T18:15:00Z"
+},
+
+{
+  "id": "el_2027053004",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-05-30T22:00:00Z"
+},
+
+{
+  "id": "el_2027053005",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-05-30T22:05:00Z"
+},
+
+{
+  "id": "el_2027053006",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-05-30T23:00:00Z"
+},
+  {
+  "id": "el_2027060101",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-01T22:03:00Z"
+},
+
+{
+  "id": "el_2027060102",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-01T22:05:00Z"
+},
+
+{
+  "id": "el_2027060103",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Altoona Curve",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-01T22:07:00Z"
+},
+
+{
+  "id": "el_2027060104",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Harrisburg Senators",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-01T22:35:00Z"
+},
+
+{
+  "id": "el_2027060105",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-01T22:35:00Z"
+},
+
+{
+  "id": "el_2027060106",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-01T23:10:00Z"
+},
+
+{
+  "id": "el_2027060201",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-02T15:00:00Z"
+},
+
+{
+  "id": "el_2027060202",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Altoona Curve",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-02T15:00:00Z"
+},
+
+{
+  "id": "el_2027060203",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-02T15:05:00Z"
+},
+
+{
+  "id": "el_2027060204",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Harrisburg Senators",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-02T22:35:00Z"
+},
+
+{
+  "id": "el_2027060205",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-02T22:35:00Z"
+},
+
+{
+  "id": "el_2027060206",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-02T23:10:00Z"
+},
+
+{
+  "id": "el_2027060301",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-03T22:03:00Z"
+},
+
+{
+  "id": "el_2027060302",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Altoona Curve",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-03T22:07:00Z"
+},
+
+{
+  "id": "el_2027060303",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Harrisburg Senators",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-03T22:35:00Z"
+},
+
+{
+  "id": "el_2027060304",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-03T22:35:00Z"
+},
+
+{
+  "id": "el_2027060305",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-03T22:35:00Z"
+},
+
+{
+  "id": "el_2027060306",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-03T23:10:00Z"
+},
+
+{
+  "id": "el_2027060401",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-04T22:03:00Z"
+},
+
+{
+  "id": "el_2027060402",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-04T22:35:00Z"
+},
+
+{
+  "id": "el_2027060403",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Altoona Curve",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-04T23:00:00Z"
+},
+
+{
+  "id": "el_2027060404",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Harrisburg Senators",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "el_2027060405",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-04T23:10:00Z"
+},
+
+{
+  "id": "el_2027060406",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-04T23:17:00Z"
+},
+
+{
+  "id": "el_2027060501",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-05T17:00:00Z"
+},
+
+{
+  "id": "el_2027060502",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Altoona Curve",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-05T22:07:00Z"
+},
+
+{
+  "id": "el_2027060503",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-05T22:10:00Z"
+},
+
+{
+  "id": "el_2027060504",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Harrisburg Senators",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-05T22:35:00Z"
+},
+
+{
+  "id": "el_2027060505",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-05T22:35:00Z"
+},
+
+{
+  "id": "el_2027060506",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-05T23:05:00Z"
+},
+
+{
+  "id": "el_2027060601",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-06T17:00:00Z"
+},
+
+{
+  "id": "el_2027060602",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Altoona Curve",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-06T17:00:00Z"
+},
+
+{
+  "id": "el_2027060603",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Harrisburg Senators",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "el_2027060604",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "el_2027060605",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "el_2027060606",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-06T17:10:00Z"
+},
+
+{
+  "id": "el_2027060801",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-08T16:00:00Z"
+},
+
+{
+  "id": "el_2027060802",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-08T22:00:00Z"
+},
+
+{
+  "id": "el_2027060803",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-08T22:30:00Z"
+},
+
+{
+  "id": "el_2027060804",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-08T22:35:00Z"
+},
+
+{
+  "id": "el_2027060805",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Chesapeake Baysox",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-06-08T22:45:00Z"
+},
+
+{
+  "id": "el_2027060806",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Akron RubberDucks",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-08T23:00:00Z"
+},
+
+{
+  "id": "el_2027060901",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-09T22:00:00Z"
+},
+
+{
+  "id": "el_2027060902",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-09T22:00:00Z"
+},
+
+{
+  "id": "el_2027060903",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-09T22:30:00Z"
+},
+
+{
+  "id": "el_2027060904",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-09T22:35:00Z"
+},
+
+{
+  "id": "el_2027060905",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Chesapeake Baysox",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-06-09T22:45:00Z"
+},
+
+{
+  "id": "el_2027060906",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Akron RubberDucks",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-09T23:00:00Z"
+},
+
+{
+  "id": "el_2027061001",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-10T15:00:00Z"
+},
+
+{
+  "id": "el_2027061002",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-10T22:00:00Z"
+},
+
+{
+  "id": "el_2027061003",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-10T22:30:00Z"
+},
+
+{
+  "id": "el_2027061004",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-10T22:35:00Z"
+},
+
+{
+  "id": "el_2027061005",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Chesapeake Baysox",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-06-10T22:45:00Z"
+},
+
+{
+  "id": "el_2027061006",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Akron RubberDucks",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-10T23:00:00Z"
+},
+
+{
+  "id": "el_2027061101",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-11T22:00:00Z"
+},
+
+{
+  "id": "el_2027061102",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-11T22:00:00Z"
+},
+
+{
+  "id": "el_2027061103",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-11T22:35:00Z"
+},
+
+{
+  "id": "el_2027061104",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Chesapeake Baysox",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-06-11T22:45:00Z"
+},
+
+{
+  "id": "el_2027061105",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Akron RubberDucks",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-11T23:00:00Z"
+},
+
+{
+  "id": "el_2027061106",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-11T23:00:00Z"
+},
+
+{
+  "id": "el_2027061201",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-12T22:00:00Z"
+},
+
+{
+  "id": "el_2027061202",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-12T22:00:00Z"
+},
+
+{
+  "id": "el_2027061203",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-12T22:30:00Z"
+},
+
+{
+  "id": "el_2027061204",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-12T22:35:00Z"
+},
+
+{
+  "id": "el_2027061205",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Akron RubberDucks",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-12T22:45:00Z"
+},
+
+{
+  "id": "el_2027061206",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Chesapeake Baysox",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-06-12T22:45:00Z"
+},
+
+{
+  "id": "el_2027061301",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-13T17:00:00Z"
+},
+
+{
+  "id": "el_2027061302",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Erie SeaWolves",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-13T17:00:00Z"
+},
+
+{
+  "id": "el_2027061303",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-13T17:00:00Z"
+},
+
+{
+  "id": "el_2027061304",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-13T17:05:00Z"
+},
+
+{
+  "id": "el_2027061305",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Akron RubberDucks",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-13T21:00:00Z"
+},
+
+{
+  "id": "el_2027061306",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Chesapeake Baysox",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-06-13T21:15:00Z"
+},
+
+{
+  "id": "el_2027061501",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-15T22:03:00Z"
+},
+
+{
+  "id": "el_2027061502",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-06-15T22:05:00Z"
+},
+
+{
+  "id": "el_2027061503",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Harrisburg Senators",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-15T22:07:00Z"
+},
+
+{
+  "id": "el_2027061504",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-15T22:35:00Z"
+},
+
+{
+  "id": "el_2027061505",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Portland Sea Dogs",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-15T23:00:00Z"
+},
+
+{
+  "id": "el_2027061506",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Somerset Patriots",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-15T23:10:00Z"
+},
+
+{
+  "id": "el_2027061601",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-16T22:03:00Z"
+},
+
+{
+  "id": "el_2027061602",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-06-16T22:05:00Z"
+},
+
+{
+  "id": "el_2027061603",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Harrisburg Senators",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-16T22:07:00Z"
+},
+
+{
+  "id": "el_2027061604",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-16T22:35:00Z"
+},
+
+{
+  "id": "el_2027061605",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Portland Sea Dogs",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-16T23:00:00Z"
+},
+
+{
+  "id": "el_2027061606",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Somerset Patriots",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-16T23:10:00Z"
+},
+
+{
+  "id": "el_2027061701",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-17T22:03:00Z"
+},
+
+{
+  "id": "el_2027061702",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-06-17T22:05:00Z"
+},
+
+{
+  "id": "el_2027061703",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Harrisburg Senators",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-17T22:07:00Z"
+},
+
+{
+  "id": "el_2027061704",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-17T22:35:00Z"
+},
+
+{
+  "id": "el_2027061705",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Portland Sea Dogs",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-17T23:00:00Z"
+},
+
+{
+  "id": "el_2027061706",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Somerset Patriots",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-17T23:10:00Z"
+},
+
+{
+  "id": "el_2027061801",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-18T22:03:00Z"
+},
+
+{
+  "id": "el_2027061802",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-06-18T22:35:00Z"
+},
+
+{
+  "id": "el_2027061803",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Portland Sea Dogs",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-18T23:00:00Z"
+},
+
+{
+  "id": "el_2027061804",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Harrisburg Senators",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-18T23:00:00Z"
+},
+
+{
+  "id": "el_2027061805",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "el_2027061806",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Somerset Patriots",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-18T23:10:00Z"
+},
+
+{
+  "id": "el_2027061901",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-19T22:03:00Z"
+},
+
+{
+  "id": "el_2027061902",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-06-19T22:05:00Z"
+},
+
+{
+  "id": "el_2027061903",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Harrisburg Senators",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-19T22:07:00Z"
+},
+
+{
+  "id": "el_2027061904",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Somerset Patriots",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-19T22:10:00Z"
+},
+
+{
+  "id": "el_2027061905",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-19T22:35:00Z"
+},
+
+{
+  "id": "el_2027061906",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Portland Sea Dogs",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-19T22:45:00Z"
+},
+
+{
+  "id": "el_2027062001",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Harrisburg Senators",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-20T17:00:00Z"
+},
+
+{
+  "id": "el_2027062002",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-20T17:00:00Z"
+},
+
+{
+  "id": "el_2027062003",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Akron RubberDucks",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-20T17:05:00Z"
+},
+
+{
+  "id": "el_2027062004",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Somerset Patriots",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-20T17:10:00Z"
+},
+
+{
+  "id": "el_2027062005",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-06-20T17:35:00Z"
+},
+
+{
+  "id": "el_2027062006",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Portland Sea Dogs",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-06-20T21:00:00Z"
+},
+
+{
+  "id": "el_2027062201",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-22T16:00:00Z"
+},
+
+{
+  "id": "el_2027062202",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-22T22:00:00Z"
+},
+
+{
+  "id": "el_2027062203",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-22T22:00:00Z"
+},
+
+{
+  "id": "el_2027062204",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-22T22:07:00Z"
+},
+
+{
+  "id": "el_2027062205",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Erie SeaWolves",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-22T22:35:00Z"
+},
+
+{
+  "id": "el_2027062206",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-22T22:35:00Z"
+},
+
+{
+  "id": "el_2027062301",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-23T16:00:00Z"
+},
+
+{
+  "id": "el_2027062302",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-23T22:00:00Z"
+},
+
+{
+  "id": "el_2027062303",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-23T22:07:00Z"
+},
+
+{
+  "id": "el_2027062304",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-23T22:30:00Z"
+},
+
+{
+  "id": "el_2027062305",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Erie SeaWolves",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-23T22:35:00Z"
+},
+
+{
+  "id": "el_2027062306",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-23T22:35:00Z"
+},
+
+{
+  "id": "el_2027062401",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-24T22:00:00Z"
+},
+
+{
+  "id": "el_2027062402",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-24T22:07:00Z"
+},
+
+{
+  "id": "el_2027062403",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-24T22:30:00Z"
+},
+
+{
+  "id": "el_2027062404",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-24T22:30:00Z"
+},
+
+{
+  "id": "el_2027062405",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Erie SeaWolves",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-24T22:35:00Z"
+},
+
+{
+  "id": "el_2027062406",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-24T22:35:00Z"
+},
+
+{
+  "id": "el_2027062501",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-25T22:00:00Z"
+},
+
+{
+  "id": "el_2027062502",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-25T22:20:00Z"
+},
+
+{
+  "id": "el_2027062503",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-25T22:35:00Z"
+},
+
+{
+  "id": "el_2027062504",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-25T23:00:00Z"
+},
+
+{
+  "id": "el_2027062505",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-25T23:00:00Z"
+},
+
+{
+  "id": "el_2027062506",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Erie SeaWolves",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-25T23:17:00Z"
+},
+
+{
+  "id": "el_2027062601",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-26T22:00:00Z"
+},
+
+{
+  "id": "el_2027062602",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-26T22:07:00Z"
+},
+
+{
+  "id": "el_2027062603",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-26T22:30:00Z"
+},
+
+{
+  "id": "el_2027062604",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-26T22:35:00Z"
+},
+
+{
+  "id": "el_2027062605",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-26T23:00:00Z"
+},
+
+{
+  "id": "el_2027062606",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Erie SeaWolves",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "el_2027062701",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-06-27T17:00:00Z"
+},
+
+{
+  "id": "el_2027062702",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Erie SeaWolves",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-06-27T17:05:00Z"
+},
+
+{
+  "id": "el_2027062703",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Reading Fightin Phils",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-06-27T17:05:00Z"
+},
+
+{
+  "id": "el_2027062704",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-06-27T21:00:00Z"
+},
+
+{
+  "id": "el_2027062705",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-27T22:00:00Z"
+},
+
+{
+  "id": "el_2027062706",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-06-27T22:20:00Z"
+},
+
+{
+  "id": "el_2027062901",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-29T22:00:00Z"
+},
+
+{
+  "id": "el_2027062902",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-29T22:03:00Z"
+},
+
+{
+  "id": "el_2027062903",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-06-29T22:05:00Z"
+},
+
+{
+  "id": "el_2027062904",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Somerset Patriots",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-29T22:35:00Z"
+},
+
+{
+  "id": "el_2027062905",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-06-29T22:45:00Z"
+},
+
+{
+  "id": "el_2027062906",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-29T23:10:00Z"
+},
+
+{
+  "id": "el_2027063001",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-06-30T16:35:00Z"
+},
+
+{
+  "id": "el_2027063002",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-06-30T22:00:00Z"
+},
+
+{
+  "id": "el_2027063003",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-06-30T22:03:00Z"
+},
+
+{
+  "id": "el_2027063004",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Somerset Patriots",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-06-30T22:35:00Z"
+},
+
+{
+  "id": "el_2027063005",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-06-30T22:45:00Z"
+},
+
+{
+  "id": "el_2027063006",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-06-30T23:10:00Z"
+},
+  {
+  "id": "el_2027070101",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-01T22:03:00Z"
+},
+
+{
+  "id": "el_2027070102",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-01T22:05:00Z"
+},
+
+{
+  "id": "el_2027070103",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-01T22:30:00Z"
+},
+
+{
+  "id": "el_2027070104",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Somerset Patriots",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-01T22:35:00Z"
+},
+
+{
+  "id": "el_2027070105",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-01T22:45:00Z"
+},
+
+{
+  "id": "el_2027070106",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-01T23:10:00Z"
+},
+
+{
+  "id": "el_2027070201",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-02T22:03:00Z"
+},
+
+{
+  "id": "el_2027070202",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-02T22:30:00Z"
+},
+
+{
+  "id": "el_2027070203",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-02T22:35:00Z"
+},
+
+{
+  "id": "el_2027070204",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-02T22:45:00Z"
+},
+
+{
+  "id": "el_2027070205",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Somerset Patriots",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-02T23:05:00Z"
+},
+
+{
+  "id": "el_2027070206",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-02T23:10:00Z"
+},
+
+{
+  "id": "el_2027070301",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-03T22:00:00Z"
+},
+
+{
+  "id": "el_2027070302",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-03T22:03:00Z"
+},
+
+{
+  "id": "el_2027070303",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-03T22:10:00Z"
+},
+
+{
+  "id": "el_2027070304",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "el_2027070305",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Somerset Patriots",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "el_2027070306",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-03T22:45:00Z"
+},
+
+{
+  "id": "el_2027070401",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-04T22:03:00Z"
+},
+
+{
+  "id": "el_2027070402",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-04T22:05:00Z"
+},
+
+{
+  "id": "el_2027070403",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-04T22:10:00Z"
+},
+
+{
+  "id": "el_2027070404",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-04T22:10:00Z"
+},
+
+{
+  "id": "el_2027070405",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Somerset Patriots",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-04T22:35:00Z"
+},
+
+{
+  "id": "el_2027070406",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Harrisburg Senators",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-04T23:05:00Z"
+},
+
+{
+  "id": "el_2027070601",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-06T22:00:00Z"
+},
+
+{
+  "id": "el_2027070602",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-06T22:30:00Z"
+},
+
+{
+  "id": "el_2027070603",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-06T22:35:00Z"
+},
+
+{
+  "id": "el_2027070604",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Hartford Yard Goats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-06T22:35:00Z"
+},
+
+{
+  "id": "el_2027070605",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Erie SeaWolves",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-06T22:45:00Z"
+},
+
+{
+  "id": "el_2027070606",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Altoona Curve",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-06T23:00:00Z"
+},
+
+{
+  "id": "el_2027070701",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-07T16:07:00Z"
+},
+
+{
+  "id": "el_2027070702",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-07T22:30:00Z"
+},
+
+{
+  "id": "el_2027070703",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-07T22:35:00Z"
+},
+
+{
+  "id": "el_2027070704",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Hartford Yard Goats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-07T22:35:00Z"
+},
+
+{
+  "id": "el_2027070705",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Erie SeaWolves",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-07T22:45:00Z"
+},
+
+{
+  "id": "el_2027070706",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Altoona Curve",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-07T23:00:00Z"
+},
+
+{
+  "id": "el_2027070801",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-08T22:00:00Z"
+},
+
+{
+  "id": "el_2027070802",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-08T22:30:00Z"
+},
+
+{
+  "id": "el_2027070803",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-08T22:35:00Z"
+},
+
+{
+  "id": "el_2027070804",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Hartford Yard Goats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-08T22:35:00Z"
+},
+
+{
+  "id": "el_2027070805",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Erie SeaWolves",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-08T22:45:00Z"
+},
+
+{
+  "id": "el_2027070806",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Altoona Curve",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-08T23:00:00Z"
+},
+
+{
+  "id": "el_2027070901",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-09T22:00:00Z"
+},
+
+{
+  "id": "el_2027070902",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Hartford Yard Goats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-09T22:35:00Z"
+},
+
+{
+  "id": "el_2027070903",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Erie SeaWolves",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-09T22:45:00Z"
+},
+
+{
+  "id": "el_2027070904",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Altoona Curve",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-09T23:00:00Z"
+},
+
+{
+  "id": "el_2027070905",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-09T23:00:00Z"
+},
+
+{
+  "id": "el_2027070906",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-09T23:17:00Z"
+},
+
+{
+  "id": "el_2027071001",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-10T22:00:00Z"
+},
+
+{
+  "id": "el_2027071002",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-10T22:20:00Z"
+},
+
+{
+  "id": "el_2027071003",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Hartford Yard Goats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-10T22:35:00Z"
+},
+
+{
+  "id": "el_2027071004",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Altoona Curve",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-10T22:45:00Z"
+},
+
+{
+  "id": "el_2027071005",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Erie SeaWolves",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-10T22:45:00Z"
+},
+
+{
+  "id": "el_2027071006",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "el_2027071101",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-11T16:00:00Z"
+},
+
+{
+  "id": "el_2027071102",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Chesapeake Baysox",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-11T17:00:00Z"
+},
+
+{
+  "id": "el_2027071103",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-11T17:05:00Z"
+},
+
+{
+  "id": "el_2027071104",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Hartford Yard Goats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-11T17:05:00Z"
+},
+
+{
+  "id": "el_2027071105",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Altoona Curve",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-11T18:00:00Z"
+},
+
+{
+  "id": "el_2027071106",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Erie SeaWolves",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-11T18:15:00Z"
+},
+
+{
+  "id": "el_2027071601",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-16T22:03:00Z"
+},
+
+{
+  "id": "el_2027071602",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-16T22:30:00Z"
+},
+
+{
+  "id": "el_2027071603",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Akron RubberDucks",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-16T22:35:00Z"
+},
+
+{
+  "id": "el_2027071604",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-16T23:00:00Z"
+},
+
+{
+  "id": "el_2027071605",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "el_2027071606",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-16T23:10:00Z"
+},
+
+{
+  "id": "el_2027071701",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-17T22:03:00Z"
+},
+
+{
+  "id": "el_2027071702",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Akron RubberDucks",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-17T22:05:00Z"
+},
+
+{
+  "id": "el_2027071703",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-17T22:07:00Z"
+},
+
+{
+  "id": "el_2027071704",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-17T22:10:00Z"
+},
+
+{
+  "id": "el_2027071705",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-17T22:30:00Z"
+},
+
+{
+  "id": "el_2027071706",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-17T22:35:00Z"
+},
+
+{
+  "id": "el_2027071801",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-18T17:00:00Z"
+},
+
+{
+  "id": "el_2027071802",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-18T17:00:00Z"
+},
+
+{
+  "id": "el_2027071803",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-18T17:00:00Z"
+},
+
+{
+  "id": "el_2027071804",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-18T17:05:00Z"
+},
+
+{
+  "id": "el_2027071805",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Harrisburg Senators",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-18T20:10:00Z"
+},
+
+{
+  "id": "el_2027071806",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Akron RubberDucks",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-18T22:05:00Z"
+},
+
+{
+  "id": "el_2027072001",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Harrisburg Senators",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-20T15:10:00Z"
+},
+
+{
+  "id": "el_2027072002",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-20T16:00:00Z"
+},
+
+{
+  "id": "el_2027072003",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-20T16:07:00Z"
+},
+
+{
+  "id": "el_2027072004",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-20T22:00:00Z"
+},
+
+{
+  "id": "el_2027072005",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-20T22:05:00Z"
+},
+
+{
+  "id": "el_2027072006",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-20T22:07:00Z"
+},
+
+{
+  "id": "el_2027072101",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-21T16:07:00Z"
+},
+
+{
+  "id": "el_2027072102",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-21T16:35:00Z"
+},
+
+{
+  "id": "el_2027072103",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-21T17:00:00Z"
+},
+
+{
+  "id": "el_2027072104",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-21T22:35:00Z"
+},
+
+{
+  "id": "el_2027072105",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Harrisburg Senators",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-21T22:45:00Z"
+},
+
+{
+  "id": "el_2027072106",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-21T23:00:00Z"
+},
+
+{
+  "id": "el_2027072201",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-22T22:00:00Z"
+},
+
+{
+  "id": "el_2027072202",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-22T22:05:00Z"
+},
+
+{
+  "id": "el_2027072203",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-22T22:07:00Z"
+},
+
+{
+  "id": "el_2027072204",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-22T22:35:00Z"
+},
+
+{
+  "id": "el_2027072205",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Harrisburg Senators",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-22T22:45:00Z"
+},
+
+{
+  "id": "el_2027072206",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-22T23:00:00Z"
+},
+
+{
+  "id": "el_2027072301",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-23T22:00:00Z"
+},
+
+{
+  "id": "el_2027072302",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-23T22:35:00Z"
+},
+
+{
+  "id": "el_2027072303",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Harrisburg Senators",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-23T22:45:00Z"
+},
+
+{
+  "id": "el_2027072304",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-23T23:00:00Z"
+},
+
+{
+  "id": "el_2027072305",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-23T23:00:00Z"
+},
+
+{
+  "id": "el_2027072306",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-23T23:17:00Z"
+},
+
+{
+  "id": "el_2027072401",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-24T22:00:00Z"
+},
+
+{
+  "id": "el_2027072402",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-24T22:05:00Z"
+},
+
+{
+  "id": "el_2027072403",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-24T22:07:00Z"
+},
+
+{
+  "id": "el_2027072404",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-24T22:45:00Z"
+},
+
+{
+  "id": "el_2027072405",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Harrisburg Senators",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-24T22:45:00Z"
+},
+
+{
+  "id": "el_2027072406",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-24T23:05:00Z"
+},
+
+{
+  "id": "el_2027072501",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-07-25T17:00:00Z"
+},
+
+{
+  "id": "el_2027072502",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Somerset Patriots",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-07-25T17:00:00Z"
+},
+
+{
+  "id": "el_2027072503",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-07-25T17:05:00Z"
+},
+
+{
+  "id": "el_2027072504",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Chesapeake Baysox",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-07-25T17:35:00Z"
+},
+
+{
+  "id": "el_2027072505",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Hartford Yard Goats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-07-25T21:00:00Z"
+},
+
+{
+  "id": "el_2027072506",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Harrisburg Senators",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-07-25T21:15:00Z"
+},
+
+{
+  "id": "el_2027072701",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Reading Fightin Phils",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-27T16:00:00Z"
+},
+
+{
+  "id": "el_2027072702",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-27T22:03:00Z"
+},
+
+{
+  "id": "el_2027072703",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-27T22:30:00Z"
+},
+
+{
+  "id": "el_2027072704",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Akron RubberDucks",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-27T22:35:00Z"
+},
+
+{
+  "id": "el_2027072705",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-27T22:35:00Z"
+},
+
+{
+  "id": "el_2027072706",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-27T23:10:00Z"
+},
+
+{
+  "id": "el_2027072801",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-28T16:00:00Z"
+},
+
+{
+  "id": "el_2027072802",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Akron RubberDucks",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-28T16:05:00Z"
+},
+
+{
+  "id": "el_2027072803",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-28T16:07:00Z"
+},
+
+{
+  "id": "el_2027072804",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-28T22:00:00Z"
+},
+
+{
+  "id": "el_2027072805",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Reading Fightin Phils",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-28T22:30:00Z"
+},
+
+{
+  "id": "el_2027072806",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-28T23:10:00Z"
+},
+
+{
+  "id": "el_2027072901",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-29T16:00:00Z"
+},
+
+{
+  "id": "el_2027072902",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-29T22:03:00Z"
+},
+
+{
+  "id": "el_2027072903",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Reading Fightin Phils",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-29T22:30:00Z"
+},
+
+{
+  "id": "el_2027072904",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Akron RubberDucks",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-29T22:35:00Z"
+},
+
+{
+  "id": "el_2027072905",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-29T22:35:00Z"
+},
+
+{
+  "id": "el_2027072906",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-29T23:10:00Z"
+},
+
+{
+  "id": "el_2027073001",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-30T22:00:00Z"
+},
+
+{
+  "id": "el_2027073002",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-30T22:03:00Z"
+},
+
+{
+  "id": "el_2027073003",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Akron RubberDucks",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-30T22:35:00Z"
+},
+
+{
+  "id": "el_2027073004",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Reading Fightin Phils",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-30T23:00:00Z"
+},
+
+{
+  "id": "el_2027073005",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "el_2027073006",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-30T23:10:00Z"
+},
+
+{
+  "id": "el_2027073101",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Reading Fightin Phils",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-07-31T22:00:00Z"
+},
+
+{
+  "id": "el_2027073102",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-07-31T22:03:00Z"
+},
+
+{
+  "id": "el_2027073103",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-07-31T22:10:00Z"
+},
+
+{
+  "id": "el_2027073104",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-07-31T22:30:00Z"
+},
+
+{
+  "id": "el_2027073105",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Akron RubberDucks",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-07-31T22:35:00Z"
+},
+
+{
+  "id": "el_2027073106",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-07-31T22:35:00Z"
+},
+ {
+  "id": "el_2027080101",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-01T17:00:00Z"
+},
+
+{
+  "id": "el_2027080102",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-01T17:05:00Z"
+},
+
+{
+  "id": "el_2027080103",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-01T20:10:00Z"
+},
+
+{
+  "id": "el_2027080104",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Reading Fightin Phils",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-01T21:00:00Z"
+},
+
+{
+  "id": "el_2027080105",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Akron RubberDucks",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-01T21:05:00Z"
+},
+
+{
+  "id": "el_2027080106",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-01T22:00:00Z"
+},
+
+{
+  "id": "el_2027080301",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Chesapeake Baysox",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-03T16:07:00Z"
+},
+
+{
+  "id": "el_2027080302",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-03T22:00:00Z"
+},
+
+{
+  "id": "el_2027080303",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Harrisburg Senators",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-03T22:05:00Z"
+},
+
+{
+  "id": "el_2027080304",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-03T22:07:00Z"
+},
+
+{
+  "id": "el_2027080305",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Altoona Curve",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-03T22:45:00Z"
+},
+
+{
+  "id": "el_2027080306",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-03T23:00:00Z"
+},
+
+{
+  "id": "el_2027080401",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Harrisburg Senators",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-04T16:35:00Z"
+},
+
+{
+  "id": "el_2027080402",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-04T22:00:00Z"
+},
+
+{
+  "id": "el_2027080403",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-04T22:07:00Z"
+},
+
+{
+  "id": "el_2027080404",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Chesapeake Baysox",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-04T22:35:00Z"
+},
+
+{
+  "id": "el_2027080405",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Altoona Curve",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-04T22:45:00Z"
+},
+
+{
+  "id": "el_2027080406",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-04T23:00:00Z"
+},
+
+{
+  "id": "el_2027080501",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-05T22:00:00Z"
+},
+
+{
+  "id": "el_2027080502",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Harrisburg Senators",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-05T22:05:00Z"
+},
+
+{
+  "id": "el_2027080503",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-05T22:07:00Z"
+},
+
+{
+  "id": "el_2027080504",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Chesapeake Baysox",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-05T22:35:00Z"
+},
+
+{
+  "id": "el_2027080505",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Altoona Curve",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-05T22:45:00Z"
+},
+
+{
+  "id": "el_2027080506",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-05T23:00:00Z"
+},
+
+{
+  "id": "el_2027080601",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-06T22:00:00Z"
+},
+
+{
+  "id": "el_2027080602",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Harrisburg Senators",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-06T22:05:00Z"
+},
+
+{
+  "id": "el_2027080603",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Altoona Curve",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-06T22:45:00Z"
+},
+
+{
+  "id": "el_2027080604",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "el_2027080605",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "el_2027080606",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Chesapeake Baysox",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-06T23:17:00Z"
+},
+
+{
+  "id": "el_2027080701",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-07T22:00:00Z"
+},
+
+{
+  "id": "el_2027080702",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Harrisburg Senators",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-07T22:05:00Z"
+},
+
+{
+  "id": "el_2027080703",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-07T22:07:00Z"
+},
+
+{
+  "id": "el_2027080704",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-07T22:45:00Z"
+},
+
+{
+  "id": "el_2027080705",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Altoona Curve",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-07T22:45:00Z"
+},
+
+{
+  "id": "el_2027080706",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Chesapeake Baysox",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "el_2027080801",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-08T17:00:00Z"
+},
+
+{
+  "id": "el_2027080802",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-08T17:00:00Z"
+},
+
+{
+  "id": "el_2027080803",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Chesapeake Baysox",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-08T17:05:00Z"
+},
+
+{
+  "id": "el_2027080804",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Harrisburg Senators",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-08T17:35:00Z"
+},
+
+{
+  "id": "el_2027080805",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-08T21:00:00Z"
+},
+
+{
+  "id": "el_2027080806",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Altoona Curve",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-08T21:15:00Z"
+},
+
+{
+  "id": "el_2027081001",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-10T16:05:00Z"
+},
+
+{
+  "id": "el_2027081002",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Akron RubberDucks",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-10T22:00:00Z"
+},
+
+{
+  "id": "el_2027081003",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-10T22:03:00Z"
+},
+
+{
+  "id": "el_2027081004",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-10T22:30:00Z"
+},
+
+{
+  "id": "el_2027081005",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Erie SeaWolves",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-10T22:35:00Z"
+},
+
+{
+  "id": "el_2027081006",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-10T23:10:00Z"
+},
+
+{
+  "id": "el_2027081101",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Akron RubberDucks",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-11T22:00:00Z"
+},
+
+{
+  "id": "el_2027081102",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-11T22:03:00Z"
+},
+
+{
+  "id": "el_2027081103",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-11T22:30:00Z"
+},
+
+{
+  "id": "el_2027081104",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Erie SeaWolves",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "el_2027081105",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "el_2027081106",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-11T23:10:00Z"
+},
+
+{
+  "id": "el_2027081201",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-12T16:00:00Z"
+},
+
+{
+  "id": "el_2027081202",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Akron RubberDucks",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-12T22:00:00Z"
+},
+
+{
+  "id": "el_2027081203",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-12T22:30:00Z"
+},
+
+{
+  "id": "el_2027081204",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Erie SeaWolves",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "el_2027081205",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "el_2027081206",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-12T23:10:00Z"
+},
+
+{
+  "id": "el_2027081301",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Akron RubberDucks",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-13T22:00:00Z"
+},
+
+{
+  "id": "el_2027081302",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-13T22:03:00Z"
+},
+
+{
+  "id": "el_2027081303",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-13T22:35:00Z"
+},
+
+{
+  "id": "el_2027081304",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-13T23:00:00Z"
+},
+
+{
+  "id": "el_2027081305",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Erie SeaWolves",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "el_2027081306",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-13T23:10:00Z"
+},
+
+{
+  "id": "el_2027081401",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Akron RubberDucks",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-14T22:00:00Z"
+},
+
+{
+  "id": "el_2027081402",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-14T22:00:00Z"
+},
+
+{
+  "id": "el_2027081403",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-14T22:03:00Z"
+},
+
+{
+  "id": "el_2027081404",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-14T22:10:00Z"
+},
+
+{
+  "id": "el_2027081405",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Erie SeaWolves",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-14T22:35:00Z"
+},
+
+{
+  "id": "el_2027081406",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-14T22:35:00Z"
+},
+
+{
+  "id": "el_2027081501",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-15T17:00:00Z"
+},
+
+{
+  "id": "el_2027081502",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Erie SeaWolves",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-15T17:05:00Z"
+},
+
+{
+  "id": "el_2027081503",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-15T20:10:00Z"
+},
+
+{
+  "id": "el_2027081504",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-15T21:00:00Z"
+},
+
+{
+  "id": "el_2027081505",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Portland Sea Dogs",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-15T21:05:00Z"
+},
+
+{
+  "id": "el_2027081506",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Akron RubberDucks",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-15T22:00:00Z"
+},
+
+{
+  "id": "el_2027081701",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Somerset Patriots",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-17T15:00:00Z"
+},
+
+{
+  "id": "el_2027081702",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-17T22:03:00Z"
+},
+
+{
+  "id": "el_2027081703",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-17T22:05:00Z"
+},
+
+{
+  "id": "el_2027081704",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-17T22:07:00Z"
+},
+
+{
+  "id": "el_2027081705",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-17T22:35:00Z"
+},
+
+{
+  "id": "el_2027081706",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Harrisburg Senators",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-17T22:35:00Z"
+},
+
+{
+  "id": "el_2027081801",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-18T22:03:00Z"
+},
+
+{
+  "id": "el_2027081802",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-18T22:05:00Z"
+},
+
+{
+  "id": "el_2027081803",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-18T22:07:00Z"
+},
+
+{
+  "id": "el_2027081804",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-18T22:35:00Z"
+},
+
+{
+  "id": "el_2027081805",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Harrisburg Senators",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-18T22:35:00Z"
+},
+
+{
+  "id": "el_2027081806",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Somerset Patriots",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-18T23:00:00Z"
+},
+
+{
+  "id": "el_2027081901",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-19T22:03:00Z"
+},
+
+{
+  "id": "el_2027081902",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-19T22:05:00Z"
+},
+
+{
+  "id": "el_2027081903",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-19T22:07:00Z"
+},
+
+{
+  "id": "el_2027081904",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-19T22:35:00Z"
+},
+
+{
+  "id": "el_2027081905",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Harrisburg Senators",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-19T22:35:00Z"
+},
+
+{
+  "id": "el_2027081906",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Somerset Patriots",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-19T23:00:00Z"
+},
+
+{
+  "id": "el_2027082001",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-20T22:03:00Z"
+},
+
+{
+  "id": "el_2027082002",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-20T22:05:00Z"
+},
+
+{
+  "id": "el_2027082003",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Somerset Patriots",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "el_2027082004",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "el_2027082005",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-20T23:05:00Z"
+},
+
+{
+  "id": "el_2027082006",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Harrisburg Senators",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-20T23:17:00Z"
+},
+
+{
+  "id": "el_2027082101",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-21T22:03:00Z"
+},
+
+{
+  "id": "el_2027082102",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-21T22:05:00Z"
+},
+
+{
+  "id": "el_2027082103",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-21T22:07:00Z"
+},
+
+{
+  "id": "el_2027082104",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-21T22:35:00Z"
+},
+
+{
+  "id": "el_2027082105",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Harrisburg Senators",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-21T22:35:00Z"
+},
+
+{
+  "id": "el_2027082106",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Somerset Patriots",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-21T22:45:00Z"
+},
+
+{
+  "id": "el_2027082201",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-22T17:00:00Z"
+},
+
+{
+  "id": "el_2027082202",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-22T17:00:00Z"
+},
+
+{
+  "id": "el_2027082203",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-22T17:05:00Z"
+},
+
+{
+  "id": "el_2027082204",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Harrisburg Senators",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-22T17:05:00Z"
+},
+
+{
+  "id": "el_2027082205",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Altoona Curve",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-22T17:35:00Z"
+},
+
+{
+  "id": "el_2027082206",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Somerset Patriots",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-22T18:00:00Z"
+},
+
+{
+  "id": "el_2027082401",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-24T22:00:00Z"
+},
+
+{
+  "id": "el_2027082402",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-24T22:00:00Z"
+},
+
+{
+  "id": "el_2027082403",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Erie SeaWolves",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-24T22:30:00Z"
+},
+
+{
+  "id": "el_2027082404",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-24T22:35:00Z"
+},
+
+{
+  "id": "el_2027082405",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-24T22:45:00Z"
+},
+
+{
+  "id": "el_2027082406",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-24T23:10:00Z"
+},
+
+{
+  "id": "el_2027082501",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-25T22:00:00Z"
+},
+
+{
+  "id": "el_2027082502",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-25T22:00:00Z"
+},
+
+{
+  "id": "el_2027082503",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Erie SeaWolves",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-25T22:30:00Z"
+},
+
+{
+  "id": "el_2027082504",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "el_2027082505",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-25T22:45:00Z"
+},
+
+{
+  "id": "el_2027082506",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-25T23:10:00Z"
+},
+
+{
+  "id": "el_2027082601",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-26T22:00:00Z"
+},
+
+{
+  "id": "el_2027082602",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-26T22:00:00Z"
+},
+
+{
+  "id": "el_2027082603",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Erie SeaWolves",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-26T22:30:00Z"
+},
+
+{
+  "id": "el_2027082604",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-26T22:35:00Z"
+},
+
+{
+  "id": "el_2027082605",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-26T22:45:00Z"
+},
+
+{
+  "id": "el_2027082606",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-26T23:10:00Z"
+},
+
+{
+  "id": "el_2027082701",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-27T22:00:00Z"
+},
+
+{
+  "id": "el_2027082702",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-27T22:00:00Z"
+},
+
+{
+  "id": "el_2027082703",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-27T22:35:00Z"
+},
+
+{
+  "id": "el_2027082704",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-27T22:45:00Z"
+},
+
+{
+  "id": "el_2027082705",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Erie SeaWolves",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-27T23:00:00Z"
+},
+
+{
+  "id": "el_2027082706",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-27T23:10:00Z"
+},
+
+{
+  "id": "el_2027082801",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-28T22:00:00Z"
+},
+
+{
+  "id": "el_2027082802",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-28T22:00:00Z"
+},
+
+{
+  "id": "el_2027082803",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Erie SeaWolves",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-28T22:00:00Z"
+},
+
+{
+  "id": "el_2027082804",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-28T22:05:00Z"
+},
+
+{
+  "id": "el_2027082805",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-28T22:10:00Z"
+},
+
+{
+  "id": "el_2027082806",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-28T22:45:00Z"
+},
+
+{
+  "id": "el_2027082901",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Chesapeake Baysox",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-08-29T17:00:00Z"
+},
+
+{
+  "id": "el_2027082902",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Reading Fightin Phils",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-08-29T17:00:00Z"
+},
+
+{
+  "id": "el_2027082903",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Erie SeaWolves",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-08-29T17:00:00Z"
+},
+
+{
+  "id": "el_2027082904",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-08-29T17:05:00Z"
+},
+
+{
+  "id": "el_2027082905",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-08-29T17:10:00Z"
+},
+
+{
+  "id": "el_2027082906",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Akron RubberDucks",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-08-29T21:15:00Z"
+},
+
+{
+  "id": "el_2027083101",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-08-31T22:03:00Z"
+},
+
+{
+  "id": "el_2027083102",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-08-31T22:05:00Z"
+},
+
+{
+  "id": "el_2027083103",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-08-31T22:07:00Z"
+},
+
+{
+  "id": "el_2027083104",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-08-31T22:35:00Z"
+},
+
+{
+  "id": "el_2027083105",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-08-31T22:35:00Z"
+},
+
+{
+  "id": "el_2027083106",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-08-31T22:45:00Z"
+},
+  {
+  "id": "el_2027090101",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-01T22:03:00Z"
+},
+
+{
+  "id": "el_2027090102",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-01T22:05:00Z"
+},
+
+{
+  "id": "el_2027090103",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-01T22:07:00Z"
+},
+
+{
+  "id": "el_2027090104",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-01T22:35:00Z"
+},
+
+{
+  "id": "el_2027090105",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-01T22:35:00Z"
+},
+
+{
+  "id": "el_2027090106",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-01T22:45:00Z"
+},
+
+{
+  "id": "el_2027090201",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-02T22:03:00Z"
+},
+
+{
+  "id": "el_2027090202",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-02T22:05:00Z"
+},
+
+{
+  "id": "el_2027090203",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-02T22:07:00Z"
+},
+
+{
+  "id": "el_2027090204",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-02T22:35:00Z"
+},
+
+{
+  "id": "el_2027090205",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-02T22:35:00Z"
+},
+
+{
+  "id": "el_2027090206",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-02T22:45:00Z"
+},
+
+{
+  "id": "el_2027090301",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-03T22:03:00Z"
+},
+
+{
+  "id": "el_2027090302",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-03T22:05:00Z"
+},
+
+{
+  "id": "el_2027090303",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-03T22:45:00Z"
+},
+
+{
+  "id": "el_2027090304",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "el_2027090305",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-03T23:05:00Z"
+},
+
+{
+  "id": "el_2027090306",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-03T23:17:00Z"
+},
+
+{
+  "id": "el_2027090401",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-04T22:03:00Z"
+},
+
+{
+  "id": "el_2027090402",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-04T22:05:00Z"
+},
+
+{
+  "id": "el_2027090403",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-04T22:07:00Z"
+},
+
+{
+  "id": "el_2027090404",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-04T22:35:00Z"
+},
+
+{
+  "id": "el_2027090405",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-04T22:35:00Z"
+},
+
+{
+  "id": "el_2027090406",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-04T22:45:00Z"
+},
+
+{
+  "id": "el_2027090501",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-05T17:00:00Z"
+},
+
+{
+  "id": "el_2027090502",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-05T17:00:00Z"
+},
+
+{
+  "id": "el_2027090503",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-05T17:05:00Z"
+},
+
+{
+  "id": "el_2027090504",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-05T17:35:00Z"
+},
+
+{
+  "id": "el_2027090505",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-05T21:15:00Z"
+},
+
+{
+  "id": "el_2027090506",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-05T22:35:00Z"
+},
+
+{
+  "id": "el_2027090701",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-07T22:00:00Z"
+},
+
+{
+  "id": "el_2027090702",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-07T22:00:00Z"
+},
+
+{
+  "id": "el_2027090703",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-07T22:30:00Z"
+},
+
+{
+  "id": "el_2027090704",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-07T22:30:00Z"
+},
+
+{
+  "id": "el_2027090705",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-07T22:35:00Z"
+},
+
+{
+  "id": "el_2027090706",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-07T22:45:00Z"
+},
+
+{
+  "id": "el_2027090801",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-08T22:00:00Z"
+},
+
+{
+  "id": "el_2027090802",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-08T22:00:00Z"
+},
+
+{
+  "id": "el_2027090803",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-08T22:30:00Z"
+},
+
+{
+  "id": "el_2027090804",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-08T22:30:00Z"
+},
+
+{
+  "id": "el_2027090805",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-08T22:35:00Z"
+},
+
+{
+  "id": "el_2027090806",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-08T22:45:00Z"
+},
+
+{
+  "id": "el_2027090901",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-09T22:00:00Z"
+},
+
+{
+  "id": "el_2027090902",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-09T22:00:00Z"
+},
+
+{
+  "id": "el_2027090903",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-09T22:30:00Z"
+},
+
+{
+  "id": "el_2027090904",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-09T22:30:00Z"
+},
+
+{
+  "id": "el_2027090905",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-09T22:35:00Z"
+},
+
+{
+  "id": "el_2027090906",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-09T22:45:00Z"
+},
+
+{
+  "id": "el_2027091001",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-10T22:00:00Z"
+},
+
+{
+  "id": "el_2027091002",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-10T22:00:00Z"
+},
+
+{
+  "id": "el_2027091003",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-10T22:35:00Z"
+},
+
+{
+  "id": "el_2027091004",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-10T22:45:00Z"
+},
+
+{
+  "id": "el_2027091005",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-10T23:00:00Z"
+},
+
+{
+  "id": "el_2027091006",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-10T23:10:00Z"
+},
+
+{
+  "id": "el_2027091101",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-11T20:00:00Z"
+},
+
+{
+  "id": "el_2027091102",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-11T22:00:00Z"
+},
+
+{
+  "id": "el_2027091103",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-11T22:00:00Z"
+},
+
+{
+  "id": "el_2027091104",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-11T22:05:00Z"
+},
+
+{
+  "id": "el_2027091105",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-11T22:10:00Z"
+},
+
+{
+  "id": "el_2027091106",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-11T22:45:00Z"
+},
+
+{
+  "id": "el_2027091201",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-12T17:00:00Z"
+},
+
+{
+  "id": "el_2027091202",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-12T17:00:00Z"
+},
+
+{
+  "id": "el_2027091203",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-12T17:00:00Z"
+},
+
+{
+  "id": "el_2027091204",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-12T17:05:00Z"
+},
+
+{
+  "id": "el_2027091205",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-12T17:10:00Z"
+},
+
+{
+  "id": "el_2027091206",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-12T18:15:00Z"
+},
+
+https://statsapi.mlb.com/api/v1/schedule?sportId=12&startDate=2027-09-01&endDate=2027-09-30
+{
+  "id": "el_2027090101",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-01T22:03:00Z"
+},
+
+{
+  "id": "el_2027090102",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-01T22:05:00Z"
+},
+
+{
+  "id": "el_2027090103",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-01T22:07:00Z"
+},
+
+{
+  "id": "el_2027090104",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-01T22:35:00Z"
+},
+
+{
+  "id": "el_2027090105",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-01T22:35:00Z"
+},
+
+{
+  "id": "el_2027090106",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-01T22:45:00Z"
+},
+
+{
+  "id": "el_2027090201",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-02T22:03:00Z"
+},
+
+{
+  "id": "el_2027090202",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-02T22:05:00Z"
+},
+
+{
+  "id": "el_2027090203",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-02T22:07:00Z"
+},
+
+{
+  "id": "el_2027090204",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-02T22:35:00Z"
+},
+
+{
+  "id": "el_2027090205",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-02T22:35:00Z"
+},
+
+{
+  "id": "el_2027090206",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-02T22:45:00Z"
+},
+
+{
+  "id": "el_2027090301",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-03T22:03:00Z"
+},
+
+{
+  "id": "el_2027090302",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-03T22:05:00Z"
+},
+
+{
+  "id": "el_2027090303",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-03T22:45:00Z"
+},
+
+{
+  "id": "el_2027090304",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "el_2027090305",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-03T23:05:00Z"
+},
+
+{
+  "id": "el_2027090306",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-03T23:17:00Z"
+},
+
+{
+  "id": "el_2027090401",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-04T22:03:00Z"
+},
+
+{
+  "id": "el_2027090402",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-04T22:05:00Z"
+},
+
+{
+  "id": "el_2027090403",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-04T22:07:00Z"
+},
+
+{
+  "id": "el_2027090404",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-04T22:35:00Z"
+},
+
+{
+  "id": "el_2027090405",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-04T22:35:00Z"
+},
+
+{
+  "id": "el_2027090406",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-04T22:45:00Z"
+},
+
+{
+  "id": "el_2027090501",
+  "league": "EL",
+  "team": "New Hampshire Fisher Cats",
+  "opponent": "Portland Sea Dogs",
+  "arena": "Delta Dental Stadium",
+  "city": "Manchester, New Hampshire",
+  "date": "2027-09-05T17:00:00Z"
+},
+
+{
+  "id": "el_2027090502",
+  "league": "EL",
+  "team": "Binghamton Rumble Ponies",
+  "opponent": "Somerset Patriots",
+  "arena": "Mirabito Stadium",
+  "city": "Binghamton, New York",
+  "date": "2027-09-05T17:00:00Z"
+},
+
+{
+  "id": "el_2027090503",
+  "league": "EL",
+  "team": "Chesapeake Baysox",
+  "opponent": "Hartford Yard Goats",
+  "arena": "Prince George's Stadium",
+  "city": "Bowie, Maryland",
+  "date": "2027-09-05T17:05:00Z"
+},
+
+{
+  "id": "el_2027090504",
+  "league": "EL",
+  "team": "Erie SeaWolves",
+  "opponent": "Richmond Flying Squirrels",
+  "arena": "UPMC Park",
+  "city": "Erie, Pennsylvania",
+  "date": "2027-09-05T17:35:00Z"
+},
+
+{
+  "id": "el_2027090505",
+  "league": "EL",
+  "team": "Reading Fightin Phils",
+  "opponent": "Harrisburg Senators",
+  "arena": "FirstEnergy Stadium",
+  "city": "Reading, Pennsylvania",
+  "date": "2027-09-05T21:15:00Z"
+},
+
+{
+  "id": "el_2027090506",
+  "league": "EL",
+  "team": "Akron RubberDucks",
+  "opponent": "Altoona Curve",
+  "arena": "7 17 Credit Union Park",
+  "city": "Akron, Ohio",
+  "date": "2027-09-05T22:35:00Z"
+},
+
+{
+  "id": "el_2027090701",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-07T22:00:00Z"
+},
+
+{
+  "id": "el_2027090702",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-07T22:00:00Z"
+},
+
+{
+  "id": "el_2027090703",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-07T22:30:00Z"
+},
+
+{
+  "id": "el_2027090704",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-07T22:30:00Z"
+},
+
+{
+  "id": "el_2027090705",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-07T22:35:00Z"
+},
+
+{
+  "id": "el_2027090706",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-07T22:45:00Z"
+},
+
+{
+  "id": "el_2027090801",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-08T22:00:00Z"
+},
+
+{
+  "id": "el_2027090802",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-08T22:00:00Z"
+},
+
+{
+  "id": "el_2027090803",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-08T22:30:00Z"
+},
+
+{
+  "id": "el_2027090804",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-08T22:30:00Z"
+},
+
+{
+  "id": "el_2027090805",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-08T22:35:00Z"
+},
+
+{
+  "id": "el_2027090806",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-08T22:45:00Z"
+},
+
+{
+  "id": "el_2027090901",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-09T22:00:00Z"
+},
+
+{
+  "id": "el_2027090902",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-09T22:00:00Z"
+},
+
+{
+  "id": "el_2027090903",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-09T22:30:00Z"
+},
+
+{
+  "id": "el_2027090904",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-09T22:30:00Z"
+},
+
+{
+  "id": "el_2027090905",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-09T22:35:00Z"
+},
+
+{
+  "id": "el_2027090906",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-09T22:45:00Z"
+},
+
+{
+  "id": "el_2027091001",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-10T22:00:00Z"
+},
+
+{
+  "id": "el_2027091002",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-10T22:00:00Z"
+},
+
+{
+  "id": "el_2027091003",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-10T22:35:00Z"
+},
+
+{
+  "id": "el_2027091004",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-10T22:45:00Z"
+},
+
+{
+  "id": "el_2027091005",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-10T23:00:00Z"
+},
+
+{
+  "id": "el_2027091006",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-10T23:10:00Z"
+},
+
+{
+  "id": "el_2027091101",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-11T20:00:00Z"
+},
+
+{
+  "id": "el_2027091102",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-11T22:00:00Z"
+},
+
+{
+  "id": "el_2027091103",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-11T22:00:00Z"
+},
+
+{
+  "id": "el_2027091104",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-11T22:05:00Z"
+},
+
+{
+  "id": "el_2027091105",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-11T22:10:00Z"
+},
+
+{
+  "id": "el_2027091106",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-11T22:45:00Z"
+},
+
+{
+  "id": "el_2027091201",
+  "league": "EL",
+  "team": "Altoona Curve",
+  "opponent": "Erie SeaWolves",
+  "arena": "Peoples Natural Gas Field",
+  "city": "Altoona, Pennsylvania",
+  "date": "2027-09-12T17:00:00Z"
+},
+
+{
+  "id": "el_2027091202",
+  "league": "EL",
+  "team": "Portland Sea Dogs",
+  "opponent": "Binghamton Rumble Ponies",
+  "arena": "Delta Dental Park at Hadlock Field",
+  "city": "Portland, Maine",
+  "date": "2027-09-12T17:00:00Z"
+},
+
+{
+  "id": "el_2027091203",
+  "league": "EL",
+  "team": "Harrisburg Senators",
+  "opponent": "Akron RubberDucks",
+  "arena": "FNB Field",
+  "city": "Harrisburg, Pennsylvania",
+  "date": "2027-09-12T17:00:00Z"
+},
+
+{
+  "id": "el_2027091204",
+  "league": "EL",
+  "team": "Somerset Patriots",
+  "opponent": "Chesapeake Baysox",
+  "arena": "TD Bank Ballpark",
+  "city": "Bridgewater Township, New Jersey",
+  "date": "2027-09-12T17:05:00Z"
+},
+
+{
+  "id": "el_2027091205",
+  "league": "EL",
+  "team": "Hartford Yard Goats",
+  "opponent": "New Hampshire Fisher Cats",
+  "arena": "Dunkin' Park",
+  "city": "Hartford, Connecticut",
+  "date": "2027-09-12T17:10:00Z"
+},
+
+{
+  "id": "el_2027091206",
+  "league": "EL",
+  "team": "Richmond Flying Squirrels",
+  "opponent": "Reading Fightin Phils",
+  "arena": "CarMax Park",
+  "city": "Richmond, Virginia",
+  "date": "2027-09-12T18:15:00Z"
 }
 ]
