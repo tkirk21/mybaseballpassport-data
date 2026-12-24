@@ -397,5 +397,5672 @@
   "arena": "Regency Furniture Stadium",
   "city": "Waldorf, Maryland",
   "date": "2027-04-30T22:35:00Z"
-}
+},
+  {
+  "id": "alpb_2027050101",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-01T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027050102",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-01T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050103",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lexington Legends",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-01T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050104",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-01T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050105",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-01T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027050206",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-02T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027050207",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-02T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050208",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lexington Legends",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-02T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050209",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-02T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050210",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-02T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027050311",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-03T16:34:00Z"
+},
+
+{
+  "id": "alpb_2027050312",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-03T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027050313",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-03T17:05:00Z"
+},
+
+{
+  "id": "alpb_2027050314",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-03T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027050315",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lexington Legends",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-03T17:35:00Z"
+},
+
+{
+  "id": "alpb_2027050516",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-05T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027050517",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-05T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027050518",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-05T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027050519",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "York Revolution",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-05T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050520",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Lancaster Stormers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-05T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027050621",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-06T14:30:00Z"
+},
+
+{
+  "id": "alpb_2027050622",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Lancaster Stormers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-06T14:30:00Z"
+},
+
+{
+  "id": "alpb_2027050623",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-06T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027050624",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "York Revolution",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-06T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050725",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-07T14:30:00Z"
+},
+
+{
+  "id": "alpb_2027050726",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-07T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027050727",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "York Revolution",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-07T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050728",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Lancaster Stormers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-07T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027050729",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-07T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027050830",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-08T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027050831",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "York Revolution",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-08T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050832",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-08T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027050833",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Lancaster Stormers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-08T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027050834",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-08T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027050935",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027050936",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-09T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027050937",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "York Revolution",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-09T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027050938",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-09T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027050939",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Lancaster Stormers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-09T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027051040",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-10T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027051041",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-10T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027051042",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-10T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027051043",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Lancaster Stormers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-10T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027051044",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "York Revolution",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-10T19:36:00Z"
+},
+
+{
+  "id": "alpb_2027051245",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-12T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027051246",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051247",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051248",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051249",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "High Point Rockers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-12T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027051350",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-13T14:35:00Z"
+},
+
+{
+  "id": "alpb_2027051351",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-13T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027051352",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-13T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051353",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-13T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051354",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "High Point Rockers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-13T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027051455",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051456",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051457",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051558",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-15T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027051559",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-15T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051560",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-15T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051561",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-15T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051562",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "High Point Rockers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-15T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027051663",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-16T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027051664",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-16T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051665",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-16T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051666",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-16T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051667",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "High Point Rockers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-16T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027051768",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-17T16:34:00Z"
+},
+
+{
+  "id": "alpb_2027051769",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-17T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027051770",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-17T17:05:00Z"
+},
+
+{
+  "id": "alpb_2027051771",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "High Point Rockers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-17T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027051772",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-17T17:35:00Z"
+},
+
+{
+  "id": "alpb_2027051973",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-19T14:30:00Z"
+},
+
+{
+  "id": "alpb_2027051974",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-19T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027051975",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "York Revolution",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-19T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027051976",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Long Island Ducks",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-19T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027051977",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-19T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027052078",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-20T14:30:00Z"
+},
+
+{
+  "id": "alpb_2027052079",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Long Island Ducks",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-20T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027052080",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-20T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027052181",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "York Revolution",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-21T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027052182",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-21T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027052183",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Long Island Ducks",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-21T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027052184",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-21T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027052285",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "York Revolution",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-22T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027052286",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-22T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027052287",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Long Island Ducks",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-22T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027052288",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-22T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027052289",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-22T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027052390",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-23T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027052391",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "York Revolution",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-23T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027052392",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-23T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027052393",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Long Island Ducks",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-23T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027052394",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-23T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027052495",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-24T16:34:00Z"
+},
+
+{
+  "id": "alpb_2027052496",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-24T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027052497",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "York Revolution",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-05-24T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027052498",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-24T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027052499",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Long Island Ducks",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-05-24T19:36:00Z"
+},
+
+{
+  "id": "alpb_20270526100",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-26T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270526101",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270526102",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270526103",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270526104",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-26T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270527105",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-27T14:30:00Z"
+},
+
+{
+  "id": "alpb_20270527106",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-27T14:35:00Z"
+},
+
+{
+  "id": "alpb_20270527107",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-27T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270527108",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-27T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270527109",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-27T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270528110",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-05-28T14:30:00Z"
+},
+
+{
+  "id": "alpb_20270528111",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-05-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270528112",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-05-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270528113",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270528114",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-28T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270529115",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-29T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270529116",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-29T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270529117",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-29T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270529118",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-29T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270529119",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-29T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270530120",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-30T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270530121",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-30T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270530122",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-30T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270530123",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-30T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270530124",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-30T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270531125",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-05-31T17:05:00Z"
+},
+
+{
+  "id": "alpb_20270531126",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-05-31T17:00:00Z"
+},
+
+{
+  "id": "alpb_20270531127",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-05-31T17:30:00Z"
+},
+
+{
+  "id": "alpb_20270531128",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-05-31T18:00:00Z"
+},
+
+{
+  "id": "alpb_20270531129",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-05-31T20:00:00Z"
+},
+  {
+  "id": "alpb_2027060201",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lancaster Stormers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-02T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027060202",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lexington Legends",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-02T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027060203",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-02T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027060204",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-02T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060205",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-02T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060306",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lancaster Stormers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-03T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027060307",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-03T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027060308",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-03T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060309",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-03T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060410",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lexington Legends",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-04T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027060411",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-04T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027060412",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-04T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060413",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-04T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060414",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lancaster Stormers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-04T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027060515",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lexington Legends",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-05T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027060516",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-05T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027060517",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-05T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060518",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-05T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060519",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lancaster Stormers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-05T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027060620",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lexington Legends",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-06T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027060621",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-06T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027060622",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-06T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060623",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-06T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060624",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lancaster Stormers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-06T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027060725",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-07T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027060726",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-07T17:35:00Z"
+},
+
+{
+  "id": "alpb_2027060727",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lexington Legends",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-07T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027060728",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-07T19:36:00Z"
+},
+
+{
+  "id": "alpb_2027060729",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lancaster Stormers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-07T20:00:00Z"
+},
+
+{
+  "id": "alpb_2027060930",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-09T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060931",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Long Island Ducks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-09T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027060932",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-09T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027060933",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-09T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027061034",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-10T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061035",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-10T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061036",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Long Island Ducks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-10T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061037",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-10T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027061038",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-10T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027061139",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-11T20:00:00Z"
+},
+
+{
+  "id": "alpb_2027061140",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061141",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Long Island Ducks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061142",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-11T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027061143",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-11T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027061244",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061245",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Long Island Ducks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061246",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-12T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027061247",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-12T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027061248",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-12T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027061349",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-13T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061350",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-13T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061351",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Long Island Ducks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-13T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061352",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-13T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027061353",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-13T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027061454",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "High Point Rockers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-14T16:34:00Z"
+},
+
+{
+  "id": "alpb_2027061455",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Long Island Ducks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-14T17:05:00Z"
+},
+
+{
+  "id": "alpb_2027061456",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-14T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027061457",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-14T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027061458",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-14T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027061659",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-16T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027061660",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-16T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061661",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-16T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061662",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-16T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061663",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-16T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061764",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-17T16:05:00Z"
+},
+
+{
+  "id": "alpb_2027061765",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-17T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027061766",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-17T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061767",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-17T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061768",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-17T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061869",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-18T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027061870",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-18T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061871",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-18T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061872",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-18T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061873",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-18T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061974",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-19T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061975",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-19T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027061976",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-19T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061977",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-19T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027061978",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-19T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027062079",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-20T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027062080",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-20T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027062081",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-20T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027062082",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-20T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027062083",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-20T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027062184",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-21T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027062185",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-21T17:35:00Z"
+},
+
+{
+  "id": "alpb_2027062186",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-21T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027062187",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-21T19:36:00Z"
+},
+
+{
+  "id": "alpb_2027062188",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-21T20:00:00Z"
+},
+
+{
+  "id": "alpb_2027062389",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "York Revolution",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-23T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027062390",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-23T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027062391",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-23T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027062392",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-23T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027062493",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "York Revolution",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-24T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027062494",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-24T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027062495",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-24T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027062596",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Long Island Ducks",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-25T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027062597",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "York Revolution",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-25T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027062598",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-25T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027062599",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-25T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270625100",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-25T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270626101",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "York Revolution",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270626102",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270626103",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-26T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270626104",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-26T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270626105",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Long Island Ducks",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-26T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270627106",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Long Island Ducks",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-27T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270627107",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "York Revolution",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-27T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270627108",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-27T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270627109",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-27T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270627110",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-27T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270628111",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "York Revolution",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-06-28T16:34:00Z"
+},
+
+{
+  "id": "alpb_20270628112",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "High Point Rockers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-06-28T17:05:00Z"
+},
+
+{
+  "id": "alpb_20270628113",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-06-28T17:30:00Z"
+},
+
+{
+  "id": "alpb_20270628114",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Long Island Ducks",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-06-28T17:30:00Z"
+},
+
+{
+  "id": "alpb_20270628115",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-06-28T18:00:00Z"
+},
+
+{
+  "id": "alpb_20270630116",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-06-30T22:00:00Z"
+},
+
+{
+  "id": "alpb_20270630117",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lancaster Stormers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-06-30T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270630118",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-06-30T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270630119",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-06-30T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270630120",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-06-30T22:35:00Z"
+},
+  {
+  "id": "alpb_2027070101",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-01T16:30:00Z"
+},
+
+{
+  "id": "alpb_2027070102",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lancaster Stormers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-01T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070103",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-01T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070104",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-01T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070105",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-01T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070206",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lancaster Stormers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-02T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070207",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-02T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070208",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-02T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070209",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-02T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070210",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-02T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027070311",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lancaster Stormers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-03T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070312",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070313",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070314",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070315",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-03T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027070416",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lancaster Stormers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-04T21:00:00Z"
+},
+
+{
+  "id": "alpb_2027070417",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-04T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070418",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-04T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070419",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-04T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070420",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-04T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027070521",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lancaster Stormers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-05T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027070522",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-05T17:05:00Z"
+},
+
+{
+  "id": "alpb_2027070523",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-05T19:36:00Z"
+},
+
+{
+  "id": "alpb_2027070524",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-05T21:05:00Z"
+},
+
+{
+  "id": "alpb_2027070525",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-05T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027070726",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-07T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070727",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "High Point Rockers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-07T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070728",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Long Island Ducks",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-07T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070729",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-07T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027070730",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "York Revolution",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-07T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027070831",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Long Island Ducks",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-08T15:01:00Z"
+},
+
+{
+  "id": "alpb_2027070832",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-08T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070833",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "High Point Rockers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-08T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070834",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-08T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027070835",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "York Revolution",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-08T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027070936",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "High Point Rockers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-09T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027070937",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Long Island Ducks",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-09T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027070938",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "York Revolution",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-09T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027070939",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-09T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027071040",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-10T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027071041",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Long Island Ducks",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-10T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071042",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-10T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027071043",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "York Revolution",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-10T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027071044",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "High Point Rockers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-10T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027071145",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-11T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027071146",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "High Point Rockers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-11T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027071147",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Long Island Ducks",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071148",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-11T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027071149",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "York Revolution",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-11T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027071250",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Long Island Ducks",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-12T16:34:00Z"
+},
+
+{
+  "id": "alpb_2027071251",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-12T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027071252",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "High Point Rockers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-12T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027071253",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-12T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027071254",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "York Revolution",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-12T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027071455",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-14T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027071456",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-14T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027071457",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071458",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071459",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071560",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-15T16:05:00Z"
+},
+
+{
+  "id": "alpb_2027071561",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-15T15:05:00Z"
+},
+
+{
+  "id": "alpb_2027071562",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-15T15:05:00Z"
+},
+
+{
+  "id": "alpb_2027071563",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-15T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027071564",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-15T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027071665",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-16T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071666",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-16T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071667",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-16T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071668",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-16T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027071769",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-17T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071770",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-17T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071771",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-17T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071772",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-17T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027071773",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-17T23:17:00Z"
+},
+
+{
+  "id": "alpb_2027071874",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-18T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027071875",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-18T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071876",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-18T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071877",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-18T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027071878",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-18T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027071979",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-19T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027071980",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-19T17:05:00Z"
+},
+
+{
+  "id": "alpb_2027071981",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-19T19:36:00Z"
+},
+
+{
+  "id": "alpb_2027071982",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-19T20:00:00Z"
+},
+
+{
+  "id": "alpb_2027071983",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Lancaster Stormers",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-19T21:05:00Z"
+},
+
+{
+  "id": "alpb_2027072184",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-21T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027072185",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-21T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027072186",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-21T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027072187",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-21T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027072188",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-21T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027072289",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-22T14:30:00Z"
+},
+
+{
+  "id": "alpb_2027072290",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-22T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027072291",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-22T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027072292",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-22T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027072293",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-22T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027072394",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-23T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027072395",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-23T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027072396",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-23T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027072397",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-23T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027072398",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-23T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027072499",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-24T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270724100",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-24T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270724101",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-24T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270724102",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-24T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270724103",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-24T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270725104",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-25T22:00:00Z"
+},
+
+{
+  "id": "alpb_20270725105",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-25T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270725106",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-25T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270725107",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-25T22:45:00Z"
+},
+
+{
+  "id": "alpb_20270725108",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-25T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270726109",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-07-26T16:34:00Z"
+},
+
+{
+  "id": "alpb_20270726110",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "York Revolution",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-07-26T17:30:00Z"
+},
+
+{
+  "id": "alpb_20270726111",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-07-26T17:30:00Z"
+},
+
+{
+  "id": "alpb_20270726112",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Long Island Ducks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-07-26T18:00:00Z"
+},
+
+{
+  "id": "alpb_20270726113",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "High Point Rockers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-07-26T18:00:00Z"
+},
+
+{
+  "id": "alpb_20270728114",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-28T22:00:00Z"
+},
+
+{
+  "id": "alpb_20270728115",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lexington Legends",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-28T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270728116",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270728117",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270728118",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270729119",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-29T15:05:00Z"
+},
+
+{
+  "id": "alpb_20270729120",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lexington Legends",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-29T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270729121",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-29T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270729122",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-29T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270730123",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lexington Legends",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-30T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270730124",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-30T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270730125",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-30T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270730126",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-30T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270730127",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-30T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270731128",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lexington Legends",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-07-31T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270731129",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-07-31T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270731130",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-07-31T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270731131",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-07-31T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270731132",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-07-31T23:00:00Z"
+},
+{
+  "id": "alpb_2027080101",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lexington Legends",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-01T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027080102",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-01T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027080103",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-01T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027080104",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-01T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027080205",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Lexington Legends",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-02T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027080206",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lancaster Stormers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-02T17:05:00Z"
+},
+
+{
+  "id": "alpb_2027080207",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-02T19:36:00Z"
+},
+
+{
+  "id": "alpb_2027080208",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-02T20:00:00Z"
+},
+
+{
+  "id": "alpb_2027080209",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-02T21:05:00Z"
+},
+
+{
+  "id": "alpb_2027080410",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-04T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027080411",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "High Point Rockers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-04T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027080412",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-04T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027080413",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-04T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027080414",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-04T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027080515",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-05T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027080516",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "High Point Rockers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-05T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027080517",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-05T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027080518",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-05T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027080519",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-05T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027080620",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "High Point Rockers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-06T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027080621",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-06T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027080622",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-06T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027080623",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-06T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027080624",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027080725",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "York Revolution",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-07T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027080726",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-07T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027080727",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "High Point Rockers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-07T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027080728",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-07T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027080729",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Long Island Ducks",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-07T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027080830",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "York Revolution",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-08T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027080831",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-08T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027080832",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "High Point Rockers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-08T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027080833",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-08T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027080934",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-09T16:34:00Z"
+},
+
+{
+  "id": "alpb_2027080935",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Long Island Ducks",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-09T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027080936",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "York Revolution",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-09T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027080937",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-09T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027080938",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "High Point Rockers",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-09T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027081139",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-11T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027081140",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081141",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081142",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081143",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lexington Legends",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081244",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-12T14:30:00Z"
+},
+
+{
+  "id": "alpb_2027081245",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081246",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081247",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081248",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lexington Legends",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081349",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-13T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027081350",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-13T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081351",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-13T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081352",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-13T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081353",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lexington Legends",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-13T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081454",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081455",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081456",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081457",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lexington Legends",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-14T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081458",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-14T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027081559",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-15T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027081560",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-15T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081561",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-15T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081562",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-15T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081563",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lexington Legends",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-15T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027081664",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-16T16:34:00Z"
+},
+
+{
+  "id": "alpb_2027081665",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Lexington Legends",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-16T17:05:00Z"
+},
+
+{
+  "id": "alpb_2027081666",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Lancaster Stormers",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-16T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027081667",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-16T19:36:00Z"
+},
+
+{
+  "id": "alpb_2027081668",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "York Revolution",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-16T21:05:00Z"
+},
+
+{
+  "id": "alpb_2027081869",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-18T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027081870",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-18T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027081871",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "High Point Rockers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-18T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027081872",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-18T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027081873",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-18T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027081974",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-19T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027081975",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-19T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027081976",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "High Point Rockers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-19T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027081977",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-19T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027081978",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-19T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027082079",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-20T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027082080",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "High Point Rockers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-20T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027082081",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-20T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027082082",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-20T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027082083",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027082184",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-21T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027082185",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "High Point Rockers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-21T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027082186",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-21T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027082187",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-21T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027082188",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-21T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027082289",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-22T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027082290",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "High Point Rockers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-22T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027082291",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-22T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027082292",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-22T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027082293",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-22T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027082394",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-08-23T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027082395",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "High Point Rockers",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-08-23T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027082396",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Long Island Ducks",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-08-23T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027082397",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-08-23T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027082398",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-08-23T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027082599",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "York Revolution",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-25T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270825100",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lancaster Stormers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270825101",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270825102",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270825103",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270826104",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "York Revolution",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-26T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270826105",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lancaster Stormers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270826106",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270826107",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270826108",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-26T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270827109",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "York Revolution",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-27T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270827110",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lancaster Stormers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-27T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270827111",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-27T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270827112",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-27T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270827113",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-27T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270828114",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lancaster Stormers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270828115",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270828116",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270828117",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-28T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270828118",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "York Revolution",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-28T23:00:00Z"
+},
+
+{
+  "id": "alpb_20270829119",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "York Revolution",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-29T22:30:00Z"
+},
+
+{
+  "id": "alpb_20270829120",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lancaster Stormers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-29T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270829121",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-29T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270829122",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-29T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270829123",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-29T22:35:00Z"
+},
+
+{
+  "id": "alpb_20270830124",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lancaster Stormers",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-08-30T16:34:00Z"
+},
+
+{
+  "id": "alpb_20270830125",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-08-30T17:05:00Z"
+},
+
+{
+  "id": "alpb_20270830126",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "York Revolution",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-08-30T17:30:00Z"
+},
+
+{
+  "id": "alpb_20270830127",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Lexington Legends",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-08-30T19:36:00Z"
+},
+
+{
+  "id": "alpb_20270830128",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-08-30T21:05:00Z"
+},
+{
+  "id": "alpb_2027090101",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "High Point Rockers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-01T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027090102",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090103",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090104",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-01T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027090105",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-09-01T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027090206",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-09-02T14:30:00Z"
+},
+
+{
+  "id": "alpb_2027090207",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "High Point Rockers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-02T16:30:00Z"
+},
+
+{
+  "id": "alpb_2027090208",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090209",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090210",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-02T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027090311",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-03T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090312",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-09-03T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090313",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-03T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027090314",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-09-03T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027090315",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "High Point Rockers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027090416",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-04T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090417",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-09-04T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090418",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-04T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027090419",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "High Point Rockers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-04T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027090420",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-09-04T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027090521",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-05T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027090522",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-09-05T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090523",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-05T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027090524",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "High Point Rockers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-05T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027090525",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-09-05T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027090626",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "High Point Rockers",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-06T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027090627",
+  "league": "ALPB",
+  "team": "York Revolution",
+  "opponent": "Long Island Ducks",
+  "arena": "WellSpan Park",
+  "city": "York, Pennsylvania",
+  "date": "2027-09-06T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027090628",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-06T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027090629",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Staten Island FerryHawks",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-06T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027090630",
+  "league": "ALPB",
+  "team": "Lexington Legends",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Legend Field",
+  "city": "Lexington, Kentucky",
+  "date": "2027-09-06T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027090731",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Long Island Ducks",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-09-07T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027090832",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "Long Island Ducks",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-09-08T15:00:00Z"
+},
+
+{
+  "id": "alpb_2027090833",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-08T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027090834",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-09-08T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027090835",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "York Revolution",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-09-08T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027090836",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-08T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027090937",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-09-09T15:05:00Z"
+},
+
+{
+  "id": "alpb_2027090938",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-09T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027090939",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "York Revolution",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-09-09T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027090940",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-09T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027091041",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Charleston Dirty Birds",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-09-10T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027091042",
+  "league": "ALPB",
+  "team": "Southern Maryland Blue Crabs",
+  "opponent": "York Revolution",
+  "arena": "Regency Furniture Stadium",
+  "city": "Waldorf, Maryland",
+  "date": "2027-09-10T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027091043",
+  "league": "ALPB",
+  "team": "Lancaster Stormers",
+  "opponent": "Hagerstown Flying Boxcars",
+  "arena": "Penn Medicine Park",
+  "city": "Lancaster, Pennsylvania",
+  "date": "2027-09-10T22:45:00Z"
+},
+
+{
+  "id": "alpb_2027091044",
+  "league": "ALPB",
+  "team": "Gastonia Ghost Peppers",
+  "opponent": "Lexington Legends",
+  "arena": "CaroMont Health Park",
+  "city": "Gastonia, North Carolina",
+  "date": "2027-09-10T23:00:00Z"
+},
+
+{
+  "id": "alpb_2027091145",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lancaster Stormers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-11T22:30:00Z"
+},
+
+{
+  "id": "alpb_2027091146",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-09-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027091147",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-09-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027091148",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-09-11T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027091249",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "York Revolution",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-09-12T17:00:00Z"
+},
+
+{
+  "id": "alpb_2027091250",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lancaster Stormers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-12T22:00:00Z"
+},
+
+{
+  "id": "alpb_2027091251",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-09-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027091252",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-09-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027091253",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-09-12T22:35:00Z"
+},
+
+{
+  "id": "alpb_2027091354",
+  "league": "ALPB",
+  "team": "Charleston Dirty Birds",
+  "opponent": "Lexington Legends",
+  "arena": "GoMart Ballpark",
+  "city": "Charleston, West Virgina",
+  "date": "2027-09-13T16:34:00Z"
+},
+
+{
+  "id": "alpb_2027091355",
+  "league": "ALPB",
+  "team": "Staten Island FerryHawks",
+  "opponent": "York Revolution",
+  "arena": "SIUH Community Park",
+  "city": "Staten Island, New York",
+  "date": "2027-09-13T17:30:00Z"
+},
+
+{
+  "id": "alpb_2027091356",
+  "league": "ALPB",
+  "team": "Long Island Ducks",
+  "opponent": "Southern Maryland Blue Crabs",
+  "arena": "Fairfield Properties Ballpark",
+  "city": "Central Islip, New York",
+  "date": "2027-09-13T17:35:00Z"
+},
+
+{
+  "id": "alpb_2027091357",
+  "league": "ALPB",
+  "team": "Hagerstown Flying Boxcars",
+  "opponent": "Lancaster Stormers",
+  "arena": "Meritus Park",
+  "city": "Hagerstown, Maryland",
+  "date": "2027-09-13T18:00:00Z"
+},
+
+{
+  "id": "alpb_2027091358",
+  "league": "ALPB",
+  "team": "High Point Rockers",
+  "opponent": "Gastonia Ghost Peppers",
+  "arena": "Truist Point",
+  "city": "High Point, North Carolina",
+  "date": "2027-09-13T19:36:00Z"
+}  
+  
+  
 ]
