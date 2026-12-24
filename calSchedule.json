@@ -4796,7 +4796,7 @@
   "date": "2027-08-01T01:45:00Z"
 },
 
-https://statsapi.mlb.com/api/v1/schedule?sportId=14&startDate=2027-08-01&endDate=2027-08-31
+
 {
   "id": "cal_2027080201",
   "league": "CAL",
@@ -5876,7 +5876,7 @@ https://statsapi.mlb.com/api/v1/schedule?sportId=14&startDate=2027-08-01&endDate
   "date": "2027-09-01T01:35:00Z"
 },
 
-https://statsapi.mlb.com/api/v1/schedule?sportId=14&startDate=2027-09-01&endDate=2027-09-30
+
 {
   "id": "cal_2027090201",
   "league": "CAL",
