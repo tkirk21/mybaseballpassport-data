@@ -1497,6 +1497,6420 @@
   "arena": "ABC Supply Stadium",
   "city": "Beloit, Wisconsin",
   "date": "2027-04-30T04:04:00Z"
-}
+},
+  {
+  "id": "mwl_2027050101",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "South Bend Cubs",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-01T17:05:00Z"
+},
 
+{
+  "id": "mwl_2027050102",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-01T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027050103",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lake County Captains",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-01T20:00:00Z"
+},
+
+{
+  "id": "mwl_2027050104",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Great Lakes Loons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-05-01T20:05:00Z"
+},
+
+{
+  "id": "mwl_2027050105",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-01T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027050106",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Peoria Chiefs",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027050201",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Peoria Chiefs",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-02T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027050202",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Great Lakes Loons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-05-02T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027050203",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "South Bend Cubs",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-02T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027050204",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-02T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027050205",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lake County Captains",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-02T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027050206",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-02T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027050401",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-04T15:05:00Z"
+},
+
+{
+  "id": "mwl_2027050402",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-04T16:07:00Z"
+},
+
+{
+  "id": "mwl_2027050403",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "South Bend Cubs",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-04T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027050404",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-04T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027050405",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027050406",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-04T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027050501",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "South Bend Cubs",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-05T15:00:00Z"
+},
+
+{
+  "id": "mwl_2027050502",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-05T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027050503",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-05T17:10:00Z"
+},
+
+{
+  "id": "mwl_2027050504",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-05T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027050505",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-05T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027050506",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-05T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027050601",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-06T15:00:00Z"
+},
+
+{
+  "id": "mwl_2027050602",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-06T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027050603",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "South Bend Cubs",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-06T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027050604",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-06T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027050605",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-06T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027050606",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-06T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027050701",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-07T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027050702",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "South Bend Cubs",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-07T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027050703",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-07T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027050704",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-07T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027050705",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-07T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027050706",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-07T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027050801",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-08T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027050802",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-08T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027050803",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "South Bend Cubs",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-08T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027050804",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027050805",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027050806",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027050901",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "South Bend Cubs",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "mwl_2027050902",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-09T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027050903",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-09T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027050904",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-09T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027050905",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-09T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027050906",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-09T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027051101",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Lake County Captains",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-05-11T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027051102",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-11T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027051103",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-11T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027051104",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-11T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051105",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-11T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051106",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-11T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027051201",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Lake County Captains",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-05-12T15:05:00Z"
+},
+
+{
+  "id": "mwl_2027051202",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-12T15:05:00Z"
+},
+
+{
+  "id": "mwl_2027051203",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-12T16:07:00Z"
+},
+
+{
+  "id": "mwl_2027051204",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-12T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027051205",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051206",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-12T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027051301",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051302",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Lake County Captains",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-05-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051303",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051304",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051305",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051306",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-13T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027051401",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051402",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Lake County Captains",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051403",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051404",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051405",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051406",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-14T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027051501",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-15T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027051502",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Lake County Captains",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-05-15T20:05:00Z"
+},
+
+{
+  "id": "mwl_2027051503",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-15T20:05:00Z"
+},
+
+{
+  "id": "mwl_2027051504",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-15T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027051505",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-15T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027051506",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-15T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051601",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-16T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027051602",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Lake County Captains",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-05-16T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027051603",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-16T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027051604",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-16T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027051605",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-16T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027051606",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-16T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027051801",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "South Bend Cubs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-18T15:05:00Z"
+},
+
+{
+  "id": "mwl_2027051802",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-18T16:07:00Z"
+},
+
+{
+  "id": "mwl_2027051803",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-18T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027051804",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-18T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051805",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-18T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051806",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lake County Captains",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-18T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027051901",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-19T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027051902",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lake County Captains",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-19T17:10:00Z"
+},
+
+{
+  "id": "mwl_2027051903",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "South Bend Cubs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-19T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027051904",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-19T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027051905",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-19T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027051906",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-19T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027052001",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "South Bend Cubs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-20T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027052002",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-20T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052003",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-20T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052004",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-20T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052005",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-20T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027052006",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lake County Captains",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-20T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027052101",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "South Bend Cubs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-21T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027052102",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-21T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052103",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-21T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052104",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-21T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027052105",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-21T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027052106",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lake County Captains",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-21T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027052201",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lake County Captains",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-22T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027052202",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "South Bend Cubs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-22T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027052203",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-22T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027052204",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-22T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052205",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-22T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052206",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-22T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027052301",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "South Bend Cubs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-05-23T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027052302",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-05-23T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027052303",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-05-23T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027052304",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-05-23T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027052305",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lake County Captains",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-05-23T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027052306",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-23T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027052501",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-25T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027052502",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Dayton Dragons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-25T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027052503",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-25T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027052504",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052505",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052506",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Great Lakes Loons",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-25T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027052601",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Dayton Dragons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-26T15:00:00Z"
+},
+
+{
+  "id": "mwl_2027052602",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-26T15:05:00Z"
+},
+
+{
+  "id": "mwl_2027052603",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-26T16:05:00Z"
+},
+
+{
+  "id": "mwl_2027052604",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-26T16:07:00Z"
+},
+
+{
+  "id": "mwl_2027052605",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-26T16:07:00Z"
+},
+
+{
+  "id": "mwl_2027052606",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Great Lakes Loons",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-26T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027052701",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Dayton Dragons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-27T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027052702",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-27T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027052703",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052704",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052705",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Great Lakes Loons",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-27T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027052706",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-27T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027052801",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Dayton Dragons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-28T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027052802",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-28T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027052803",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052804",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052805",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Great Lakes Loons",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-28T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027052806",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-28T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027052901",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-29T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027052902",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-29T20:05:00Z"
+},
+
+{
+  "id": "mwl_2027052903",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Great Lakes Loons",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-29T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027052904",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-29T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027052905",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Dayton Dragons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027052906",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-29T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027053001",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-05-30T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027053002",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Dayton Dragons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-05-30T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027053003",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-05-30T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027053004",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Great Lakes Loons",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-05-30T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027053005",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-05-30T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027053006",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-05-30T23:35:00Z"
+},
+  {
+  "id": "mwl_2027060101",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Dayton Dragons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-01T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027060102",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-01T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060103",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-01T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060104",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-01T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060105",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-01T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027060106",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "South Bend Cubs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-01T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027060201",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-02T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027060202",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "South Bend Cubs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-02T17:10:00Z"
+},
+
+{
+  "id": "mwl_2027060203",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Dayton Dragons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-02T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027060204",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-02T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060205",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-02T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060206",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-02T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027060301",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060302",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060303",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060304",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Dayton Dragons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060305",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-03T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027060306",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "South Bend Cubs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-03T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027060401",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060402",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060403",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Dayton Dragons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060404",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-04T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027060405",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-04T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027060406",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "South Bend Cubs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-04T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027060501",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-05T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027060502",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Dayton Dragons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-05T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027060503",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-05T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060504",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-05T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060505",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-05T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060506",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "South Bend Cubs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-05T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027060601",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027060602",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027060603",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Dayton Dragons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027060604",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-06T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027060605",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-06T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027060606",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "South Bend Cubs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-06T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027060801",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-08T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027060802",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-08T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027060803",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Great Lakes Loons",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060804",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060805",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060806",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-08T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027060901",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-09T16:05:00Z"
+},
+
+{
+  "id": "mwl_2027060902",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-09T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027060903",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Great Lakes Loons",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-09T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060904",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-09T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060905",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-09T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027060906",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-09T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027061001",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-10T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027061002",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-10T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027061003",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Great Lakes Loons",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061004",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061005",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061006",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-10T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027061101",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-11T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027061102",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-11T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027061103",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Great Lakes Loons",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-11T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061104",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-11T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061105",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-11T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061206",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-12T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027061201",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-12T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027061202",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Great Lakes Loons",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061203",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061204",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061205",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-12T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027061306",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-13T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027061301",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-13T17:00:00Z"
+},
+
+{
+  "id": "mwl_2027061302",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Great Lakes Loons",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-13T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027061303",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-13T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027061304",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-13T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027061305",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-13T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027061306",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-13T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027061501",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-15T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027061502",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Dayton Dragons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-15T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027061503",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Peoria Chiefs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-15T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061504",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-15T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061505",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-15T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061506",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "South Bend Cubs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-15T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027061601",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Dayton Dragons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-16T16:05:00Z"
+},
+
+{
+  "id": "mwl_2027061602",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-16T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027061603",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-16T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027061604",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Peoria Chiefs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-16T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061605",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-16T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061606",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "South Bend Cubs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-16T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027061701",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Dayton Dragons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-17T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027061702",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Peoria Chiefs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-17T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061703",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-17T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061704",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-17T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061705",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-17T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061706",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "South Bend Cubs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-17T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027061801",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Dayton Dragons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-18T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027061802",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Peoria Chiefs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061803",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061804",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061805",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "South Bend Cubs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-18T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027061806",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-18T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027061901",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "South Bend Cubs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-19T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027061902",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-19T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027061903",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Dayton Dragons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-19T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027061904",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Peoria Chiefs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-19T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061905",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-19T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027061906",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-19T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062001",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Peoria Chiefs",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-20T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027062002",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-20T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027062003",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-06-20T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027062004",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "South Bend Cubs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-06-20T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027062005",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-20T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027062006",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Dayton Dragons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-20T20:00:00Z"
+},
+
+{
+  "id": "mwl_2027062201",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-22T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027062202",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lake County Captains",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-22T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062203",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-22T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062204",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-22T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062205",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-22T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027062206",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-22T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027062301",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-23T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027062302",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-23T17:10:00Z"
+},
+
+{
+  "id": "mwl_2027062303",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-23T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027062304",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lake County Captains",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-23T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062305",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-23T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062306",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-23T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062401",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-24T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027062402",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lake County Captains",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062403",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062404",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062405",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-24T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027062406",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-24T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027062501",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-25T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027062502",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lake County Captains",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062503",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062504",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062505",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-25T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027062606",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-26T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027062601",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lake County Captains",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062602",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062603",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062604",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-26T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027062605",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-26T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027062706",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-27T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027062701",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-06-27T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027062702",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-06-27T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027062703",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Lake County Captains",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-27T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027062704",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-06-27T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027062705",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-27T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027062706",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-06-27T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027062901",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-29T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027062902",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062903",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062904",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062905",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027062906",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Peoria Chiefs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-29T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027063001",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-06-30T15:05:00Z"
+},
+
+{
+  "id": "mwl_2027063002",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-06-30T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027063003",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-06-30T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027063004",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-06-30T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027063005",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-06-30T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027063006",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Peoria Chiefs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-06-30T23:40:00Z"
+},
+{
+  "id": "mwl_2027070101",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-01T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027070102",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-01T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070103",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-01T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070104",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-01T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070105",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-01T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070106",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Peoria Chiefs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-01T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027070201",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-02T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027070202",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-02T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070203",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-02T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070204",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-02T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070205",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-02T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027070206",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Peoria Chiefs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-02T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027070301",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-03T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027070302",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070303",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070304",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070305",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070306",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Peoria Chiefs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-03T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027070401",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-04T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027070402",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-04T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027070403",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-04T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027070404",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Dayton Dragons",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070405",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070406",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Peoria Chiefs",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-04T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027070601",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lake County Captains",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-06T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027070602",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-06T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070603",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "South Bend Cubs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-06T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070604",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-06T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070605",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-06T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070606",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-06T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027070701",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-07T16:07:00Z"
+},
+
+{
+  "id": "mwl_2027070702",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lake County Captains",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-07T16:07:00Z"
+},
+
+{
+  "id": "mwl_2027070703",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "South Bend Cubs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-07T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027070704",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-07T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070705",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-07T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070706",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-07T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027070801",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070802",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "South Bend Cubs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070803",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070804",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070805",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lake County Captains",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-08T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070806",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-08T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027070901",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070902",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070903",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070904",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lake County Captains",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-09T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027070905",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-09T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027070906",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "South Bend Cubs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-09T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027071001",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-10T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027071002",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lake County Captains",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-10T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027071003",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071004",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "South Bend Cubs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071005",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071006",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-10T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027071101",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-11T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027071102",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-11T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027071103",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Lake County Captains",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-11T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027071104",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-11T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027071105",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "South Bend Cubs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027071106",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027071601",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071602",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071603",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071604",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071605",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-16T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027071706",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-17T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027071701",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-17T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027071702",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-17T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027071703",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-17T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071704",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-17T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027071705",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-17T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027071806",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-18T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027071801",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-18T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027071802",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-18T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027071803",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-18T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027071804",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Lansing Lugnuts",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-18T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027071805",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-18T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027071806",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-18T21:05:00Z"
+},
+
+{
+  "id": "mwl_2027072001",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-20T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027072002",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-20T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027072003",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-20T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072004",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-20T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072005",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-20T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027072006",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-20T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027072101",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-21T16:05:00Z"
+},
+
+{
+  "id": "mwl_2027072102",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-21T16:05:00Z"
+},
+
+{
+  "id": "mwl_2027072103",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-21T16:07:00Z"
+},
+
+{
+  "id": "mwl_2027072104",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-21T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027072105",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-21T17:10:00Z"
+},
+
+{
+  "id": "mwl_2027072106",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-21T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072201",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-22T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027072202",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-22T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027072203",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-22T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072204",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-22T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072205",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-22T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027072206",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-22T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027072301",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-23T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027072302",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-23T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072303",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-23T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072304",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-23T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072305",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-23T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027072406",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-24T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027072401",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-24T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027072402",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072403",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072404",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072405",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-24T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027072506",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-25T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027072501",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-07-25T17:00:00Z"
+},
+
+{
+  "id": "mwl_2027072502",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-07-25T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027072503",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-07-25T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027072504",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-07-25T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027072505",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-07-25T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027072506",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-07-25T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027072701",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "South Bend Cubs",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-27T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027072702",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072703",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Lake County Captains",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072704",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072705",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072706",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-27T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027072801",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-28T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027072802",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "South Bend Cubs",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-28T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027072803",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Lake County Captains",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072804",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072805",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072806",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-28T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027072901",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072902",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Lake County Captains",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072903",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072904",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072905",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "South Bend Cubs",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027072906",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-29T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027073001",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Lake County Captains",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027073002",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027073003",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027073004",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "South Bend Cubs",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-30T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027073005",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-30T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027073006",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-30T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027073101",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-07-31T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027073102",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "South Bend Cubs",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-07-31T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027073103",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-07-31T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027073104",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-07-31T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027073105",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-07-31T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027073106",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Lake County Captains",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-07-31T23:35:00Z"
+},
+  {
+  "id": "mwl_2027080101",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-01T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027080102",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-01T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027080103",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "South Bend Cubs",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-01T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027080104",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-08-01T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027080105",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Peoria Chiefs",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-01T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027080106",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Lake County Captains",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-01T21:05:00Z"
+},
+
+{
+  "id": "mwl_2027080301",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-03T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027080302",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-03T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027080303",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Great Lakes Loons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080304",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Dayton Dragons",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080305",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-03T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027080306",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-03T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027080401",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-04T16:05:00Z"
+},
+
+{
+  "id": "mwl_2027080402",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Great Lakes Loons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-04T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027080403",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-04T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027080404",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Dayton Dragons",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080405",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-04T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027080406",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-04T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027080501",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-05T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027080502",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-05T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027080503",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Great Lakes Loons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-05T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080504",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Dayton Dragons",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-05T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080505",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-05T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027080506",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-05T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027080601",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-06T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027080602",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027080603",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Great Lakes Loons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-06T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080604",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Dayton Dragons",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-06T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080605",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-06T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027080706",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-07T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027080701",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-07T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027080702",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Great Lakes Loons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080703",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Dayton Dragons",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080704",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027080705",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-07T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027080806",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-08T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027080801",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-08T17:00:00Z"
+},
+
+{
+  "id": "mwl_2027080802",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Great Lakes Loons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-08T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027080803",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-08T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027080804",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Dayton Dragons",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-08T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027080805",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-08T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027080806",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-08T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027081001",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-10T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027081002",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081003",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081004",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "South Bend Cubs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081005",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081006",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-08-10T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027081101",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-11T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027081102",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-11T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027081103",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081104",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081105",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "South Bend Cubs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081106",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-08-11T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027081201",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-08-12T17:30:00Z"
+},
+
+{
+  "id": "mwl_2027081202",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081203",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081204",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "South Bend Cubs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081205",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081206",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081301",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081302",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081303",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "South Bend Cubs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081304",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081305",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-08-13T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027081306",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-13T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027081401",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-08-14T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027081402",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-14T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027081403",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-14T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081404",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-14T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081405",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-14T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081406",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "South Bend Cubs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-14T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027081501",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lake County Captains",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-15T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027081502",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-15T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027081503",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-15T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027081504",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Peoria Chiefs",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-08-15T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027081505",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-15T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027081506",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "South Bend Cubs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-15T21:05:00Z"
+},
+
+{
+  "id": "mwl_2027081701",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-17T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027081702",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-17T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027081703",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-17T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081704",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-17T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081705",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Dayton Dragons",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-17T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027081706",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-17T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027081801",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-18T16:05:00Z"
+},
+
+{
+  "id": "mwl_2027081802",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Dayton Dragons",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-18T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027081803",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-18T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027081804",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-18T17:10:00Z"
+},
+
+{
+  "id": "mwl_2027081805",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-18T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027081806",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-18T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081901",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-19T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027081902",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-19T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027081903",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-19T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081904",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-19T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027081905",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Dayton Dragons",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-19T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027081906",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-19T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027082001",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-20T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027082002",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027082003",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-20T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082004",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-20T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082005",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-20T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027082106",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Dayton Dragons",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-21T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027082101",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-21T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027082102",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-21T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082103",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-21T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082104",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-21T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082105",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-21T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027082206",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Dayton Dragons",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-22T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027082201",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-22T17:00:00Z"
+},
+
+{
+  "id": "mwl_2027082202",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-22T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027082203",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Great Lakes Loons",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-22T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027082204",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-22T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027082205",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-22T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027082206",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "Dayton Dragons",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-22T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027082401",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-24T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027082402",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082403",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082404",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082405",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082406",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082501",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-25T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027082502",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-25T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027082503",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082504",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082505",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082506",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082601",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082602",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082603",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082604",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082605",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082606",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082701",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082702",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082703",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082704",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082705",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082706",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-27T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027082801",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-28T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027082802",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082803",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082804",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082805",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027082806",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-28T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027082901",
+  "league": "MWL",
+  "team": "Dayton Dragons",
+  "opponent": "Lake County Captains",
+  "arena": "Day Air Ballpark",
+  "city": "Dayton, Ohio",
+  "date": "2027-08-29T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027082902",
+  "league": "MWL",
+  "team": "Great Lakes Loons",
+  "opponent": "Lansing Lugnuts",
+  "arena": "Dow Diamond",
+  "city": "Midland, Michigan",
+  "date": "2027-08-29T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027082903",
+  "league": "MWL",
+  "team": "Fort Wayne TinCaps",
+  "opponent": "Quad Cities River Bandits",
+  "arena": "Parkview Field",
+  "city": "Fort Wayne, Indiana",
+  "date": "2027-08-29T17:05:00Z"
+},
+
+{
+  "id": "mwl_2027082904",
+  "league": "MWL",
+  "team": "South Bend Cubs",
+  "opponent": "Wisconsin Timber Rattlers",
+  "arena": "Four Winds Field at Coveleski Stadium",
+  "city": "South Bend, Indiana",
+  "date": "2027-08-29T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027082905",
+  "league": "MWL",
+  "team": "Cedar Rapids Kernels",
+  "opponent": "West Michigan Whitecaps",
+  "arena": "Veterans Memorial Stadium",
+  "city": "Cedar Rapids, Iowa",
+  "date": "2027-08-29T18:05:00Z"
+},
+
+{
+  "id": "mwl_2027082906",
+  "league": "MWL",
+  "team": "Beloit Sky Carp",
+  "opponent": "Peoria Chiefs",
+  "arena": "ABC Supply Stadium",
+  "city": "Beloit, Wisconsin",
+  "date": "2027-08-29T21:05:00Z"
+},
+
+{
+  "id": "mwl_2027083101",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-08-31T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027083102",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-08-31T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027083103",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-08-31T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027083104",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-08-31T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027083105",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-08-31T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027083106",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-08-31T23:40:00Z"
+},
+  {
+  "id": "mwl_2027090101",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-09-01T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027090102",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-09-01T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027090103",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-09-01T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027090104",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-09-01T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027090105",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-09-01T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027090106",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-09-01T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027090201",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-09-02T22:05:00Z"
+},
+
+{
+  "id": "mwl_2027090202",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-09-02T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027090203",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-09-02T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027090204",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-09-02T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027090205",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-09-02T23:35:00Z"
+},
+
+{
+  "id": "mwl_2027090206",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-09-02T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027090301",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-09-03T22:35:00Z"
+},
+
+{
+  "id": "mwl_2027090302",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027090303",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-09-03T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027090304",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-09-03T23:30:00Z"
+},
+
+{
+  "id": "mwl_2027090305",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-09-03T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027090406",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-09-04T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027090401",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-09-04T22:30:00Z"
+},
+
+{
+  "id": "mwl_2027090402",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-09-04T23:00:00Z"
+},
+
+{
+  "id": "mwl_2027090403",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-09-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027090404",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-09-04T23:05:00Z"
+},
+
+{
+  "id": "mwl_2027090405",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-09-04T23:40:00Z"
+},
+
+{
+  "id": "mwl_2027090506",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-09-05T00:08:00Z"
+},
+
+{
+  "id": "mwl_2027090501",
+  "league": "MWL",
+  "team": "Lake County Captains",
+  "opponent": "Great Lakes Loons",
+  "arena": "Classic Auto Group Park",
+  "city": "Eastlake, Ohio",
+  "date": "2027-09-05T17:00:00Z"
+},
+
+{
+  "id": "mwl_2027090502",
+  "league": "MWL",
+  "team": "West Michigan Whitecaps",
+  "opponent": "Fort Wayne TinCaps",
+  "arena": "LMCU Ballpark",
+  "city": "Comstock Park, Michigan",
+  "date": "2027-09-05T18:00:00Z"
+},
+
+{
+  "id": "mwl_2027090503",
+  "league": "MWL",
+  "team": "Wisconsin Timber Rattlers",
+  "opponent": "Cedar Rapids Kernels",
+  "arena": "Neuroscience Group Field at Fox Cities Stadium",
+  "city": "Appleton, Wisconsin",
+  "date": "2027-09-05T18:10:00Z"
+},
+
+{
+  "id": "mwl_2027090504",
+  "league": "MWL",
+  "team": "Peoria Chiefs",
+  "opponent": "South Bend Cubs",
+  "arena": "Dozer Park",
+  "city": "Peoria, Illinois",
+  "date": "2027-09-05T19:05:00Z"
+},
+
+{
+  "id": "mwl_2027090505",
+  "league": "MWL",
+  "team": "Lansing Lugnuts",
+  "opponent": "Dayton Dragons",
+  "arena": "Jackson Field",
+  "city": "Lansing, Michigan",
+  "date": "2027-09-05T20:05:00Z"
+},
+
+{
+  "id": "mwl_2027090506",
+  "league": "MWL",
+  "team": "Quad Cities River Bandits",
+  "opponent": "Beloit Sky Carp",
+  "arena": "Modern Woodmen Park",
+  "city": "Davenport, Iowa",
+  "date": "2027-09-05T23:00:00Z"
+}
 ]
