@@ -997,6 +997,4525 @@
   "arena": "Regions Field",
   "city": "Birmingham, Alabama",
   "date": "2027-05-01T00:00:00Z"
+},
+  {
+  "id": "sl_2027050101",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-01T22:35:00Z"
+},
+
+{
+  "id": "sl_2027050102",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "sl_2027050103",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Columbus Clingstones",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-05-01T23:05:00Z"
+},
+
+{
+  "id": "sl_2027050104",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Knoxville Smokies",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-01T23:30:00Z"
+},
+
+{
+  "id": "sl_2027050201",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-02T18:05:00Z"
+},
+
+{
+  "id": "sl_2027050202",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-02T18:05:00Z"
+},
+
+{
+  "id": "sl_2027050203",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Knoxville Smokies",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-02T19:05:00Z"
+},
+
+{
+  "id": "sl_2027050204",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Columbus Clingstones",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-05-02T21:05:00Z"
+},
+
+{
+  "id": "sl_2027050401",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-04T22:00:00Z"
+},
+
+{
+  "id": "sl_2027050402",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-04T22:30:00Z"
+},
+
+{
+  "id": "sl_2027050403",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-04T23:05:00Z"
+},
+
+{
+  "id": "sl_2027050404",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-04T23:05:00Z"
+},
+
+{
+  "id": "sl_2027050501",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-05T15:00:00Z"
+},
+
+{
+  "id": "sl_2027050502",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-05T16:00:00Z"
+},
+
+{
+  "id": "sl_2027050503",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-05T16:05:00Z"
+},
+
+{
+  "id": "sl_2027050904",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-09T16:10:00Z"
+},
+
+{
+  "id": "sl_2027050505",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-05T22:30:00Z"
+},
+
+{
+  "id": "sl_2027050601",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-06T22:30:00Z"
+},
+
+{
+  "id": "sl_2027050602",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-06T22:30:00Z"
+},
+
+{
+  "id": "sl_2027050603",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-06T23:35:00Z"
+},
+
+{
+  "id": "sl_2027050604",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-06T23:35:00Z"
+},
+
+{
+  "id": "sl_2027050701",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-07T23:00:00Z"
+},
+
+{
+  "id": "sl_2027050702",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-07T23:00:00Z"
+},
+
+{
+  "id": "sl_2027050703",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-07T23:35:00Z"
+},
+
+{
+  "id": "sl_2027050704",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-07T23:35:00Z"
+},
+
+{
+  "id": "sl_2027050801",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-08T18:05:00Z"
+},
+
+{
+  "id": "sl_2027050802",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-08T22:30:00Z"
+},
+
+{
+  "id": "sl_2027050803",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-08T22:30:00Z"
+},
+
+{
+  "id": "sl_2027050804",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-08T23:05:00Z"
+},
+
+{
+  "id": "sl_2027050901",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "sl_2027050902",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-09T17:00:00Z"
+},
+
+{
+  "id": "sl_2027050903",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-09T20:33:00Z"
+},
+
+{
+  "id": "sl_2027051101",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Knoxville Smokies",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-11T22:05:00Z"
+},
+
+{
+  "id": "sl_2027051102",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-11T23:00:00Z"
+},
+
+{
+  "id": "sl_2027051103",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-05-11T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051104",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-11T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051201",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Knoxville Smokies",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-12T15:05:00Z"
+},
+
+{
+  "id": "sl_2027051202",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-12T16:00:00Z"
+},
+
+{
+  "id": "sl_2027051203",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-05-12T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051204",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-12T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051301",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-05-13T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051302",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-13T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051303",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Knoxville Smokies",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-13T23:06:00Z"
+},
+
+{
+  "id": "sl_2027051404",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-14T00:00:00Z"
+},
+
+{
+  "id": "sl_2027051401",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-05-14T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051402",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Knoxville Smokies",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-14T23:06:00Z"
+},
+
+{
+  "id": "sl_2027051403",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-14T23:35:00Z"
+},
+
+{
+  "id": "sl_2027051504",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-15T00:00:00Z"
+},
+
+{
+  "id": "sl_2027051501",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Knoxville Smokies",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-15T22:05:00Z"
+},
+
+{
+  "id": "sl_2027051502",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-05-15T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051503",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-15T23:05:00Z"
+},
+
+{
+  "id": "sl_2027051504",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-15T23:30:00Z"
+},
+
+{
+  "id": "sl_2027051601",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Knoxville Smokies",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-16T17:05:00Z"
+},
+
+{
+  "id": "sl_2027051602",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-16T18:05:00Z"
+},
+
+{
+  "id": "sl_2027051603",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-16T19:05:00Z"
+},
+
+{
+  "id": "sl_2027051604",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-05-16T21:05:00Z"
+},
+
+{
+  "id": "sl_2027051801",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-18T22:30:00Z"
+},
+
+{
+  "id": "sl_2027051802",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-18T22:30:00Z"
+},
+
+{
+  "id": "sl_2027051803",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-18T23:06:00Z"
+},
+
+{
+  "id": "sl_2027051804",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-18T23:35:00Z"
+},
+
+{
+  "id": "sl_2027051901",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-19T22:30:00Z"
+},
+
+{
+  "id": "sl_2027051902",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-19T22:30:00Z"
+},
+
+{
+  "id": "sl_2027051903",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-19T23:06:00Z"
+},
+
+{
+  "id": "sl_2027051904",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-19T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052001",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-20T22:30:00Z"
+},
+
+{
+  "id": "sl_2027052002",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-20T22:30:00Z"
+},
+
+{
+  "id": "sl_2027052003",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-20T23:06:00Z"
+},
+
+{
+  "id": "sl_2027052004",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-20T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052101",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-21T23:00:00Z"
+},
+
+{
+  "id": "sl_2027052102",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-21T23:00:00Z"
+},
+
+{
+  "id": "sl_2027052103",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-21T23:06:00Z"
+},
+
+{
+  "id": "sl_2027052104",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-21T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052201",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-22T22:05:00Z"
+},
+
+{
+  "id": "sl_2027052202",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-22T22:30:00Z"
+},
+
+{
+  "id": "sl_2027052203",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-22T22:30:00Z"
+},
+
+{
+  "id": "sl_2027052204",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-22T23:05:00Z"
+},
+
+{
+  "id": "sl_2027052301",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-23T17:00:00Z"
+},
+
+{
+  "id": "sl_2027052302",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-05-23T17:00:00Z"
+},
+
+{
+  "id": "sl_2027052303",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-05-23T17:05:00Z"
+},
+
+{
+  "id": "sl_2027052304",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-05-23T20:33:00Z"
+},
+
+{
+  "id": "sl_2027052501",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-25T22:30:00Z"
+},
+
+{
+  "id": "sl_2027052502",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-25T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052503",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-25T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052604",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Columbus Clingstones",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-26T00:00:00Z"
+},
+
+{
+  "id": "sl_2027052601",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-26T22:30:00Z"
+},
+
+{
+  "id": "sl_2027052602",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-26T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052603",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-26T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052704",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Columbus Clingstones",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-27T00:00:00Z"
+},
+
+{
+  "id": "sl_2027052701",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-27T22:30:00Z"
+},
+
+{
+  "id": "sl_2027052702",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-27T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052703",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-27T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052804",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Columbus Clingstones",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-28T00:00:00Z"
+},
+
+{
+  "id": "sl_2027052801",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-28T23:00:00Z"
+},
+
+{
+  "id": "sl_2027052802",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-28T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052803",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-28T23:35:00Z"
+},
+
+{
+  "id": "sl_2027052904",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Columbus Clingstones",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-29T00:00:00Z"
+},
+
+{
+  "id": "sl_2027052901",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-29T22:30:00Z"
+},
+
+{
+  "id": "sl_2027052902",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-29T22:35:00Z"
+},
+
+{
+  "id": "sl_2027052903",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-29T23:05:00Z"
+},
+
+{
+  "id": "sl_2027052904",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Columbus Clingstones",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-29T23:30:00Z"
+},
+
+{
+  "id": "sl_2027053001",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-05-30T17:00:00Z"
+},
+
+{
+  "id": "sl_2027053002",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-05-30T18:05:00Z"
+},
+
+{
+  "id": "sl_2027053003",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-05-30T22:05:00Z"
+},
+
+{
+  "id": "sl_2027053004",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Columbus Clingstones",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-30T23:00:00Z"
+},
+
+{
+  "id": "sl_2027053101",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-05-31T20:05:00Z"
+},
+
+{
+  "id": "sl_2027060101",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-01T23:00:00Z"
+},
+
+{
+  "id": "sl_2027060102",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-01T23:05:00Z"
+},
+
+{
+  "id": "sl_2027060103",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-01T23:06:00Z"
+},
+
+{
+  "id": "sl_2027060201",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-02T23:00:00Z"
+},
+
+{
+  "id": "sl_2027060202",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-02T23:05:00Z"
+},
+
+{
+  "id": "sl_2027060203",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-02T23:06:00Z"
+},
+
+{
+  "id": "sl_2027060304",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-03T00:00:00Z"
+},
+
+{
+  "id": "sl_2027060301",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-03T23:00:00Z"
+},
+
+{
+  "id": "sl_2027060302",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-03T23:05:00Z"
+},
+
+{
+  "id": "sl_2027060303",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-03T23:06:00Z"
+},
+
+{
+  "id": "sl_2027060404",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-04T00:00:00Z"
+},
+
+{
+  "id": "sl_2027060401",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-04T23:00:00Z"
+},
+
+{
+  "id": "sl_2027060402",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-04T23:05:00Z"
+},
+
+{
+  "id": "sl_2027060403",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-04T23:06:00Z"
+},
+
+{
+  "id": "sl_2027060504",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-05T00:00:00Z"
+},
+
+{
+  "id": "sl_2027060501",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-05T22:05:00Z"
+},
+
+{
+  "id": "sl_2027060502",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-05T22:30:00Z"
+},
+
+{
+  "id": "sl_2027060503",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-05T23:05:00Z"
+},
+
+{
+  "id": "sl_2027060504",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-05T23:30:00Z"
+},
+
+{
+  "id": "sl_2027060601",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-06T17:00:00Z"
+},
+
+{
+  "id": "sl_2027060602",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-06T17:05:00Z"
+},
+
+{
+  "id": "sl_2027060603",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-06T20:05:00Z"
+},
+
+{
+  "id": "sl_2027060604",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-06T21:05:00Z"
+},
+
+{
+  "id": "sl_2027060801",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-08T22:30:00Z"
+},
+
+{
+  "id": "sl_2027060802",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-08T23:35:00Z"
+},
+
+{
+  "id": "sl_2027060803",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Birmingham Barons",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-08T23:35:00Z"
+},
+
+{
+  "id": "sl_2027060804",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Columbus Clingstones",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-08T23:35:00Z"
+},
+
+{
+  "id": "sl_2027060901",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-09T22:30:00Z"
+},
+
+{
+  "id": "sl_2027060902",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-09T23:35:00Z"
+},
+
+{
+  "id": "sl_2027060903",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Birmingham Barons",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-09T23:35:00Z"
+},
+
+{
+  "id": "sl_2027060904",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Columbus Clingstones",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-09T23:35:00Z"
+},
+
+{
+  "id": "sl_2027061001",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-10T22:30:00Z"
+},
+
+{
+  "id": "sl_2027061002",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-10T23:35:00Z"
+},
+
+{
+  "id": "sl_2027061003",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Birmingham Barons",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-10T23:35:00Z"
+},
+
+{
+  "id": "sl_2027061004",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Columbus Clingstones",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-10T23:35:00Z"
+},
+
+{
+  "id": "sl_2027061101",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-11T23:00:00Z"
+},
+
+{
+  "id": "sl_2027061102",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-11T23:35:00Z"
+},
+
+{
+  "id": "sl_2027061103",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Birmingham Barons",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-11T23:35:00Z"
+},
+
+{
+  "id": "sl_2027061104",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Columbus Clingstones",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-11T23:35:00Z"
+},
+
+{
+  "id": "sl_2027061201",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-12T22:30:00Z"
+},
+
+{
+  "id": "sl_2027061202",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Columbus Clingstones",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-12T22:35:00Z"
+},
+
+{
+  "id": "sl_2027061203",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-12T23:05:00Z"
+},
+
+{
+  "id": "sl_2027061204",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Birmingham Barons",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-12T23:05:00Z"
+},
+
+{
+  "id": "sl_2027061301",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-13T17:00:00Z"
+},
+
+{
+  "id": "sl_2027061302",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-13T20:33:00Z"
+},
+
+{
+  "id": "sl_2027061303",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Columbus Clingstones",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-13T21:05:00Z"
+},
+
+{
+  "id": "sl_2027061304",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Birmingham Barons",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-13T22:05:00Z"
+},
+
+{
+  "id": "sl_2027061501",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-15T22:05:00Z"
+},
+
+{
+  "id": "sl_2027061502",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-15T23:00:00Z"
+},
+
+{
+  "id": "sl_2027061503",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-15T23:05:00Z"
+},
+
+{
+  "id": "sl_2027061604",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Knoxville Smokies",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-16T00:00:00Z"
+},
+
+{
+  "id": "sl_2027061601",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-16T15:05:00Z"
+},
+
+{
+  "id": "sl_2027061602",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-16T23:00:00Z"
+},
+
+{
+  "id": "sl_2027061603",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-16T23:05:00Z"
+},
+
+{
+  "id": "sl_2027061704",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Knoxville Smokies",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-17T00:00:00Z"
+},
+
+{
+  "id": "sl_2027061701",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-17T23:00:00Z"
+},
+
+{
+  "id": "sl_2027061702",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-17T23:05:00Z"
+},
+
+{
+  "id": "sl_2027061703",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-17T23:06:00Z"
+},
+
+{
+  "id": "sl_2027061804",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Knoxville Smokies",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-18T00:00:00Z"
+},
+
+{
+  "id": "sl_2027061801",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-18T23:00:00Z"
+},
+
+{
+  "id": "sl_2027061802",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-18T23:05:00Z"
+},
+
+{
+  "id": "sl_2027061803",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-18T23:06:00Z"
+},
+
+{
+  "id": "sl_2027061904",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Knoxville Smokies",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-19T00:00:00Z"
+},
+
+{
+  "id": "sl_2027061901",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-19T22:05:00Z"
+},
+
+{
+  "id": "sl_2027061902",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-19T22:30:00Z"
+},
+
+{
+  "id": "sl_2027061903",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-19T23:05:00Z"
+},
+
+{
+  "id": "sl_2027061904",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Knoxville Smokies",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-19T23:19:00Z"
+},
+
+{
+  "id": "sl_2027062001",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-20T17:00:00Z"
+},
+
+{
+  "id": "sl_2027062002",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-20T17:05:00Z"
+},
+
+{
+  "id": "sl_2027062003",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Knoxville Smokies",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-06-20T19:05:00Z"
+},
+
+{
+  "id": "sl_2027062004",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-20T21:05:00Z"
+},
+
+{
+  "id": "sl_2027062201",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-22T22:30:00Z"
+},
+
+{
+  "id": "sl_2027062202",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-22T23:05:00Z"
+},
+
+{
+  "id": "sl_2027062203",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-22T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062204",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-22T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062301",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-23T16:00:00Z"
+},
+
+{
+  "id": "sl_2027062302",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-23T22:30:00Z"
+},
+
+{
+  "id": "sl_2027062303",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-23T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062304",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-23T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062401",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-24T22:30:00Z"
+},
+
+{
+  "id": "sl_2027062402",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-24T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062403",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-24T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062404",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-24T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062501",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-25T23:00:00Z"
+},
+
+{
+  "id": "sl_2027062502",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-25T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062503",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-25T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062504",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-25T23:35:00Z"
+},
+
+{
+  "id": "sl_2027062601",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-26T22:30:00Z"
+},
+
+{
+  "id": "sl_2027062602",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-26T22:35:00Z"
+},
+
+{
+  "id": "sl_2027062603",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "sl_2027062604",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-26T23:05:00Z"
+},
+
+{
+  "id": "sl_2027062701",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-06-27T17:00:00Z"
+},
+
+{
+  "id": "sl_2027062702",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-27T20:33:00Z"
+},
+
+{
+  "id": "sl_2027062703",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Birmingham Barons",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-06-27T21:05:00Z"
+},
+
+{
+  "id": "sl_2027062704",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-06-27T22:05:00Z"
+},
+
+{
+  "id": "sl_2027062901",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-29T23:00:00Z"
+},
+
+{
+  "id": "sl_2027062902",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-29T23:05:00Z"
+},
+
+{
+  "id": "sl_2027062903",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Birmingham Barons",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-29T23:06:00Z"
+},
+
+{
+  "id": "sl_2027062904",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-29T23:35:00Z"
+},
+
+{
+  "id": "sl_2027063001",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-06-30T23:00:00Z"
+},
+
+{
+  "id": "sl_2027063002",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-06-30T23:05:00Z"
+},
+
+{
+  "id": "sl_2027063003",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Birmingham Barons",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-06-30T23:06:00Z"
+},
+
+{
+  "id": "sl_2027063004",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-06-30T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070101",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-01T23:00:00Z"
+},
+
+{
+  "id": "sl_2027070102",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-01T23:05:00Z"
+},
+
+{
+  "id": "sl_2027070103",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Birmingham Barons",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-01T23:06:00Z"
+},
+
+{
+  "id": "sl_2027070104",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-01T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070201",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-02T23:00:00Z"
+},
+
+{
+  "id": "sl_2027070202",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-02T23:05:00Z"
+},
+
+{
+  "id": "sl_2027070203",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Birmingham Barons",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-02T23:06:00Z"
+},
+
+{
+  "id": "sl_2027070204",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-02T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070301",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Birmingham Barons",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-03T22:35:00Z"
+},
+
+{
+  "id": "sl_2027070302",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-03T23:00:00Z"
+},
+
+{
+  "id": "sl_2027070303",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-03T23:05:00Z"
+},
+
+{
+  "id": "sl_2027070304",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-03T23:05:00Z"
+},
+
+{
+  "id": "sl_2027070401",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-04T21:05:00Z"
+},
+
+{
+  "id": "sl_2027070402",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Birmingham Barons",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-04T22:35:00Z"
+},
+
+{
+  "id": "sl_2027070403",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-04T23:00:00Z"
+},
+
+{
+  "id": "sl_2027070404",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-04T23:05:00Z"
+},
+
+{
+  "id": "sl_2027070601",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Columbus Clingstones",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-06T22:30:00Z"
+},
+
+{
+  "id": "sl_2027070602",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-06T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070603",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-06T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070704",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-07T00:00:00Z"
+},
+
+{
+  "id": "sl_2027070701",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Columbus Clingstones",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-07T22:30:00Z"
+},
+
+{
+  "id": "sl_2027070702",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-07T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070703",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-07T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070804",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-08T00:00:00Z"
+},
+
+{
+  "id": "sl_2027070801",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Columbus Clingstones",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-08T22:30:00Z"
+},
+
+{
+  "id": "sl_2027070802",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-08T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070803",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-08T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070904",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-09T00:00:00Z"
+},
+
+{
+  "id": "sl_2027070901",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Columbus Clingstones",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-09T23:00:00Z"
+},
+
+{
+  "id": "sl_2027070902",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-09T23:35:00Z"
+},
+
+{
+  "id": "sl_2027070903",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-09T23:35:00Z"
+},
+
+{
+  "id": "sl_2027071004",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-10T00:00:00Z"
+},
+
+{
+  "id": "sl_2027071001",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Columbus Clingstones",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-10T22:30:00Z"
+},
+
+{
+  "id": "sl_2027071002",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-10T22:35:00Z"
+},
+
+{
+  "id": "sl_2027071003",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-10T23:05:00Z"
+},
+
+{
+  "id": "sl_2027071004",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-10T23:30:00Z"
+},
+
+{
+  "id": "sl_2027071101",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Columbus Clingstones",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-11T17:00:00Z"
+},
+
+{
+  "id": "sl_2027071102",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "sl_2027071103",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-11T18:05:00Z"
+},
+
+{
+  "id": "sl_2027071104",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-11T19:05:00Z"
+},
+
+{
+  "id": "sl_2027071601",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-16T23:00:00Z"
+},
+
+{
+  "id": "sl_2027071602",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-16T23:05:00Z"
+},
+
+{
+  "id": "sl_2027071603",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-16T23:06:00Z"
+},
+
+{
+  "id": "sl_2027071604",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Knoxville Smokies",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-16T23:35:00Z"
+},
+
+{
+  "id": "sl_2027071701",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-17T22:05:00Z"
+},
+
+{
+  "id": "sl_2027071702",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-17T22:30:00Z"
+},
+
+{
+  "id": "sl_2027071703",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-17T23:05:00Z"
+},
+
+{
+  "id": "sl_2027071704",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Knoxville Smokies",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-17T23:35:00Z"
+},
+
+{
+  "id": "sl_2027071801",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-18T17:00:00Z"
+},
+
+{
+  "id": "sl_2027071802",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-18T17:05:00Z"
+},
+
+{
+  "id": "sl_2027071803",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Knoxville Smokies",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-18T20:33:00Z"
+},
+
+{
+  "id": "sl_2027071804",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-18T21:05:00Z"
+},
+
+{
+  "id": "sl_2027072001",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-20T22:30:00Z"
+},
+
+{
+  "id": "sl_2027072002",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-20T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072003",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-20T23:06:00Z"
+},
+
+{
+  "id": "sl_2027072104",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-21T00:00:00Z"
+},
+
+{
+  "id": "sl_2027072101",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-21T22:30:00Z"
+},
+
+{
+  "id": "sl_2027072102",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-21T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072103",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-21T23:06:00Z"
+},
+
+{
+  "id": "sl_2027072204",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-22T00:00:00Z"
+},
+
+{
+  "id": "sl_2027072201",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-22T22:30:00Z"
+},
+
+{
+  "id": "sl_2027072202",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-22T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072203",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-22T23:06:00Z"
+},
+
+{
+  "id": "sl_2027072304",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-23T00:00:00Z"
+},
+
+{
+  "id": "sl_2027072301",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-23T23:00:00Z"
+},
+
+{
+  "id": "sl_2027072302",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-23T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072303",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-23T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072404",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-24T00:00:00Z"
+},
+
+{
+  "id": "sl_2027072401",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-24T22:05:00Z"
+},
+
+{
+  "id": "sl_2027072402",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-24T22:30:00Z"
+},
+
+{
+  "id": "sl_2027072403",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-24T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072404",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-24T23:30:00Z"
+},
+
+{
+  "id": "sl_2027072501",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-07-25T17:00:00Z"
+},
+
+{
+  "id": "sl_2027072502",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-07-25T17:05:00Z"
+},
+
+{
+  "id": "sl_2027072503",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-07-25T19:05:00Z"
+},
+
+{
+  "id": "sl_2027072504",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-07-25T21:05:00Z"
+},
+
+{
+  "id": "sl_2027072701",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-27T23:00:00Z"
+},
+
+{
+  "id": "sl_2027072702",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-27T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072703",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-27T23:35:00Z"
+},
+
+{
+  "id": "sl_2027072704",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-27T23:35:00Z"
+},
+
+{
+  "id": "sl_2027072801",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-28T23:00:00Z"
+},
+
+{
+  "id": "sl_2027072802",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-28T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072803",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-28T23:35:00Z"
+},
+
+{
+  "id": "sl_2027072804",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-28T23:35:00Z"
+},
+
+{
+  "id": "sl_2027072901",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-29T23:00:00Z"
+},
+
+{
+  "id": "sl_2027072902",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-29T23:05:00Z"
+},
+
+{
+  "id": "sl_2027072903",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-29T23:35:00Z"
+},
+
+{
+  "id": "sl_2027072904",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-29T23:35:00Z"
+},
+
+{
+  "id": "sl_2027073001",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-30T23:00:00Z"
+},
+
+{
+  "id": "sl_2027073002",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-30T23:35:00Z"
+},
+
+{
+  "id": "sl_2027073003",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-30T23:35:00Z"
+},
+
+{
+  "id": "sl_2027073004",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-30T23:35:00Z"
+},
+
+{
+  "id": "sl_2027073101",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-07-31T22:30:00Z"
+},
+
+{
+  "id": "sl_2027073102",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-07-31T22:35:00Z"
+},
+
+{
+  "id": "sl_2027073103",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-07-31T23:05:00Z"
+},
+
+{
+  "id": "sl_2027073104",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-07-31T23:05:00Z"
+},
+
+{
+  "id": "sl_2027080101",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Knoxville Smokies",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-01T17:00:00Z"
+},
+
+{
+  "id": "sl_2027080102",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-01T20:33:00Z"
+},
+
+{
+  "id": "sl_2027080103",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-01T21:05:00Z"
+},
+
+{
+  "id": "sl_2027080104",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Columbus Clingstones",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-01T22:05:00Z"
+},
+
+{
+  "id": "sl_2027080301",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-03T22:30:00Z"
+},
+
+{
+  "id": "sl_2027080302",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-03T23:05:00Z"
+},
+
+{
+  "id": "sl_2027080303",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-03T23:06:00Z"
+},
+
+{
+  "id": "sl_2027080404",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-04T00:00:00Z"
+},
+
+{
+  "id": "sl_2027080401",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-04T22:30:00Z"
+},
+
+{
+  "id": "sl_2027080402",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-04T23:05:00Z"
+},
+
+{
+  "id": "sl_2027080403",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-04T23:06:00Z"
+},
+
+{
+  "id": "sl_2027080504",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-05T00:00:00Z"
+},
+
+{
+  "id": "sl_2027080501",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-05T22:30:00Z"
+},
+
+{
+  "id": "sl_2027080502",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-05T23:05:00Z"
+},
+
+{
+  "id": "sl_2027080503",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-05T23:06:00Z"
+},
+
+{
+  "id": "sl_2027080604",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-06T00:00:00Z"
+},
+
+{
+  "id": "sl_2027080601",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-06T23:00:00Z"
+},
+
+{
+  "id": "sl_2027080602",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-06T23:05:00Z"
+},
+
+{
+  "id": "sl_2027080603",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-06T23:35:00Z"
+},
+
+{
+  "id": "sl_2027080704",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-07T00:00:00Z"
+},
+
+{
+  "id": "sl_2027080701",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-07T22:05:00Z"
+},
+
+{
+  "id": "sl_2027080702",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-07T22:30:00Z"
+},
+
+{
+  "id": "sl_2027080703",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-07T23:05:00Z"
+},
+
+{
+  "id": "sl_2027080704",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-07T23:30:00Z"
+},
+
+{
+  "id": "sl_2027080801",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-08T19:05:00Z"
+},
+
+{
+  "id": "sl_2027080802",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-08T20:05:00Z"
+},
+
+{
+  "id": "sl_2027080803",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-08T22:00:00Z"
+},
+
+{
+  "id": "sl_2027080804",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-08T22:05:00Z"
+},
+
+{
+  "id": "sl_2027081001",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-10T22:30:00Z"
+},
+
+{
+  "id": "sl_2027081002",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-10T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081003",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-10T23:35:00Z"
+},
+
+{
+  "id": "sl_2027081004",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-10T23:35:00Z"
+},
+
+{
+  "id": "sl_2027081101",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-11T22:30:00Z"
+},
+
+{
+  "id": "sl_2027081102",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-11T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081103",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-11T23:35:00Z"
+},
+
+{
+  "id": "sl_2027081104",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-11T23:35:00Z"
+},
+
+{
+  "id": "sl_2027081201",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-12T22:30:00Z"
+},
+
+{
+  "id": "sl_2027081202",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-12T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081203",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-12T23:35:00Z"
+},
+
+{
+  "id": "sl_2027081204",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-12T23:35:00Z"
+},
+
+{
+  "id": "sl_2027081301",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-13T23:00:00Z"
+},
+
+{
+  "id": "sl_2027081302",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-13T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081303",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-13T23:35:00Z"
+},
+
+{
+  "id": "sl_2027081304",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-13T23:35:00Z"
+},
+
+{
+  "id": "sl_2027081401",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-14T22:30:00Z"
+},
+
+{
+  "id": "sl_2027081402",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-14T22:35:00Z"
+},
+
+{
+  "id": "sl_2027081403",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-14T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081404",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-14T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081501",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Birmingham Barons",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-15T17:00:00Z"
+},
+
+{
+  "id": "sl_2027081502",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Columbus Clingstones",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-15T20:33:00Z"
+},
+
+{
+  "id": "sl_2027081503",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-15T21:05:00Z"
+},
+
+{
+  "id": "sl_2027081504",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-15T21:05:00Z"
+},
+
+{
+  "id": "sl_2027081701",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-17T22:30:00Z"
+},
+
+{
+  "id": "sl_2027081702",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-17T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081703",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-17T23:06:00Z"
+},
+
+{
+  "id": "sl_2027081804",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-18T00:00:00Z"
+},
+
+{
+  "id": "sl_2027081801",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-18T22:30:00Z"
+},
+
+{
+  "id": "sl_2027081802",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-18T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081803",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-18T23:06:00Z"
+},
+
+{
+  "id": "sl_2027081904",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-19T00:00:00Z"
+},
+
+{
+  "id": "sl_2027081901",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-19T22:30:00Z"
+},
+
+{
+  "id": "sl_2027081902",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-19T23:05:00Z"
+},
+
+{
+  "id": "sl_2027081903",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-19T23:06:00Z"
+},
+
+{
+  "id": "sl_2027082004",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-20T00:00:00Z"
+},
+
+{
+  "id": "sl_2027082001",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-20T23:00:00Z"
+},
+
+{
+  "id": "sl_2027082002",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-20T23:05:00Z"
+},
+
+{
+  "id": "sl_2027082003",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-20T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082104",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-21T00:00:00Z"
+},
+
+{
+  "id": "sl_2027082101",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-21T22:05:00Z"
+},
+
+{
+  "id": "sl_2027082102",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-21T22:30:00Z"
+},
+
+{
+  "id": "sl_2027082103",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-21T23:05:00Z"
+},
+
+{
+  "id": "sl_2027082104",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-21T23:30:00Z"
+},
+
+{
+  "id": "sl_2027082201",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-22T17:00:00Z"
+},
+
+{
+  "id": "sl_2027082202",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-08-22T19:05:00Z"
+},
+
+{
+  "id": "sl_2027082203",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-22T20:05:00Z"
+},
+
+{
+  "id": "sl_2027082204",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-22T22:05:00Z"
+},
+
+{
+  "id": "sl_2027082401",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Columbus Clingstones",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-24T22:30:00Z"
+},
+
+{
+  "id": "sl_2027082402",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-24T23:05:00Z"
+},
+
+{
+  "id": "sl_2027082403",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-24T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082404",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-24T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082501",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Columbus Clingstones",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-25T22:30:00Z"
+},
+
+{
+  "id": "sl_2027082502",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-25T23:05:00Z"
+},
+
+{
+  "id": "sl_2027082503",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-25T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082504",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-25T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082601",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Columbus Clingstones",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-26T22:30:00Z"
+},
+
+{
+  "id": "sl_2027082602",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-26T23:05:00Z"
+},
+
+{
+  "id": "sl_2027082603",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-26T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082604",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-26T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082701",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Columbus Clingstones",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-27T23:00:00Z"
+},
+
+{
+  "id": "sl_2027082702",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-27T23:05:00Z"
+},
+
+{
+  "id": "sl_2027082703",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-27T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082704",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-27T23:35:00Z"
+},
+
+{
+  "id": "sl_2027082801",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Columbus Clingstones",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-28T22:30:00Z"
+},
+
+{
+  "id": "sl_2027082802",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-28T22:35:00Z"
+},
+
+{
+  "id": "sl_2027082803",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "sl_2027082804",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-28T23:05:00Z"
+},
+
+{
+  "id": "sl_2027082901",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Columbus Clingstones",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-29T17:00:00Z"
+},
+
+{
+  "id": "sl_2027082902",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Birmingham Barons",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-08-29T20:33:00Z"
+},
+
+{
+  "id": "sl_2027082903",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Knoxville Smokies",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-08-29T21:05:00Z"
+},
+
+{
+  "id": "sl_2027082904",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-08-29T21:05:00Z"
+},
+
+{
+  "id": "sl_2027083101",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-08-31T22:30:00Z"
+},
+
+{
+  "id": "sl_2027083102",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-08-31T22:30:00Z"
+},
+
+{
+  "id": "sl_2027083103",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-08-31T23:05:00Z"
+},
+
+{
+  "id": "sl_2027083104",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-08-31T23:06:00Z"
+},
+
+{
+  "id": "sl_2027090101",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "sl_2027090102",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-09-01T22:30:00Z"
+},
+
+{
+  "id": "sl_2027090103",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-09-01T23:05:00Z"
+},
+
+{
+  "id": "sl_2027090104",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-09-01T23:06:00Z"
+},
+
+{
+  "id": "sl_2027090201",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "sl_2027090202",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-09-02T22:30:00Z"
+},
+
+{
+  "id": "sl_2027090203",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-09-02T23:05:00Z"
+},
+
+{
+  "id": "sl_2027090204",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-09-02T23:06:00Z"
+},
+
+{
+  "id": "sl_2027090301",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "sl_2027090302",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-09-03T23:00:00Z"
+},
+
+{
+  "id": "sl_2027090303",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-09-03T23:05:00Z"
+},
+
+{
+  "id": "sl_2027090304",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-09-03T23:35:00Z"
+},
+
+{
+  "id": "sl_2027090401",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-09-04T22:05:00Z"
+},
+
+{
+  "id": "sl_2027090402",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-09-04T22:30:00Z"
+},
+
+{
+  "id": "sl_2027090403",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-09-04T22:30:00Z"
+},
+
+{
+  "id": "sl_2027090404",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-09-04T23:05:00Z"
+},
+
+{
+  "id": "sl_2027090501",
+  "league": "SL",
+  "team": "Knoxville Smokies",
+  "opponent": "Birmingham Barons",
+  "arena": "Covenant Health Park",
+  "city": "Knoxville, Tennessee",
+  "date": "2027-09-05T17:00:00Z"
+},
+
+{
+  "id": "sl_2027090502",
+  "league": "SL",
+  "team": "Columbus Clingstones",
+  "opponent": "Montgomery Biscuits",
+  "arena": "Synovus Park",
+  "city": "Columbus, Georgia",
+  "date": "2027-09-05T20:05:00Z"
+},
+
+{
+  "id": "sl_2027090503",
+  "league": "SL",
+  "team": "Biloxi Shuckers",
+  "opponent": "Pensacola Blue Wahoos",
+  "arena": "Keesler Federal Park",
+  "city": "Biloxi, Mississippi",
+  "date": "2027-09-05T22:05:00Z"
+},
+
+{
+  "id": "sl_2027090504",
+  "league": "SL",
+  "team": "Chattanooga Lookouts",
+  "opponent": "Rocket City Trash Pandas",
+  "arena": "Erlanger Park",
+  "city": "Chattanooga, Tennessee",
+  "date": "2027-09-05T22:30:00Z"
+},
+
+{
+  "id": "sl_2027090701",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Columbus Clingstones",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-09-07T23:05:00Z"
+},
+
+{
+  "id": "sl_2027090702",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-09-07T23:35:00Z"
+},
+
+{
+  "id": "sl_2027090703",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-09-07T23:35:00Z"
+},
+
+{
+  "id": "sl_2027090804",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-09-08T00:00:00Z"
+},
+
+{
+  "id": "sl_2027090801",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-09-08T17:05:00Z"
+},
+
+{
+  "id": "sl_2027090802",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Columbus Clingstones",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-09-08T23:05:00Z"
+},
+
+{
+  "id": "sl_2027090803",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-09-08T23:35:00Z"
+},
+
+{
+  "id": "sl_2027090804",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-09-08T23:35:00Z"
+},
+
+{
+  "id": "sl_2027090901",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Columbus Clingstones",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-09-09T23:05:00Z"
+},
+
+{
+  "id": "sl_2027090902",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-09-09T23:35:00Z"
+},
+
+{
+  "id": "sl_2027090903",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-09-09T23:35:00Z"
+},
+
+{
+  "id": "sl_2027091004",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-09-10T00:00:00Z"
+},
+
+{
+  "id": "sl_2027091001",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Columbus Clingstones",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-09-10T23:05:00Z"
+},
+
+{
+  "id": "sl_2027091002",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-09-10T23:35:00Z"
+},
+
+{
+  "id": "sl_2027091003",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-09-10T23:35:00Z"
+},
+
+{
+  "id": "sl_2027091104",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-09-11T00:00:00Z"
+},
+
+{
+  "id": "sl_2027091101",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-09-11T22:35:00Z"
+},
+
+{
+  "id": "sl_2027091102",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-09-11T23:05:00Z"
+},
+
+{
+  "id": "sl_2027091103",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Columbus Clingstones",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-09-11T23:05:00Z"
+},
+
+{
+  "id": "sl_2027091104",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-09-11T23:30:00Z"
+},
+
+{
+  "id": "sl_2027091201",
+  "league": "SL",
+  "team": "Montgomery Biscuits",
+  "opponent": "Biloxi Shuckers",
+  "arena": "Dabos Park",
+  "city": "Montgomery, Alabama",
+  "date": "2027-09-12T18:00:00Z"
+},
+
+{
+  "id": "sl_2027091202",
+  "league": "SL",
+  "team": "Birmingham Barons",
+  "opponent": "Chattanooga Lookouts",
+  "arena": "Regions Field",
+  "city": "Birmingham, Alabama",
+  "date": "2027-09-12T18:05:00Z"
+},
+
+{
+  "id": "sl_2027091203",
+  "league": "SL",
+  "team": "Rocket City Trash Pandas",
+  "opponent": "Knoxville Smokies",
+  "arena": "Toyota Field",
+  "city": "Madison, Alabama",
+  "date": "2027-09-12T18:05:00Z"
+},
+
+{
+  "id": "sl_2027091204",
+  "league": "SL",
+  "team": "Pensacola Blue Wahoos",
+  "opponent": "Columbus Clingstones",
+  "arena": "Blue Wahoos Stadium",
+  "city": "Pensacola, Florida",
+  "date": "2027-09-12T18:05:00Z"
 }
 
 ]
